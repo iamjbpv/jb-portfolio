@@ -52,17 +52,17 @@ export const projects: Project[] = [
     name: "ShidoHR: HR & Payroll System",
     short: "ShidoHR",
     icon: HiOutlineCloud,
-    eyebrow: "Personal product · Live",
+    eyebrow: "My SaaS · Building now",
     tier: "feature",
     categories: ["portals"],
-    company: "Personal product",
+    company: "My SaaS product",
     url: "https://edge.whiteplant-da54ca11.southeastasia.azurecontainerapps.io/",
     images: m("shidohr", 1),
     blurb:
-      "HR and payroll SaaS for growing businesses: employee records, schedules and leave, time records, payroll and payslips, with Philippine statutory deductions built in.",
+      "The SaaS I'm building: HR and payroll for growing businesses, with employee records, leave, time records, payroll and payslips, and Philippine statutory deductions built in.",
     summary:
-      "HR and payroll platform for growing businesses: employee records, schedules and leave, daily time records, payroll and payslips, with SSS, PhilHealth, Pag-IBIG, and withholding tax built in, plus a guided setup tour.",
-    tags: ["HRIS", "Payroll", "SaaS", "Azure Container Apps"],
+      "ShidoHR is the SaaS product I'm building: an HR and payroll platform for growing businesses. It covers employee records, schedules and leave, daily time records, payroll and payslips, with SSS, PhilHealth, Pag-IBIG, and withholding tax built in, plus a guided setup tour. It's a ground-up rebuild of an older CodeIgniter and MySQL HR and payroll system as a Laravel API with a React and TypeScript front end on PostgreSQL, and I'm building it end to end, from the database and API to the UI and deployment.",
+    tags: ["SaaS", "HRIS", "Payroll", "Laravel", "React", "TypeScript", "PostgreSQL", "Azure Container Apps"],
   },
   {
     name: "Odfjell Customer Portal",
