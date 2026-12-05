@@ -77,14 +77,16 @@ export default function WorkSection() {
                 <SmallCard key={p.name} project={p} onOpen={open} delay={(i % 3) * 50} />
               ))}
             </div>
-            <div className="mt-4">
-              <p className="reveal mb-2 font-mono text-xs uppercase tracking-[0.08em] text-muted">More work</p>
-              <ul>
-                {byTier("list").map((p) => (
-                  <ListRow key={p.name} project={p} onOpen={open} />
-                ))}
-              </ul>
-            </div>
+            {byTier("list").length ? (
+              <div className="mt-4">
+                <p className="reveal mb-2 font-mono text-xs uppercase tracking-[0.08em] text-muted">More work</p>
+                <ul>
+                  {byTier("list").map((p) => (
+                    <ListRow key={p.name} project={p} onOpen={open} />
+                  ))}
+                </ul>
+              </div>
+            ) : null}
           </div>
         ) : (
           <div key={filter} className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">

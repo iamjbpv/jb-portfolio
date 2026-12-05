@@ -41,7 +41,7 @@ const grid = {
 
 /** Stand-in for projects without screenshots (private client systems), on cards and in the panel. */
 export function PrivateCover({ project, className = "", large = false }: { project: Project; className?: string; large?: boolean }) {
-  const label = project.url ? "No screenshots yet" : "Private client system";
+  const label = project.offline ? "No longer online" : project.url ? "No screenshots yet" : "Private client system";
   return (
     <div className={`relative flex flex-col items-center justify-center gap-3 overflow-hidden bg-sunken ${className}`}>
       <div aria-hidden className="absolute inset-0" style={grid} />
@@ -57,7 +57,9 @@ export function PrivateCover({ project, className = "", large = false }: { proje
       </span>
       {large && !project.url ? (
         <p className="relative max-w-xs px-4 text-center text-sm text-muted">
-          Screenshots aren&apos;t shown to protect the client&apos;s data. The details on the right cover what I worked on.
+          {project.offline
+            ? "This site has since been taken down, so there are no screenshots. The details on the right cover what I worked on."
+            : "Screenshots aren’t shown to protect the client’s data. The details on the right cover what I worked on."}
         </p>
       ) : null}
     </div>
@@ -322,7 +324,7 @@ function PanelContent({
             ) : (
               <p className="mt-auto flex items-start gap-2 rounded-xl bg-sunken p-3 text-xs leading-relaxed text-muted">
                 <HiOutlineLockClosed className="mt-0.5 shrink-0" />
-                Private client system, not publicly accessible.
+                {project.offline ? "This site is no longer online." : "Private client system, not publicly accessible."}
               </p>
             )}
           </div>

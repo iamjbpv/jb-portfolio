@@ -42,6 +42,8 @@ export type Project = {
   images?: string[];
   /** Set false for sites that refuse to load in an iframe (X-Frame-Options / CSP) or are http-only. */
   embed?: boolean;
+  /** A public site that has since gone offline (no link or screenshots), as opposed to a private client system. */
+  offline?: boolean;
 };
 
 const m = (slug: string, count: number) =>
@@ -179,6 +181,20 @@ export const projects: Project[] = [
     tags: ["Frontend", "Agora", "Dashboards", "Charts"],
   },
   {
+    name: "Coursebank Open edX Theme",
+    short: "Coursebank",
+    icon: HiOutlineAcademicCap,
+    eyebrow: "Coursebank.ph · Freelance",
+    tier: "card",
+    categories: ["cms"],
+    company: "Coursebank.ph (Freelance)",
+    offline: true,
+    blurb: "Pixel-perfect theme for an online learning platform, built from mockup designs on Open edX.",
+    summary:
+      "Front-end work for Coursebank.ph, an online learning platform (2023 to 2024). I built a pixel-perfect Coursebank theme from the designer's mockups, then applied and customized it on the Open edX platform, working with the designers and developers to keep the UI consistent across the site.",
+    tags: ["Frontend", "Open edX", "Theming", "Pixel-perfect UI", "EdTech"],
+  },
+  {
     name: "Hospital Management System",
     short: "Hospital Management",
     icon: HiOutlineHeart,
@@ -198,7 +214,7 @@ export const projects: Project[] = [
     short: "Trading Economics + Dynamics CRM",
     icon: HiOutlineDocumentText,
     eyebrow: "John Foord · Internal tools",
-    tier: "list",
+    tier: "card",
     categories: ["integrations"],
     company: "John Foord",
     blurb: "CPI and PPI extraction, SharePoint sync, Azure MSAL.",
@@ -211,7 +227,7 @@ export const projects: Project[] = [
     short: "Duke Connected Equipment",
     icon: HiOutlineCube,
     eyebrow: "Duke Software Development Center",
-    tier: "list",
+    tier: "card",
     categories: ["portals"],
     company: "Duke Software Development Center",
     blurb: "Dashboard screens and BDD tests, team project.",
@@ -223,7 +239,7 @@ export const projects: Project[] = [
     name: "Banter App",
     icon: HiOutlineChatBubbleLeftRight,
     eyebrow: "QADWorks",
-    tier: "list",
+    tier: "card",
     categories: ["integrations"],
     company: "QADWorks",
     blurb: "Backend features with MQTT and SignalR.",
@@ -306,7 +322,7 @@ export const projects: Project[] = [
     name: "Doventry",
     icon: SiWordpress,
     eyebrow: "QADWorks",
-    tier: "list",
+    tier: "card",
     categories: ["cms"],
     company: "QADWorks",
     url: "https://doventry.com/",
@@ -320,7 +336,7 @@ export const projects: Project[] = [
     name: "Inevitably Homegrown",
     icon: SiShopify,
     eyebrow: "QADWorks",
-    tier: "list",
+    tier: "card",
     categories: ["cms"],
     company: "QADWorks",
     url: "https://inevitablyhomegrown.com",
