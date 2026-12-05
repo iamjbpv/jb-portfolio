@@ -132,7 +132,7 @@ function Cover({ project, className }: { project: Project; className: string }) 
   );
 }
 
-function OpenLabel({ children = "Open case study" }: { children?: React.ReactNode }) {
+function OpenLabel({ children = "View project" }: { children?: React.ReactNode }) {
   return (
     <span className="inline-flex items-center gap-2 font-semibold text-accent">
       {children}
