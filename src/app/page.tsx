@@ -242,6 +242,7 @@ const projects: {
   { name: "Doventry", icon: HiOutlineGlobeAlt, url: "https://doventry.com/" },
   { name: "MindNation Web App", icon: HiOutlineGlobeAlt, url: "https://mindnation.com/?lang=en" },
   { name: "Monique Ong Website", icon: SiWordpress, url: "https://moniqueong.com/" },
+  { name: "Energetic Smile", icon: HiOutlineGlobeAlt, url: "https://energeticsmile.com/" },
   { name: "Duke Connected Equipment Platform", icon: HiOutlineCube },
   { name: "Inevitably Homegrown", icon: HiOutlineShoppingBag, url: "https://inevitablyhomegrown.com" },
   { name: "Ticketing and Inventory Management System", icon: HiOutlineDocumentText },
