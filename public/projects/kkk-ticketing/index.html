@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<script>
+  // Load the bundle from the app's folder whatever the route depth (Next.js strips trailing
+  // slashes, so a relative path can't be relied on at /kkk-ticketing itself).
+  var base = (location.pathname.match(/^(.*?\/kkk-ticketing)(?=\/|$)/) || ["", ""])[1];
+  document.write('<script src="' + base + '/js/demo.js"><\/script>');
+</script>
+<script>window.KKK && KKK.boot();</script>
+</head>
+<body></body>
+</html>

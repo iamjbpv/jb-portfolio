@@ -1,0 +1,1801 @@
+<!doctype html>
+<html class="h-100" lang="en">
+
+    <head>
+    <meta charset="UTF-8">
+    <title>MindNation (UI demo)</title>
+    <meta content='width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no' name='viewport'>
+    <meta http-equiv="x-ua-compatible" content="ie=edge">
+    <link rel="shortcut icon" href="images/favicon.png">
+    <meta name="description" content="The best mental health and well-being programs from therapy, talks, surveys, and more to support your workforce and schools, driven by data and purpose.">
+    <meta name="keywords" content="mental wellness,mental solution,health platform,mindnation llc">
+        
+    
+
+    <link href="css/frontend.css" rel="stylesheet">
+
+    
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/1.11.3/jquery.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/clamp-js/0.7.0/clamp.min.js"></script>
+    
+    <script src="js/bootstrap.min.js"></script>
+    
+    
+    
+    
+
+    
+    
+<meta name="robots" content="noindex, nofollow" />
+<link rel="stylesheet" href="member-tools.css" />
+</head>
+
+    <body class="home simple-page no-padding-bottom h-100">
+      
+        <div class="cookie-consent position-fixed container-teal w-100" id="cookieConsent" style="z-index: 10001;">
+    <div class="container d-flex align-items-center px-4 px-md-0 py-3">
+        <div class="flex-grow-1 font-weight-bold mr-5 en ar-align-right text-white">
+            This website uses cookies. To accept, please click &#039;I accept&#039;. For more information, see our <a href="#" data-demo-off style="color: #fff; text-decoration: underline">cookies policy</a>.
+            <br><br>
+            Please visit our <a class="faq-link" href="#" data-demo-off>FAQ Center</a> if you need help.
+        </div>
+        <div class="button-container">
+            <a href="javascript:void(0)" onclick="acceptCookieConsent()" class="btn btn-yellow btn-md mt-1">
+               I accept
+            </a>
+            <a href="javascript:void(0)" onclick="hideCookieConsent()" class="btn ml-0 ml-lg-2 px-5 btn-secondary btn-md mt-1">
+                No
+            </a>
+        </div>
+    </div>
+</div>
+        <div class="collapse multi-collapse bg-light " id="loginCollapse">
+          
+        </div>
+        <div class="collapse multi-collapse show " id="mainCollapse">
+
+            <header>
+    <nav class="navbar navbar-expand-lg navbar-dark">
+        <div class="container p-0">
+            <a class="navbar-brand" href="index.html">
+                <img src="images/logo/mindnation-logo.png" class="logo" alt="MindNation Logo">
+            </a>
+
+            <div class="d-flex align-items-center">
+                <div class="dropdown custom-dropdown mr-3">
+                    <button class="btn locale-btn mr-0 dropdown-toggle" type="button" id="dropdownMenuButton" aria-haspopup="true" aria-expanded="false">
+                        <img class="h-100" src="remote/assets/flags/flag-us.webp">
+                    </button>
+                    <div class="dropdown-menu dropdown-menu-right" aria-labelledby="dropdownMenuButton">
+                        <a name="locale" data-val="en" class="dropdown-item active" href="#">English</a>
+                        <a name="locale" data-val="ar" class="dropdown-item " href="#">Arabic</a>
+                        <a name="locale" data-val="es" class="dropdown-item " href="#">Spanish</a>
+                    </div>
+                </div>
+
+                <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarSupportedContent"
+                    aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+                </button>
+
+                <div class="collapse navbar-collapse" id="navbarSupportedContent">
+
+                    <div class="navbar-toggler-zone nav-collapsed-only" data-toggle="collapse"
+                    data-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false"></div>
+
+                    <button class="navbar-toggler nav-collapsed-only" type="button" data-toggle="collapse"
+                        data-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false"
+                        aria-label="Toggle navigation">
+                    </button>
+
+                    <div class="nav-wrap">
+                        <div class="wrap-bg-shape nav-collapsed-only">
+                            <svg xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMaxYMax slice" width="688.355" height="635.023" viewBox="0 0 688.355 635.023" class="bg-shape  bg-shape-top">
+  <path fill="rgb(255,255,255)" fill-rule="evenodd" d="M512.93151223 435.37245355S409.73132168 537.0626055 278.42896499 478.15260679c-131.30235668-58.9099987-151.98493355 2.237537-151.98493355 2.237537S-91.89135073 359.91085343 303.6015236 113.03109808c395.49287433-246.87975537 209.32998863 322.34135546 209.32998863 322.34135546z"/>
+</svg>
+                            <svg xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMaxYMax slice" width="637.191" height="497.483" viewBox="0 0 637.191 497.483" class="bg-shape fill-purple bg-shape-1">
+  <path fill="rgb(119,78,157)" fill-rule="evenodd" d="M203.28764196 78.23298495s132.78811165-57.95242652 234.25806762 44.09925086c101.46995597 102.05167737 142.6920726 52.37746667 142.6920726 52.37746667s160.6579122 190.72135107-297.04019773 279.4719421c-457.69810994 88.75059102-79.9099425-375.94865963-79.9099425-375.94865963z"/>
+</svg>
+                            <svg xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMaxYMax slice" width="637.191" height="497.483" viewBox="0 0 637.191 497.483" class="bg-shape fill-teal bg-shape-2">
+  <path fill="rgb(119,78,157)" fill-rule="evenodd" d="M203.28764196 78.23298495s132.78811165-57.95242652 234.25806762 44.09925086c101.46995597 102.05167737 142.6920726 52.37746667 142.6920726 52.37746667s160.6579122 190.72135107-297.04019773 279.4719421c-457.69810994 88.75059102-79.9099425-375.94865963-79.9099425-375.94865963z"/>
+</svg>
+                            <svg xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMaxYMax slice" width="432.34" height="382.391" viewBox="0 0 432.34 382.391" class="bg-shape fill-yellow bg-shape-3">
+  <path fill="rgb(253,211,61)" fill-rule="evenodd" d="M204.8715683 61.24117226s-88.38210035 24.34567075-97.57507907 115.0554984c-9.1929787 90.70982764-49.26220422 82.65563219-49.26220422 82.65563219s-2.9362196 157.98106917 257.44556644 19.37036033S204.8715683 61.24117226 204.8715683 61.24117226z"/>
+</svg>
+                        </div>
+                        <a class="navbar-brand nav-collapsed-only infront-of-bg-shape" href="index.html">
+                            <img src="images/logo/mindnation-logo.png" class="logo" alt="MindNation Logo">
+                        </a>
+
+
+                        
+                        <ul class="navbar-nav font-size-sm infront-of-bg-shape">
+                            <li class="nav-item">
+                                                                <a href="#" data-demo-off class="nav-link ">
+                                    <p>About Us</p>
+                                </a>
+                            </li>
+                            <li class="nav-item">
+                                                                <a href="#" data-demo-off class="nav-link ">
+                                    <p>How It Works</p>
+                                </a>
+                            </li>
+                            <li class="nav-item">
+                                <a href="#" data-demo-off class="nav-link">
+                                    <p>Blog</p>
+                                </a>
+                            </li>
+                            <li class="nav-item">
+                                                                <a href="#" data-demo-off class="nav-link " style="text-transform: unset;">
+                                    <p>MindED</p>
+                                </a>
+                            </li>
+                            <li class="nav-item dropdown custom-dropdown">
+                                                            <a class="dropdown-toggle nav-link  " href="#">Quiz<span class="caret"></span></a>
+                              <ul class="dropdown-menu font-size-sm">
+                                <li><a class="nav-link " href="#" data-demo-off><p>WellBeing Quiz</p></a></li>
+                                <li><a class="nav-link " href="#" data-demo-off><p>Productivity Quiz</p></a></li>
+                                <li><a class="nav-link " href="#" data-demo-off><p>Stress Test</p></a></li>
+                              </ul>
+                            </li>
+                            <li class="nav-item">
+                                                                <a href="#" data-demo-off class="nav-link ">
+                                    <p>App</p>
+                                </a>
+                            </li>
+                            <li class="nav-item">
+                                                                <a href="#" data-demo-off class="nav-link ">
+                                    <p>Careers</p>
+                                </a>
+                            </li>
+                            
+                            <li class="nav-item">
+                                <div class="btn-contact btn btn-sm btn-teal btn-min-width-sm" data-toggle="modal"
+                                    data-target="#contactModal">Talk to US</div>
+                            </li>
+                                                        <li class="nav-item">
+                                <a href="#" data-demo-login class="btn btn-sm btn-yellow btn-login btn-min-width-sm">Login</a>
+                            </li>
+                                                        
+                                                                                </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </nav>
+</header>
+
+
+<form class="hidden" id="localForm" action="#" method="post">
+    <input id="localeInput" name="locale" type="hidden"/>
+    
+</form>
+
+<script>
+    $(document).ready(function(e) {
+        $("a[name=locale]").on("click", function (e) { 
+            if (!$(e.target).hasClass('active')) {
+                var a = $(this).attr("data-val"); 
+                $('#localeInput').val(a);
+                $('#localForm').submit();
+                return false;
+            }
+        });
+
+        $('.dropdown.custom-dropdown>a,.dropdown.custom-dropdown>button').on('click', function (event) {
+            $(this).parent().toggleClass('show');
+            $(this).parent().find('.dropdown-menu').toggleClass('show');
+        });
+
+        $('body').on('click', function (e) {
+            if (!$('.dropdown.custom-dropdown').is(e.target) 
+                && $('.dropdown.custom-dropdown').has(e.target).length === 0 
+            ) {
+                $('.dropdown.custom-dropdown').removeClass('show');
+                $('.dropdown.custom-dropdown .dropdown-menu').removeClass('show');
+            }
+        });
+    });
+</script>
+
+
+            <main class="main">
+                
+
+
+
+ 
+<div class="bg-light container-bg-shape hidden-overflow">
+    <div class="section section-1 section-what-keeps-them container">
+        <div class="row align-items-center justify-content-end">
+
+            <div class="col-text infront-of-bg-shape">
+
+                
+
+                <div class="container-blue py-6">
+                    <h2 class="h1 mt-4 mb-4 custom-header en ar-align-right">
+                        Productivity and success begins with a <span style="color: #ffd43c;">BETTER MIND</span>
+                    </h2>
+                </div>
+
+                <div class="h6 text-blue mb-4 carousel-wrap font-weight-normal">
+                    <div id="heroBulletCarousel" class="carousel slide carousel-fade" data-ride="carousel"
+                        data-interval="3000" data-keyboard="false" data-pause="false">
+                        <ol class="carousel-indicators">
+                            <li data-target="#heroBulletCarousel" data-slide-to="0" class="active"></li>
+                            <li data-target="#heroBulletCarousel" data-slide-to="1"></li>
+                            <li data-target="#heroBulletCarousel" data-slide-to="2"></li>
+                        </ol>
+                        <div class="carousel-inner">
+                            <div class="carousel-item active">
+                                <img class="w-100" src="remote/assets/app-website/V2/home-asset/header_slide+1.png">
+                            </div>
+                            <div class="carousel-item">
+                                <img class="w-100" src="remote/assets/app-website/V2/home-asset/header_slide+2.png">
+                            </div>
+                            <div class="carousel-item">
+                                <img class="w-100" src="remote/assets/app-website/V2/home-asset/header_slide+3.png">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <a href="#" data-demo-off class="btn btn-yellow btn-lg btn-min-width-lg mt-1 en">
+                    Learn More
+                </a>
+            </div>
+            <div class="col-image col-with-shape">
+                <div class="wrap-bg-shape" style="background-color: #774e9d">
+                    
+                </div>
+                <div class="vector-image infront-of-bg-shape">
+                    
+                    <img class="talk-to-someone head-vis-custom" src="remote/assets/app-website/V2/home-asset/header+visual.webp">
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+
+<div class="section-featuredin container pt-6">
+    <div class="text-center">
+        <h2 class="h2 mb-4 en">Featured in</h2>
+        <ul class="list-inline logo-list">
+            <li class="list-inline-item"><img src="remote/assets/app-website/V2/home-asset/logo+1_cnn.png"
+                    class="cnn"></li>
+            <li class="list-inline-item"><img src="remote/assets/app-website/V2/home-asset/logo+2_forbes.png"
+                    class="forbes"></li>
+            <li class="list-inline-item"><img src="remote/assets/app-website/V2/home-asset/logo+3_tatler+asia.png" class="tatler">
+            </li>
+            <li class="list-inline-item"><img src="remote/assets/app-website/V2/home-asset/logo+4_rappler.png"
+                    class="rappler"></li>
+            <li class="list-inline-item"><img src="remote/assets/app-website/V2/home-asset/logo+5_anc.png" class="anc"></li>
+            
+        </ul>
+
+    </div>
+</div>
+
+
+
+<div class="container-bg-shape">
+    <div class="section  section-employees-calculator container">
+        <div class="employees-calculator">
+    <div class="row justify-content-center">
+        <div class="col-card-slider">
+            <div class="slider-card card border-multicolor-top shadow-lg infront-of-bg-shape">
+                <div class="card-body  text-center">
+                    <div class="row justify-content-center">
+                        <div class="col-text-slider">
+                            <h2 class="slider-title h5 en">How many employees are in your organization?</h2>
+                        </div>
+                    </div>
+
+                    <div id="employees-slider" >
+                        <button class="slider-cursor">
+                            <div class="cursor-value h5 m-0"></div>
+                        </button>
+                        <div class="lower-fill"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="row justify-content-start align-items-end">
+        <div class="col-image order-2 order-md-1 col-with-shape">
+            
+            <div class="vector-image infront-of-bg-shape">
+                <img src="remote/assets/app-website/V2/home-asset/employees+visual.webp" class="stressed">
+            </div>
+        </div>
+        <div class="col-text order-1 order-md-2 infront-of-bg-shape">
+            <div class="employees-stats">
+                    <div class="mb-5">
+                        <div class="h3 text-purple mb-3 en"><span id="stats-difficulties"></span></div>
+                        <p class="en ar-align-right" style="color: #323232">
+                            Colleagues are currently struggling with some form of well-being issue / concern.
+                        </p>
+                    </div>
+                    <div class="mb-5">
+                        <div class="h3 text-blue mb-3 en"><span id="stats-days"></span></div>
+                        <p class="en ar-align-right" style="color: #323232">
+                            Days lost per year due to well-being challenges.
+                        </p>
+                    </div>
+                    <div class="">
+                        <div class="h3 text-teal mb-3 en"><span>$</span><span id="stats-cost"></span></div>
+                        <p class="en ar-align-right" style="color: #323232">
+                            The annual cost of absenteeism, loss of productivity and staff turnover.
+                        </p>
+                    </div>  
+            </div>
+            
+        </div>
+        
+    </div>
+
+</div>
+
+
+
+
+    </div>
+</div>
+
+
+<div class="container-bg-shape">
+    <div class="section section-thriving-employees bg-light">
+        <div class="container">
+            <div class="row justify-content-end align-items-center pt-6">
+
+                <div id="benefits" class="col-text infront-of-bg-shape">
+                    <h2 class="section-title h2 en ar-align-right text-blue">
+                        Thriving employees make for thriving businesses.
+                    </h2>
+                    <p class="sub-title font-weight-light en ar-align-right">
+                        Healthier and happier teams are more productive and motivated to perform better. They are also equipped with grit and resilience in facing challenges.
+                    </p>
+
+                    <div class="row align-items-center row-cards">
+                        <div class="col-cards">
+                            <div class="thriving-card card shadow-lg-purple mb-5">
+                                <div class="card-body text-center ">
+                                    <div class="icon-wrap mx-auto pt-1"><img
+                                            src="remote/assets/app-website/V2/home-asset/services_care.png">
+                                    </div>
+                                    <h3 class="h6 text-purple my-3 en">Care</h3>
+                                    <p class="font-weight-light font-size-xs en ar-align-right">
+                                        Book and do your sessions with MindNation experts safely and securely within the app. Be matched with an expert based on your needs and personal preferences!
+                                    </p>
+                                </div>
+                            </div>
+                            <div class="thriving-card card shadow-lg-orange">
+                                <div class="card-body text-center ">
+                                    <div class="icon-wrap mx-auto pt-1"><img
+                                            src="remote/assets/app-website/V2/home-asset/services_grow.png">
+                                    </div>
+                                    <h3 class="h6 text-orange my-3 en">Grow</h3>
+                                    <p class="font-weight-light font-size-xs en ar-align-right">
+                                        Your journey, your pace. Build better habits with free MindED audio guides, worksheets, and more!
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-cards">
+                            <div class="thriving-card card shadow-lg-blue">
+                                <div class="card-body text-center ">
+                                    <div class="icon-wrap mx-auto pt-1"><img src="remote/assets/app-website/V2/home-asset/services_connect.png">
+                                    </div>
+                                    <h3 class="h6 text-blue my-3 en">Connect</h3>
+                                    <p class="font-weight-light font-size-xs en ar-align-right">
+                                        Sometimes we just need a friend to talk to. 24/7 chat with a human!
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-with-shape col-image web-app-container">
+                    
+                    <div class="vector-image infront-of-bg-shape">
+                        <img src="remote/assets/app-website/V2/home-asset/services_dashboard+and+app.webp" class="w-100 web-app">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+
+<div class="container pt-6 pb-7 pb-md-10 px-1">
+
+    <div class="px-4 infront-of-bg-shape">
+        <div class="row justify-content-center">
+    <div class=" col-getsupport col-12 col-md-10 col-lg-9">
+        <div class="get-support-card card bg-purple">
+            <div class="card-body text-center text-white">
+                <h2 class="support-title h2 text-white">Find out more about how it works.</h2>
+                <div class="font-weight-light">Our team is ready when you are.</div>
+                                    <a href="#" data-demo-off class="btn btn-yellow btn-lg btn-min-width-lg">
+                        Learn More
+                    </a>
+
+                            </div>
+        </div>
+    </div>
+</div>
+    </div>
+
+
+    <div id="solutions" class="pt-6">
+        <div class="text-center">
+            <h2 class="title-solution h2 mb-1 en">Experts and Specialized Programs for Teams</h2>
+
+        </div>
+        <div class="row row-cards eq-height">
+            <div class="col-cards">
+                <div class="solution-card card shadow-blue h-100">
+                    <div class="card-body">
+                        <div class="row justify-content-center">
+                            <div class="col-2 pr-0">
+                                
+                                    <img class="icon-wrap counseling" src="remote/assets/app-website/V2/home-asset/for+teams_experts.png"/>
+                            </div>
+                            <div class="card-col-text">
+                                <h3 class="h5 text-blue mt-2 mb-2 en ar-align-right">Licensed experts</h3>
+                                <p class="font-size-sm text-grey-darker mt-2 pr-3 en ar-align-right">
+                                    Wide selection of experts with specializations, ready to help anytime, anywhere, 24/7/365!
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-cards">
+                <div class="solution-card card shadow-orange h-100">
+                    <div class="card-body">
+                        <div class="row justify-content-center">
+                            <div class="col-2 pr-0">
+                                
+                                    <img class="icon-wrap analytics" src="remote/assets/app-website/V2/home-asset/for+teams_self+guided+tools.png"/>
+                            </div>
+                            <div class="card-col-text">
+                                <h3 class="h5 text-yellow mt-2 mb-2 en ar-align-right">Self-Guided Tools</h3>
+                                <p class="font-size-sm text-grey-darker mt-2 pr-3 en ar-align-right">
+                                    Get unlimited access to materials crafted by industry experts.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-cards">
+                <div class="solution-card card shadow-teal h-100">
+                    <div class="card-body">
+                        <div class="row justify-content-center">
+                            <div class="col-2 pr-0">
+                                
+                                    <img class="icon-wrap culture" src="remote/assets/app-website/V2/home-asset/for+teams_stress+management.png">
+                            </div>
+                            <div class="card-col-text">
+                                <h3 class="h6 text-teal mt-2 mb-2 en ar-align-right">Stress Management Programs</h3>
+                                <p class="font-size-sm text-grey-darker mt-2 pr-3 en ar-align-right">
+                                    Work with stress management experts to combat stress and boost productivity and overall well-being.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-cards">
+                <div class="solution-card card shadow-purple h-100">
+                    <div class="card-body">
+                        <div class="row justify-content-center">
+                            <div class="col-2 pr-0">
+                                
+                                    <img class="icon-wrap crisis" src="remote/assets/app-website/V2/home-asset/for+teams_roi.png"/>
+                            </div>
+                            <div class="card-col-text">
+                                <h3 class="h5 text-purple mt-2 mb-2 en ar-align-right">Customized ROI</h3>
+                                <p class="font-size-sm text-grey-darker mt-2 pr-3 en ar-align-right">
+                                    Know the actual cost of wellbeing challenges to your company and the impact of our program.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="text-center">
+            <div class="btn btn-blue btn-lg btn-min-width-lg mt-2 mx-auto en" data-toggle="modal"
+                data-target="#contactModal">Talk to US</div>
+        </div>
+
+    </div>
+</div>
+
+
+<div class="bg-light pt-6 pb-5 section-testimony">
+    <div class="container px-md-2">
+        <div class="row align-items-center mb-8">
+            <div class="col-text">
+                <h2 class="h2 mb-3 en ar-align-right">What people say about us</h2>
+                <div class="font-weight-light en ar-align-right">
+                    See how our holistic, end-to-end well-being services impact our users.
+                </div>
+
+
+                <a href="#" data-demo-off class="btn btn-purple btn-lg btn-min-width-lg mt-5 mx-auto en">
+                    Learn More
+                </a>
+
+            </div>
+            <div class="col-testimonies pl-6 pl-md-8 pr-6 pr-md-6 pt-6 pt-md-0 pb-6 pb-md-0">
+                <div class="row">
+                    <div class="carousel-wrap testimony-card card shadow w-100">
+                        <div id="testimonialsCarousel" class="carousel slide" data-ride="carousel"
+                            data-interval="13500" data-keyboard="false" data-pause="false">
+                            <ol class="carousel-indicators py-0">
+                                <li data-target="#testimonialsCarousel" data-slide-to="0" class="active"></li>
+                                <li data-target="#testimonialsCarousel" data-slide-to="1"></li>
+                                <li data-target="#testimonialsCarousel" data-slide-to="2"></li>
+                                <li data-target="#testimonialsCarousel" data-slide-to="3"></li>
+                                <li data-target="#testimonialsCarousel" data-slide-to="4"></li>
+                                <li data-target="#testimonialsCarousel" data-slide-to="5"></li>
+                            </ol>
+                            <div class="carousel-inner">
+                                <div class="carousel-item active">
+                                    <div class="card">
+                                        <div class="card-header border-bottom py-2 px-4">
+                                            <div class="icon-wrap align-middle d-inline-block mr-3 pfpicon"></div>
+                                            <div class="align-middle d-inline-block pt-2">
+                                                <div class="h5 m-0">Erickson Avila</div>
+                                                <p class="font-size-sm">People and Culture Senior Manager (KMC)</p>
+                                            </div>
+                                        </div>
+                                        <div class="card-body px-4 pt-0">
+                                            <p class="font-weight-light font-size-md font-italic mb-1">
+                                                "Our partnership with MindNation aligns with our vision. Their comprehensive range of services has played a crucial role in fostering the mental health support we aspire to provide for our teams. MindNation's thought leadership ensures that we receive accurate data, guidance, and strategic insights as we navigate our overall employee well-being campaign."
+                                            </p>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="carousel-item">
+                                    <div class="card">
+                                        <div class="card-header border-bottom py-2 px-4">
+                                            <div class="icon-wrap align-middle d-inline-block mr-3 pfpicon"></div>
+                                            <div class="align-middle d-inline-block pt-2">
+                                                <div class="h5 m-0">DeAnne Leones</div>
+                                                <p class="font-size-sm">Employee Relations - Mitsubishi</p>
+                                            </div>
+                                        </div>
+                                        <div class="card-body px-4 pt-0">
+                                            <p class="font-weight-light font-size-md font-italic mb-1">
+                                                "Because of MindNation, our employees became more self-aware and learned to prioritize their well-being. 
+                                                The consultations, talks, and weekly boosts helped break the stigma about mental health among our employees. 
+                                                With MindNation, we were able to give our employees the well-being support and resources they need."
+                                            </p>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="carousel-item">
+                                    <div class="card">
+                                        <div class="card-header border-bottom py-2 px-4 ">
+                                            <div class="icon-wrap align-middle d-inline-block mr-3 pfpicon"></div>
+                                            <div class="align-middle d-inline-block pt-2">
+                                                <div class="h5 m-0">Leanne A.</div>
+                                                <p class="font-size-sm">MindNation User</p>
+                                            </div>
+                                        </div>
+                                        <div class="card-body px-4 pt-0">
+                                            <p class="font-weight-light font-size-md font-italic mb-1">
+                                                "After [a few] sessions, the improvements are there! I'm surprised that my world view has changed and 
+                                                [my expert] has really made that impact. I'm glad that I get to go to therapy with her. 
+                                                My wellbeing has improved so much."
+                                            </p>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="carousel-item">
+                                    <div class="card">
+                                        <div class="card-header border-bottom py-2 px-4">
+                                            <div class="icon-wrap align-middle d-inline-block mr-3 pfpicon"></div>
+                                            <div class="align-middle d-inline-block pt-2">
+                                                <div class="h5 m-0">Jel Balbin</div>
+                                                <p class="font-size-sm">Human Resources - Employee Engagement (Analog Devices/ADPhils)</p>
+                                            </div>
+                                        </div>
+                                        <div class="card-body px-4 pt-0">
+                                            <p class="font-weight-light font-size-md font-italic mb-1">
+                                                "We want to express our appreciation for the valuable services that MindNation offers. 
+                                                The accessibility and quality of your services have been instrumental in promoting well-being to our employees. 
+                                                The responsiveness and professionalism of the MindNation team is exemplary. 
+                                                Our employees have reported positive experiences with the consultations and have found them to be beneficial in managing their mental health."
+                                            </p>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="carousel-item">
+                                    <div class="card">
+                                        <div class="card-header border-bottom py-2 px-4">
+                                            <div class="icon-wrap align-middle d-inline-block mr-3 pfpicon"></div>
+                                            <div class="align-middle d-inline-block pt-2">
+                                                <div class="h5 m-0">Angélica Rivera</div>
+                                                <p class="font-size-sm">HR Lead Cenam, Caribbean, Andean & South Cone (SoftwareOne)</p>
+                                            </div>
+                                        </div>
+                                        <div class="card-body px-4 pt-0">
+                                            <p class="font-weight-light font-size-md font-italic mb-1">
+                                                "Our partnership with MindNation has empowered SoftwareONE to prioritize well-being of its workforce, 
+                                                offering seamless access to experts along with bi-monthly talks on topics like anxiety management and stress avoidance. 
+                                                This strategic initiative underscores SoftwareONE’s unwavering dedication to fostering employee satisfaction and holistic wellness, 
+                                                recognizing that a content, engaged, and supported team is pivotal to organizational triumph."
+                                            </p>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="carousel-item">
+                                    <div class="card">
+                                        <div class="card-header border-bottom py-2 px-4">
+                                            <div class="icon-wrap align-middle d-inline-block mr-3 pfpicon"></div>
+                                            <div class="align-middle d-inline-block pt-2">
+                                                <div class="h5 m-0">Johanna Marie Sabater</div>
+                                                <p class="font-size-sm">Philippines HR Operations Leader, 3M</p>
+                                            </div>
+                                        </div>
+                                        <div class="card-body px-4 pt-0">
+                                            <p class="font-weight-light font-size-md font-italic mb-1">
+                                                "Since 3M introduced MindNation as its Employee Assistance provider, I have had the opportunity to utilize their diverse range of services. 
+                                                I am able to track my wellness rating, enabling me to focus on my overall well-being. 
+                                                The unwavering support provided by MindNation’s counselors has been invaluable. 
+                                                The fact that my go-to counselor is able to refer to my consultation history and tailor recommendations to my specific needs has been instrumental in my growth."
+                                            </p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+
+
+
+<div class="section-getintouch bg-teal py-3">
+    <div class="container" style="position:relative;">
+        <div class="wrap-bg-shape">
+            <svg xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMaxYMax slice" width="987.187" height="673.229" viewBox="0 0 987.187 673.229" class="bg-shape getintouch-bg-shape-1">
+  <path fill="rgb(0,101,160)" fill-rule="evenodd" d="M627.763521 667.90259086s-246.23811556 50.5-381.61799238-159.5c-135.37987681-210-223.24907987-140.5-223.24907987-140.5s-203.83611641-382 604.86707225-367.5 0 667.5 0 667.5z"/>
+</svg>
+            <svg xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMaxYMax slice" width="987.187" height="673.229" viewBox="0 0 987.187 673.229" class="bg-shape getintouch-bg-shape-2">
+  <path fill="rgb(0,101,160)" fill-rule="evenodd" d="M627.763521 667.90259086s-246.23811556 50.5-381.61799238-159.5c-135.37987681-210-223.24907987-140.5-223.24907987-140.5s-203.83611641-382 604.86707225-367.5 0 667.5 0 667.5z"/>
+</svg>
+        </div>
+        <div class="infront-of-bg-shape">
+            <style>
+
+.tooltip-inner {
+  text-align: left;
+  background-color: #aaa !important; /* Set box color to gray */
+  color: #333 !important; /* Set text color to dark gray */
+}
+
+.bs-tooltip-top .arrow::before, .bs-tooltip-auto[x-placement^="top"] .arrow::before {
+  border-top-color: #aaa !important;
+}
+
+.bs-tooltip-right .arrow::before, .bs-tooltip-auto[x-placement^="right"] .arrow::before {
+  border-right-color: #aaa !important;
+}
+
+
+.bs-tooltip-bottom .arrow::before, .bs-tooltip-auto[x-placement^="bottom"] .arrow::before {
+  border-bottom-color: #aaa !important;
+}
+
+
+.bs-tooltip-left .arrow::before, .bs-tooltip-auto[x-placement^="left"] .arrow::before {
+  border-left-color: #aaa !important;
+}
+
+option:first-of-type {
+  color: #666;
+}
+
+.reg-tooltip .arrow::before {
+  border-top-color: #444444 !important;
+}
+
+</style>
+
+<div class="contact-form-wrap text-white">
+    <div class="text-center">
+            <img src="images/frontend/brain-dude.png" class="header-logo " alt="Get in touch with us logo">
+        <div class="h2 text-white mb-4">Get in touch with us today!</div>
+        </div>
+    <div class="row mx-0 justify-content-center">
+        <div class="col-form">
+            <div class="">
+                <form method="POST" action="#" accept-charset="UTF-8" class="contact-form">
+                <div class="form-title mb-4 text-center">Schedule a 10 minute call</div>
+                <div class="form-response mb-4 text-success" style="display:none"></div>
+                <div class="row px-2">
+                    <div class="col-12 px-2 form-group mb-3 mb-md-4">
+                        <input class="form-control form-control-lg en" placeholder="First Name" name="first_name" type="text">
+                    </div>
+                </div>
+                <div class="row px-2">
+                    <div class="col-12 px-2 form-group mb-3 mb-md-4">
+                        <input class="form-control form-control-lg en" placeholder="Last Name" name="last_name" type="text">
+                    </div>
+                </div>
+                <div class="row px-2">
+                    <div class="col-12 px-2 form-group mb-3 mb-md-4">
+                                            <select class="form-control" name="inquiry_type"><option selected="selected" value="">Select Inquiry Type...</option><option value="Support Inquiry">Support Inquiry</option><option value="Business Inquiry">Business Inquiry</option><option value="Booking Inquiry">Booking Inquiry</option><option value="Customer Care">Customer Care</option></select>
+                    </div>
+                </div>
+                <div class="row px-2 pt-2">
+                    <div class="col-12 px-2 form-group mb-3 mb-md-4">
+                        <input class="form-control form-control-lg en" placeholder="Work Email" name="email" type="email">
+                    </div>
+                </div>
+                <div class="row px-2 pt-2">
+                    <div class="col-12 px-2 form-group mb-3 mb-md-4">
+                        <input class="form-control form-control-lg en" placeholder="Position" name="role" type="text">
+                    </div>
+                </div>
+                <div class="row px-2 pt-2">
+                    <div class="col-12 px-2 form-group mb-3 mb-md-4">
+                        <input class="form-control form-control-lg en" placeholder="Employer" name="company_name" type="text">
+                    </div>
+                </div>
+                <div class="row px-2">
+                    
+                </div>
+                
+                <div class="row px-2">
+                    <div class="col px-2 form-group mb-3 mb-md-4">
+                        <textarea class="form-control form-control-lg en" placeholder="How can we help ?" rows="6" name="message" cols="50"></textarea>
+                    </div>
+                </div>
+                <div class="mt-3 text-center">
+                    <input class="btn btn-lg
+                    btn-min-width-lg mx-auto btn-purple" type="submit" value="Send">
+                </div>
+                <div class="loading mt-3" style="display:none;">
+                    <i class="fa fa-spinner fa-pulse fa-2x fa-fw"></i>
+                    <span class="sr-only">Loading...</span> 
+                </div>
+
+                </form>
+            </div>
+        </div>
+    </div>
+</div>
+        </div>
+    </div>
+</div>
+
+
+
+
+            </main>
+            
+
+
+<footer class="bg-dark text-white pt-9 pb-10 border-multicolor-bottom">
+    <div class="container px-sm-1">
+        <div class="row justify-content-center">
+            <div class="col-logo">
+
+                <div class="footer-logo mb-4 mb-xs-3">
+                    <img src="images/logo/mindnation-logo-h.png" class="logo w-100"
+                        alt="MindNation Logo">
+                </div>
+                <div class="font-weight-light font-size-sm mb-4 en ar-align-right">
+                    MindNation®<br>
+                    MindNation LLC<br>
+                    <div class="font-weight-light text-secondary pr-2 en ar-align-right">
+                            1239 E NEWPORT CENTER DR, SUITE 101,<br>
+                            DEERFIELD BEACH, FLORIDA<br>
+                    </div>
+                    All rights reserved.
+                </div>
+                <ul class="list-inline social-links">
+                    <li>
+                        <a href="https://facebook.com/mindnation" target="_blank"><svg xmlns="http://www.w3.org/2000/svg" id="Layer_1" data-name="Layer 1" viewBox="0 0 60 60" class="fb"><defs><style>.cls-1{fill:#3b5998;}.cls-2{fill:#fff;}</style></defs><title>MindNation (UI demo)</title><circle class="cls-1" cx="30" cy="29.9" r="30"/><path class="cls-2" d="M25.4,48h7.33V30.24h4.89l.65-6.11H32.73V21.06c0-1.59.15-2.45,2.44-2.45h3.06V12.49H33.34c-5.88,0-7.94,3-7.94,8v3.67H21.73v6.12H25.4Z"/></svg></a>
+                    </li>
+                    <li>
+                        <a href="https://twitter.com/mindnation" target="_blank"><svg xmlns="http://www.w3.org/2000/svg" width="100" height="100" viewBox="0 0 100 100" fill="none" class="twitter">
+<circle cx="50" cy="50" r="50" fill="#323232"/>
+<path d="M25.1141 27L44.4251 52.8146L25 73.8085H29.3642L46.3648 55.4388L60.1135 73.8085H74.9747L54.5798 46.5392L72.6642 27H68.3L52.6401 43.915L39.9753 27H25.1141ZM31.5321 30.2233H38.3779L68.5567 70.5567H61.7109L31.5321 30.2233Z" fill="white"/>
+</svg></a>
+                    </li>
+                    <li>
+                        <a href="https://instagram.com/mindnation" target="_blank"><svg xmlns:x="&ns_extend;" xmlns:i="&ns_ai;" xmlns:graph="&ns_graphs;" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" id="Layer_1" x="0px" y="0px" viewBox="0 0 60 60" style="enable-background:new 0 0 60 60;" xml:space="preserve" class="ig">
+<style type="text/css">
+	.st0{fill:#C32AA3;}
+	.st1{fill:#FFFFFF;}
+</style>
+<switch>
+	<foreignObject requiredExtensions="&ns_ai;" x="0" y="0" width="1" height="1">
+		<i:pgfRef xlink:href="#adobe_illustrator_pgf">
+		</i:pgfRef>
+	</foreignObject>
+	<g i:extraneous="self">
+		<circle class="st0" cx="30" cy="30" r="30"/>
+		<g>
+			<path class="st1" d="M43,17.1c-1.7-1.7-4.1-2.6-6.5-2.6H23.6c-5.5,0-9.1,3.7-9.1,9.1v12.8c-0.1,2.5,0.8,4.9,2.6,6.7     c1.8,1.7,4.1,2.5,6.5,2.5h12.7c2.4,0.1,4.8-0.8,6.5-2.5c1.7-1.8,2.6-4.2,2.6-6.7V23.6C45.6,21.2,44.7,18.8,43,17.1z M40.9,41     c-1.2,1.1-2.9,1.7-4.6,1.6H23.6c-1.7,0.1-3.3-0.5-4.5-1.6c-1.2-1.3-1.8-2.9-1.8-4.7V23.5c-0.1-1.7,0.5-3.3,1.7-4.5     c1.2-1.1,2.9-1.7,4.5-1.6h12.8c1.7-0.1,3.4,0.5,4.6,1.7c1.1,1.3,1.7,2.9,1.6,4.5l0,12.9C42.7,38.1,42.1,39.8,40.9,41z"/>
+			<path class="st1" d="M38.2,19.7c-1,0-1.9,0.8-1.9,1.9s0.8,1.9,1.9,1.9c0,0,0,0,0.1,0c1,0,1.8-0.9,1.8-1.9     C40.1,20.6,39.3,19.7,38.2,19.7z"/>
+			<path class="st1" d="M29.9,22c-4.4,0-7.9,3.6-7.9,8c0,4.4,3.6,7.9,8,7.9c4.4,0,7.9-3.6,7.9-7.9C37.9,25.5,34.3,22,29.9,22z      M29.9,35L29.9,35c-2.8,0.1-5.1-2.2-5.1-5.1c0-2.8,2.3-5.1,5.1-5.1c2.8,0,5.1,2.3,5.1,5.1C35,32.7,32.7,35,29.9,35z"/>
+		</g>
+	</g>
+</switch>
+<i:pgf id="adobe_illustrator_pgf">
+	<![CDATA[
+	eJzdfWd7MrnO8Pt5r4v/AKkQ2nRKKjWNJCSkN0KZJNwhQAbY3ft8eH/7K3uaZ8ZTKHvefZ7dc7Iw
+YyRblmRJluz1SL2RLHSHbTnJp5hw6I/19ZIityZDJR/Gj8PH/f50PFHQo+hVLMxmUgxqVTjONrWW
+t7Iy7g0H+TDHphj1bRX9PnrYkvv14UcvFo7G0NPr3qQvw/Pjw9T4z4+YgQx+XG5N4I2QzqQ5hmPC
+fJ4Vw/Uz3KI1+LM1Hvf+A+9Zic/y6GFxOB10e4OP4vDvfJiBfzmGDUsY9VHvSh5b36eYHPyTFTIC
+y7FMTqA84Rgmlcnkshk+yzKsmNOAlYed6bc8mNSVYUcej0vD/lAZ58Ol361B+Kz1AW9a0KxwLDar
+vb4Mo/5uTcIsj4lQOGa5ZnHa63fPp99tGQjCcTx+zjcxoJsxQABg6DN+nmkef8OjhjyZQN8BD+7D
+1WGRRK+OlwlHn67kjx6eGaDfS0yHrAxH3y3la6y2kxh1JOjVtfw96gOdMVF4JiWGuRz8MT7pzWAk
+uEmSE5hwkudhOhj4f06HYxJF/rMn/5UPnw8HskaGgjJpqFMlCPAj/Fd7dTXty8rNoDeBrkn4WU6l
+w9mwK/fhFyaIar/1MdYHypp/tRbXLeVDnsA0D/vTCea8rIEFaF1r/ZbRLKkA2UyzCIQaAK7BBHrd
+7L03/1Q5tvkxybMZrV2ueTGSB9fDWzykpCSkJPMfaMTYHkhhVuSkcDYLH7K4i1kxzHKi0WvW/Kt3
+pNCfyMoApkDvzH8Nc2XQbWpyKnct2EWMHeHW6ZZBXFcHRrxQekC4fJIDpEk+x2lMeqj0uiaPZrhw
+Vv2DpygFU4H+Ydkcx+S4XNAnOfxPRmLFLCtwQZ5otANemcBgjOnmmqUzQoKY1FkDjQcIUBp+I7Yd
+YwWCWALEqj/80N6aX/A7ADEdaQRS+Qe4vK70Bghw6I9z9V22We9P4eWhMpyOjgfvw9AfUVVt3sod
+UI0gCt3wRfsXfAEliKU7fK20OgADvhttUq3eKOYDEMapyGH1LfwWf9X/G+T3Zfkd1JMJQH1aGfwp
+94cjArDaLgjEer81aClh/MIAWOv9CW9aQCcTJGooT+4DwQQOHAFZMBTcxgbfowHxKgiqWm/gAIGf
+tZTJX0PlC02Yufal5L9lP4iNL3nS+bTD1J7ODbXemnyGi3150B0bVFC/mhRGVFefBRl54/d3e9jv
+jb8NeOSTOvS01+nLjd/jiRyIEUqtfr/3obRGn71OuKhMx5/h6+Gwb0CnvDd6Tr7Dr9AvA3EKEntl
+cDFQ6ePEqjWwI4TlRf3Nvxib8SsaJnj5PwlLo4MpQ8NhfWXg0R7/C7Hok1zp9kB4XRSUZ5vGXy1Q
+BrVe20dQEZnfe4Mu9Lsx7U1kU5aG3yNk3IYbn62RjMVVb9kwQYp4wSdWrGTSdy3Lqe+QBTf53Zdh
+mUyfDoZ/DfC3cB469QRrQ2van7zEwunz1rccTkCbRg+sStloxIQv0B/TFGHD9y305Ar+pDJCLsOx
+ggT/FXISWCwpKZNjcwKXYUVJELICfsLAO0ngxGxOlJBxkGNYQcywOUZkeYllNeD3BQTW+PYbfTuB
+T7/g2V9gNYXPwk8vTLgbgpeAHPekCx1WF6ft0B/hNIwHfcCDB4IRQ/enYb3VBytDVgdbby97dHbz
+HlPz/j9oFux2f70D/y+afTZ6NtuE1wCoZZKdhFGbzMlfLKO+VNcaBOr/6M8BmP2pGwat07oPAn4j
+8sCaaf0B4kH0tddB5Gkpv7UH92e1c/AzXF5vh6N/f/cH0CAJ4qv02tOJDKttAjcuKErrvwpmSViI
+dp1PcEMVeaC14sLpYyCV8Rr9mfxG6gS/jm4Mxs0/W8p4GwS9ARgGH9a2f7b6U6MxejF2aTgALaG1
+03oztn79H0+qAThUQajUH3a+5G4gMulNE/+KAbZ7OJLCBhkk8Az4Ted4NAEGSjZfJlMsThTWmyjB
+SNFrtftyIMkIMtP/3xlhdqWQ/zO4WkBt/x0Mj8bZAQdt+P0vUH//KIvmxy1ku6E1FOQwOKf+N+QG
+OvRv68//LlEev//1L+Dv/wGafNzvdf73qHHn1kf6Sm71vRgg2OT/S9T37OP7HWh8v/8l4xNz4DCi
+2LkIHmQmm/Md3qfc+/gMpEuNpv+KgaIdOQntyIk8LzF81negf/W6k89A49Ra/iuGCfqpOBx6jas9
+nIAtUpPfJ+p+TKAhOn/0rzE7sD5tDKdKR8bbtP8OuwOWw39FP77lSasLBtkSOpNbuDOrXS2qEojn
+iNZW1kYxnvC7uk8nK+GRIo9l5U85PPxTVkYovDP2+UWn3xuFO0NkrP4dVuQPkFDjJwyjDdP2G6U1
+nshK8k+8xxZut/qtQccY2NOZ3O1Nv8PmHjKKad4Meh0YlT5SAMiGjbgS3hAMVw34dTSKSZjwXlmR
+0ZVU4TgXPpPHn+Er3Ivef3CwjkCn/QRtrBM/uZhORtOJ34+IATv6V2sNPqZol7E+HKGAszpcWBTx
+P2H9AzGfjdvDJtr9LQ7/vn+wYUDJBAVFbhXwphrNfLPryywrsWH8Bw+rPuzhbeZmOIq3/y3KSMdS
+7o1H/dbvsxbaHVM7XFAm7WFL6YZZ57SQFNeJVy9caY8kFDw1cV/J/evhlYpW7Ud9OO6hLuPXnNEV
+aYZfsXZ2PR7rHdaCp+dOs9BBKZ5hiZQTaalUA2EZ/Z6VdI4cmDkIyQqOPJp/lq7bYWPYmC91Wqi5
+SASffxWOq9N+X5cXLRkC3mq/yLI54FxBcM4Bsa+MUh+ajUnL6LL2YyFryLG9NZIt6ABM14TQQILo
+1h6t2dVWRy4MPvr+ra+QxWZvLrp2Bje/GLU6vYlOKUkUeVHjKWrzKyMWyXg1K5rrBs9lpIxX20NF
+Nu0jiWMFl8aIFmRb94FV+8OhYh2YVy9wc3Ngvk2JwQlgdrv1F7e1dDira1yGY0XPOa/8PTGXzoC/
+w8S0/NBtilDelSFdAVi80zK4iXOn+hHKXhkOjki/gXdtXZL7fZQcZiyXXg1LYBoSg/Ka9ff3sTzx
+5RBsCzs434PxTPYQs7ks69GS4A7Opdk1EX2RXFZhtNrCKnxHeCd+bS2UZ1ysp+F00kd5LRP576BN
+xxNl+GV4BmRriWjdGkx64Va/1zJcCPsix0v6dIxaXZ2cGZ1I3VEvZUfx3Rrr65kuZZ1hXzF4V2s2
+Hg0dY4GeEOGnwnG4MJ0MDWPKUI6cwGUNCyqH8nLURbODchHDHNiX3aBNP0g9RjScKK3BeNQCU7zz
+Gxr1uuExwfeuEJ3kzoVHrRFQetz7nvZbhA1Iam1K11hiFOTssWHdRg/3wKpsTeRwG6UN4Xy0YGNu
+m8zuAvlrMOx8ASfByIeGDerbYQKub1uS7qylE3Xdt7gGZsc5GK12r2/KPM4gNkDrxoCaY0zoJiac
+FBnGV02CPdNCX7Aeum0NeuNPoCRpGHgumTgv7rY37qldRHaF3gFsjWRyAawRE9L1cESiDm7QmCCK
+OGxggSJlWMtShMEGgkglSCYnMik1kTOXzXF8OMuzki88pGVxB9HSEGjBIwzn40FX/rshd4YDX0PG
+9qNqTxkbhBB4gxAsk8kG67hJ2sA9x8zkwRpuvzNotChHGYDmZigDgpOfMhnWmP9MVgjITwgglZ1o
+ATsjNwRepSt/j4bKBO3gFMZgJoxP5d/GGgFYO0OlK3cpsMLp8+HE+t7i37NcGFaYQ6XV7SGd1xp0
+NYff08VXf4WzTFGCHfoVVlSOX1lxseFKvTE7MvVnQbDpOhRMi/rHu129w1O9doDy6r41sq1s8LA6
+HEyuKVFODOpvLY+Q8hIt2aeyYnd24U35uqwP0nyIs5IIPJz5qjIAz9dc18g33225q5oF9I7Xhp2W
+lTr6W1heOr2x+UqHWgNouht6XLYTqXDMMWagpt77W+4Dg7/jpHBrS4cd/jn866jXdZDR0W7gNgmN
+aXusZsNTpg6nFCKfGoyVjgMJWnoHQzNKF+4NcBAOueyUxipvl1CorqSF6q4soTqrGYnsM2Q/FpD9
+aHbPJTRHxOQwGs84nBkfw20v7GFGa0eQjNB6wtiHdqEZx9emHZ0RbbhUtkqrmf3hoiXq6KCVDrBh
+sbb9KaDKtRcJ/FSZLldpcxcg/WvYTrV7k+8Wis86Io6qUiHbjz6+v1KgV+Xu8P09pW446Aaca3tc
+muRoz1K6YwU/HcsgQEX0dRxzH8NonBrIHy0iWklr9T6YpMYgF0SgmtLdcQp5OgN5PPboJQLV7X8P
+u374uv2R8j608CCt92CkTHBGmUXT2Rr15T/lvjcc4Adb710a9lkk0i27UeLo1jfiirEzCO2YslHr
+Q+4N3od6uxQnunJDV35HAkDuxwVgtT4YA3696IB/HBziZJbGitXlpuNXiBxdj7YdpZuagKlmKB0a
+j6FG405nMPbCqjYa9TtGBNQZ/nX0EkR+gmoydeQMdfgq6FZfTv3pN2x5gCytrhcxETS0pPRbo9Tn
+DH1VU7Lee30vScMtx8goCNoFfUiGJicb/j1KWTeOfCn06aXRxqBfkUoONurxpK8NejTqeoBF7bpq
+eNxsGAA2NEZ6q09s4gX5FVpIURGjY7l165P6A69JGynaQL2IB400iB6gYMJQUKplXcmxMU1r++FY
+6WiooSGoZeCXiRoW89U9KErRbim65uUZF/QKbaH1WAj1EE2Gvr4ChXqowtCioXiftqbq82tJqN1M
+jnNra8khyYg+MC1WACo9hNWgG27/DpcVWMIVH7UAYAg+dCHycNQZerfQJtcaHqWaR5iXW2PVSgrS
+dkjoK86rYVvLhAgihuhHPuPu9JUUYZQEsMdIngnQ3GSbAI19Fmw8SWMvdYImCfwKw0Am6pA86ARy
+2JexGXxuoRZFfzs4173ZX0Nyv4FKfNQMh4D9cdqBuSG1WkhUPurK497HIIjFAUbX6HOo/EeXUs6t
+4VBB8QZfkMBshpPY7rc6Xz6NdW06GhrmMG31RT0YafvDvsu58mGsvRLrqp18LU0dlm4W8PQFH1nY
+n62urBheG026gW3H0xE2nP/6BJ95aHJwkPwTGyhynR5fHRbDx5WSxOYkKcmlKGkSllF9g5YhdRHV
+zPwmVYbpcJJtlK4ytq7VProK/6A1GBi7NTQ6AWZkIzij5g5IDvuS3ux9Ouh4+XZqI81/9vSQMOXU
+LYXh5NPTjMFqrDv1prAOrPP9W5eSbWPrAsVYCnrzMHLhKZED1fn3CLP4hjE9F7d+X99t8SILaj/+
+6o1A2gde0o7aKTI6bkNGPfAiH2qKNHZr4sWkZEc9ORU3BBMD1PBHQPMW/UQfPPkz6wSdDNuoRpec
+HsYxPT6hIrWRT6zI2tgRxHLyBD2cRLRrtP6Uz2Dd7AHXFGyzbAZhB63R3SeoirPhn0Ci5qg1+fRt
+NJY/8NEaAXEW+v2GjNZmQ5S3KYxKVObayj3RkNU6UERg/WXojzR6QT5CAlBolI6Psw==
+	]]>
+	<![CDATA[
+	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
+	]]>
+	<![CDATA[
+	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
+	]]>
+	<![CDATA[
+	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
+	]]>
+	<![CDATA[
+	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
+	]]>
+	<![CDATA[
+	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
+QT8yfrC+Xrmohv74f6Sr0Mg=
+	]]>
+</i:pgf>
+</svg></a>
+                    </li>
+                    <li>
+                        <a href="https://www.linkedin.com/company/themindnation/" target="_blank"><svg xmlns="http://www.w3.org/2000/svg" id="Layer_1" data-name="Layer 1" width="60" height="60" viewBox="0 0 60 60" class="linkedin">
+  <title>MindNation (UI demo)</title>
+  <circle cx="30" cy="29.9" r="30" style="fill: #007bb5"/>
+  <path d="M21.88,41.86H15.75V21.42h6.13Zm22.48,0H38.23V30.94q0-4.26-3-4.26a3,3,0,0,0-3.11,2.38v12.8H26V21.42h4.8l.37,4.09h.13a6.82,6.82,0,0,1,6-3.43,6.35,6.35,0,0,1,5.08,2,8.84,8.84,0,0,1,1.95,6.19Z" style="fill: #fff"/>
+  <ellipse cx="18.81" cy="16.31" rx="3.17" ry="3.07" style="fill: #fff"/>
+</svg></a>
+                    </li>
+
+                </ul>
+
+            </div>
+            <div class="col-address">
+                <div class="font-weight-bold mb-2 no-mobile en ar-align-right">Our Office</div>
+
+                <div class="address-wrap">
+                    <div class="pin-wrap"><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="18" height="22" viewBox="0 0 18 22" class="pin">
+  <defs>
+    <rect id="rect-1" width="18" height="22" x="0" y="0"/>
+    <mask id="mask-2" maskContentUnits="userSpaceOnUse" maskUnits="userSpaceOnUse">
+      <rect width="18" height="22" x="0" y="0" fill="black"/>
+      <use fill="white" xlink:href="#rect-1"/>
+    </mask>
+  </defs>
+  <g>
+    <use fill="none" xlink:href="#rect-1"/>
+    <g mask="url(#mask-2)">
+      <path fill="rgb(255,255,255)" fill-rule="evenodd" d="M2.25 7.3334961C2.25 3.68847655 5.2720642.73339843 9 .73339843s6.75 2.95507812 6.75 6.60009765c0 4.71533204-6.04501343 9.19580078-6.2999878 9.38671875-.2666931.1953125-.6333313.1953125-.9000244 0C8.29501342 16.52929687 2.25 12.04882812 2.25 7.3334961zM6 7.3330078c0 1.62011719 1.34313965 2.93359375 3 2.93359375s3-1.31347656 3-2.93359375c0-1.6196289-1.34313965-2.93310547-3-2.93310547S6 5.71337891 6 7.33300781z"/>
+      <text font-size="0" style="white-space:pre">
+        <tspan x="0" y="29.933" fill="rgb(0,0,0)" font-family="Arial" font-size="5" font-weight="700" style="white-space:pre;text-transform:none">Created by Yoyon </tspan> <tspan x="0" y="35.933" fill="rgb(0,0,0)" font-family="Arial" font-size="5" font-weight="700" style="white-space:pre;text-transform:none">Pujiyono</tspan>
+      </text>
+      <text font-size="0" style="white-space:pre">
+        <tspan x="0" y="33.6" fill="rgb(0,0,0)" font-family="Arial" font-size="5" font-weight="700" style="white-space:pre;text-transform:none">from the Noun </tspan> <tspan x="0" y="39.6" fill="rgb(0,0,0)" font-family="Arial" font-size="5" font-weight="700" style="white-space:pre;text-transform:none">Project</tspan>
+      </text>
+    </g>
+  </g>
+</svg></div>
+
+                    <div class="address-text font-size-sm">
+                        <div class="mb-2 en ar-align-right">MindNation HQ</div>
+                        <div class="font-weight-light text-secondary pr-2 en ar-align-right">
+                            FLORIDA, USA<br>
+                            MANILA, Philippines<br>
+                            SINGAPORE, Singapore<br>
+                            <a href="mailto:sea@mindnation.com" class="font-size-xs">sea@mindnation.com</a><br>
+                            COLOMBIA<br>
+                            <a href="mailto:latam@mindnation.com">latam@mindnation.com</a>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+            <div class="col-footer-links">
+                <div class="row footer-nav justify-content-center justify-content-lg-end">
+                    
+                    <div class="col-12 col-sm-3 col-links">
+                        <div class="font-weight-bold mb-3 en ar-align-right">Partners</div>
+                        <ul class="footer-links font-weight-light font-size-sm">
+                            <li class="en ar-align-right"><a class="hash-link" href="#benefits">Benefits</a></li>
+                            <li class="en ar-align-right"><a class="hash-link" href="#solutions">Solutions</a></li>
+                            <li class="en ar-align-right"><a class="hash-link" href="#" data-demo-off>Blog</a></li>
+                        </ul>
+                    </div>
+                    <div class="col-12 col-sm-3 col-links">
+                        <div class="font-weight-bold mb-3 en ar-align-right">Members</div>
+                        <ul class="footer-links font-weight-light font-size-sm">
+                            <li class="en ar-align-right"><a href="#" data-trigger="auth" data-target="#registerDiv">Get Started</a></li>
+                            <li class="en ar-align-right"><a href="#" data-trigger="auth" data-target="#loginDiv">Log in</a></li>
+                        </ul>
+                    </div>
+                    <div class="col-12 col-sm-3 col-links">
+                        <div class="font-weight-bold mb-3 en ar-align-right">Support</div>
+                        <ul class="footer-links font-weight-light font-size-sm">
+                            <li class="en ar-align-right"><a href="#" data-demo-off>Terms</a></li>
+                            <li class="en ar-align-right"><a href="#" data-demo-off>Privacy Policy</a></li>
+                            <li class="en ar-align-right"><a href="#" data-demo-off>FAQ</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</footer>        </div>
+        
+<div class="modal" id="contactModal"  tabindex="-1" role="dialog"
+     aria-hidden="true">
+    <div class="wrap-bg-shape" >
+
+        <svg xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMaxYMax slice" width="987.187" height="673.229" viewBox="0 0 987.187 673.229" class="fill-blue bg-shape contact-bg-shape-1">
+  <path fill="rgb(0,101,160)" fill-rule="evenodd" d="M627.763521 667.90259086s-246.23811556 50.5-381.61799238-159.5c-135.37987681-210-223.24907987-140.5-223.24907987-140.5s-203.83611641-382 604.86707225-367.5 0 667.5 0 667.5z"/>
+</svg>
+        <svg xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMaxYMax slice" width="987.187" height="673.229" viewBox="0 0 987.187 673.229" class="fill-orange bg-shape contact-bg-shape-2">
+  <path fill="rgb(0,101,160)" fill-rule="evenodd" d="M627.763521 667.90259086s-246.23811556 50.5-381.61799238-159.5c-135.37987681-210-223.24907987-140.5-223.24907987-140.5s-203.83611641-382 604.86707225-367.5 0 667.5 0 667.5z"/>
+</svg>
+
+
+        <div class="logo-wrap">
+            <a href="#" data-dismiss="modal">
+                <img src="images/logo/mindnation-logo.png" class="logo" alt="MindNation Logo">
+            </a>
+        </div>
+        <div class="modal-close" data-dismiss="modal"></div>
+
+
+        <div class="modal-dialog  modal-xl" role="document">
+            <div class="modal-content">
+                <div class="wrap-bg-shape">
+                    <svg xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMaxYMax slice" width="987.187" height="673.229" viewBox="0 0 987.187 673.229" class="fill-teal bg-shape contact-content-bg-shape-1">
+  <path fill="rgb(0,101,160)" fill-rule="evenodd" d="M627.763521 667.90259086s-246.23811556 50.5-381.61799238-159.5c-135.37987681-210-223.24907987-140.5-223.24907987-140.5s-203.83611641-382 604.86707225-367.5 0 667.5 0 667.5z"/>
+</svg>
+                    <svg xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMaxYMax slice" width="987.187" height="673.229" viewBox="0 0 987.187 673.229" class="fill-yellow bg-shape contact-content-bg-shape-2">
+  <path fill="rgb(0,101,160)" fill-rule="evenodd" d="M627.763521 667.90259086s-246.23811556 50.5-381.61799238-159.5c-135.37987681-210-223.24907987-140.5-223.24907987-140.5s-203.83611641-382 604.86707225-367.5 0 667.5 0 667.5z"/>
+</svg>
+                </div>
+                <div class="modal-body">
+                    <style>
+
+.tooltip-inner {
+  text-align: left;
+  background-color: #aaa !important; /* Set box color to gray */
+  color: #333 !important; /* Set text color to dark gray */
+}
+
+.bs-tooltip-top .arrow::before, .bs-tooltip-auto[x-placement^="top"] .arrow::before {
+  border-top-color: #aaa !important;
+}
+
+.bs-tooltip-right .arrow::before, .bs-tooltip-auto[x-placement^="right"] .arrow::before {
+  border-right-color: #aaa !important;
+}
+
+
+.bs-tooltip-bottom .arrow::before, .bs-tooltip-auto[x-placement^="bottom"] .arrow::before {
+  border-bottom-color: #aaa !important;
+}
+
+
+.bs-tooltip-left .arrow::before, .bs-tooltip-auto[x-placement^="left"] .arrow::before {
+  border-left-color: #aaa !important;
+}
+
+option:first-of-type {
+  color: #666;
+}
+
+.reg-tooltip .arrow::before {
+  border-top-color: #444444 !important;
+}
+
+</style>
+
+<div class="contact-form-wrap text-white">
+    <div class="text-center">
+            <img src="images/frontend/brain-dude.png" class="header-logo " alt="Get in touch with us logo">
+        <div class="h2 text-white mb-4">Mind getting started?</div>
+        </div>
+    <div class="row mx-0 justify-content-center">
+        <div class="col-form">
+            <div class="">
+                <form method="POST" action="#" accept-charset="UTF-8" class="contact-form">
+                <div class="form-title mb-4 text-center">Step#1: Reach out!</div>
+                <div class="form-response mb-4 text-success" style="display:none"></div>
+                <div class="row px-2">
+                    <div class="col-12 px-2 form-group mb-3 mb-md-4">
+                        <input class="form-control form-control-lg en" placeholder="First Name" name="first_name" type="text">
+                    </div>
+                </div>
+                <div class="row px-2">
+                    <div class="col-12 px-2 form-group mb-3 mb-md-4">
+                        <input class="form-control form-control-lg en" placeholder="Last Name" name="last_name" type="text">
+                    </div>
+                </div>
+                <div class="row px-2">
+                    <div class="col-12 px-2 form-group mb-3 mb-md-4">
+                                            <select class="form-control" name="inquiry_type"><option selected="selected" value="">Select Inquiry Type...</option><option value="Support Inquiry">Support Inquiry</option><option value="Business Inquiry">Business Inquiry</option><option value="Booking Inquiry">Booking Inquiry</option><option value="Customer Care">Customer Care</option></select>
+                    </div>
+                </div>
+                <div class="row px-2 pt-2">
+                    <div class="col-12 px-2 form-group mb-3 mb-md-4">
+                        <input class="form-control form-control-lg en" placeholder="Work Email" name="email" type="email">
+                    </div>
+                </div>
+                <div class="row px-2 pt-2">
+                    <div class="col-12 px-2 form-group mb-3 mb-md-4">
+                        <input class="form-control form-control-lg en" placeholder="Position" name="role" type="text">
+                    </div>
+                </div>
+                <div class="row px-2 pt-2">
+                    <div class="col-12 px-2 form-group mb-3 mb-md-4">
+                        <input class="form-control form-control-lg en" placeholder="Employer" name="company_name" type="text">
+                    </div>
+                </div>
+                <div class="row px-2">
+                    
+                </div>
+                
+                <div class="row px-2">
+                    <div class="col px-2 form-group mb-3 mb-md-4">
+                        <textarea class="form-control form-control-lg en" placeholder="How can we help ?" rows="6" name="message" cols="50"></textarea>
+                    </div>
+                </div>
+                <div class="mt-3 text-center">
+                    <input class="btn btn-lg
+                    btn-min-width-lg mx-auto btn-orange" type="submit" value="Send">
+                </div>
+                <div class="loading mt-3" style="display:none;">
+                    <i class="fa fa-spinner fa-pulse fa-2x fa-fw"></i>
+                    <span class="sr-only">Loading...</span> 
+                </div>
+
+                </form>
+            </div>
+        </div>
+    </div>
+</div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+        
+<div class="modal fade" id="sendAnEmailModal"  tabindex="-1" role="dialog"
+     aria-hidden="true">
+    <div class="wrap-bg-shape" >
+
+        <svg xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMaxYMax slice" width="987.187" height="673.229" viewBox="0 0 987.187 673.229" class="fill-blue bg-shape contact-bg-shape-1">
+  <path fill="rgb(0,101,160)" fill-rule="evenodd" d="M627.763521 667.90259086s-246.23811556 50.5-381.61799238-159.5c-135.37987681-210-223.24907987-140.5-223.24907987-140.5s-203.83611641-382 604.86707225-367.5 0 667.5 0 667.5z"/>
+</svg>
+        <svg xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMaxYMax slice" width="987.187" height="673.229" viewBox="0 0 987.187 673.229" class="fill-orange bg-shape contact-bg-shape-2">
+  <path fill="rgb(0,101,160)" fill-rule="evenodd" d="M627.763521 667.90259086s-246.23811556 50.5-381.61799238-159.5c-135.37987681-210-223.24907987-140.5-223.24907987-140.5s-203.83611641-382 604.86707225-367.5 0 667.5 0 667.5z"/>
+</svg>
+
+
+        <div class="logo-wrap">
+            <a href="#" data-dismiss="modal">
+                <img src="images/logo/mindnation-logo.png" class="logo" alt="MindNation Logo">
+            </a>
+        </div>
+        <div class="modal-close" data-dismiss="modal"></div>
+
+
+        <div class="modal-dialog  modal-xl" role="document">
+            <div class="modal-content">
+                <div class="wrap-bg-shape">
+                    <svg xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMaxYMax slice" width="987.187" height="673.229" viewBox="0 0 987.187 673.229" class="fill-teal bg-shape contact-content-bg-shape-1">
+  <path fill="rgb(0,101,160)" fill-rule="evenodd" d="M627.763521 667.90259086s-246.23811556 50.5-381.61799238-159.5c-135.37987681-210-223.24907987-140.5-223.24907987-140.5s-203.83611641-382 604.86707225-367.5 0 667.5 0 667.5z"/>
+</svg>
+                    <svg xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMaxYMax slice" width="987.187" height="673.229" viewBox="0 0 987.187 673.229" class="fill-yellow bg-shape contact-content-bg-shape-2">
+  <path fill="rgb(0,101,160)" fill-rule="evenodd" d="M627.763521 667.90259086s-246.23811556 50.5-381.61799238-159.5c-135.37987681-210-223.24907987-140.5-223.24907987-140.5s-203.83611641-382 604.86707225-367.5 0 667.5 0 667.5z"/>
+</svg>
+                </div>
+                <div class="modal-body">
+                    <style>
+
+.tooltip-inner {
+  text-align: left;
+  background-color: #aaa !important; /* Set box color to gray */
+  color: #333 !important; /* Set text color to dark gray */
+}
+
+.bs-tooltip-top .arrow::before, .bs-tooltip-auto[x-placement^="top"] .arrow::before {
+  border-top-color: #aaa !important;
+}
+
+.bs-tooltip-right .arrow::before, .bs-tooltip-auto[x-placement^="right"] .arrow::before {
+  border-right-color: #aaa !important;
+}
+
+
+.bs-tooltip-bottom .arrow::before, .bs-tooltip-auto[x-placement^="bottom"] .arrow::before {
+  border-bottom-color: #aaa !important;
+}
+
+
+.bs-tooltip-left .arrow::before, .bs-tooltip-auto[x-placement^="left"] .arrow::before {
+  border-left-color: #aaa !important;
+}
+
+option:first-of-type {
+  color: #666;
+}
+
+.reg-tooltip .arrow::before {
+  border-top-color: #444444 !important;
+}
+
+</style>
+
+<div class="contact-form-wrap text-white">
+    <div class="text-center">
+            <img src="images/frontend/brain-dude.png" class="header-logo " alt="Get in touch with us logo">
+        <div class="h2 text-white mb-4">Formal emails can be tough.</div>
+        </div>
+    <div class="row mx-0 justify-content-center">
+        <div class="col-form">
+            <div class="">
+                <form method="POST" action="#" accept-charset="UTF-8" class="contact-form">
+                <div class="form-title mb-4 text-center">Just fill in these details and we can do a quick chat!</div>
+                <div class="form-response mb-4 text-success" style="display:none"></div>
+                <div class="row px-2">
+                    <div class="col-12 px-2 form-group mb-3 mb-md-4">
+                        <input class="form-control form-control-lg en" placeholder="First Name" name="first_name" type="text">
+                    </div>
+                </div>
+                <div class="row px-2">
+                    <div class="col-12 px-2 form-group mb-3 mb-md-4">
+                        <input class="form-control form-control-lg en" placeholder="Last Name" name="last_name" type="text">
+                    </div>
+                </div>
+                <div class="row px-2">
+                    <div class="col-12 px-2 form-group mb-3 mb-md-4">
+                                            <select class="form-control" name="inquiry_type"><option selected="selected" value="">Select Inquiry Type...</option><option value="Support Inquiry">Support Inquiry</option><option value="Business Inquiry">Business Inquiry</option><option value="Booking Inquiry">Booking Inquiry</option><option value="Customer Care">Customer Care</option></select>
+                    </div>
+                </div>
+                <div class="row px-2 pt-2">
+                    <div class="col-12 px-2 form-group mb-3 mb-md-4">
+                        <input class="form-control form-control-lg en" placeholder="Work Email" name="email" type="email">
+                    </div>
+                </div>
+                <div class="row px-2 pt-2">
+                    <div class="col-12 px-2 form-group mb-3 mb-md-4">
+                        <input class="form-control form-control-lg en" placeholder="Position" name="role" type="text">
+                    </div>
+                </div>
+                <div class="row px-2 pt-2">
+                    <div class="col-12 px-2 form-group mb-3 mb-md-4">
+                        <input class="form-control form-control-lg en" placeholder="Employer" name="company_name" type="text">
+                    </div>
+                </div>
+                <div class="row px-2">
+                    
+                </div>
+                
+                <div class="row px-2">
+                    <div class="col px-2 form-group mb-3 mb-md-4">
+                        <textarea class="form-control form-control-lg en" placeholder="How can we help ?" rows="6" name="message" cols="50"></textarea>
+                    </div>
+                </div>
+                <div class="mt-3 text-center">
+                    <input class="btn btn-lg
+                    btn-min-width-lg mx-auto btn-orange" type="submit" value="Send">
+                </div>
+                <div class="loading mt-3" style="display:none;">
+                    <i class="fa fa-spinner fa-pulse fa-2x fa-fw"></i>
+                    <span class="sr-only">Loading...</span> 
+                </div>
+
+                </form>
+            </div>
+        </div>
+    </div>
+</div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+        <div id="wbQuizModal" class="modal wb-quiz-modal fade admin-edit-form" tabindex="-1" role="dialog" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered" role="document">
+        <div class="modal-content">
+            <div class="modal-header">
+            <h5 class="modal-title" id="wbQuizModal"></h5>
+                <button type="button" class="close" data-dismiss="modal" aria-label="Close" onclick="setWBQUizModalFlag()">
+                    <span aria-hidden="true">&times;</span>
+                </button>
+            </div>
+            <div class="modal-body text-center">
+                <h5 class="en">Your WellBeing Capital</h5>
+                <div class="d-flex illustrations flex-wrap justify-content-center">
+                    <div class="d-flex flex-column">
+                        <img class="w-100 mt-auto" src="images/frontend/wb-quiz/physical-logo.png"/>
+                        <label class="physical mt-auto en">PHYSICAL</label>
+                    </div>
+                    <div class="d-flex flex-column">
+                        <img class="w-100 mt-auto" src="images/frontend/wb-quiz/emotional-logo.png"/>
+                        <label class="emotional mt-auto en">EMOTIONAL</label>
+                    </div>
+                    <div class="d-flex flex-column">
+                        <img class="w-100 mt-auto" src="images/frontend/wb-quiz/mental-logo.png"/>
+                        <label class="mental mt-auto en">MENTAL</label>
+                    </div>
+                    <div class="d-flex flex-column">
+                        <img class="w-100 mt-auto" src="images/frontend/wb-quiz/social-logo.png"/>
+                        <label class="social mt-auto en">SOCIAL</label>
+                    </div class="d-flex flex-column">
+                    <div class="d-flex flex-column">
+                        <img class="w-100 mt-auto" src="images/frontend/wb-quiz/cultural-logo.png"/>
+                        <label class="cultural mt-auto en">CULTURAL</label>
+                    </div>
+                </div>
+                <p class="text mt-4 en ar-align-right">
+                Wellbeing is the state of being happy, healthy and successful. Good wellbeing can be achieved through the balance of these five key dimensions. Find out your state of wellbeing through this quick 2-minute quiz!
+                <p>
+            </div>
+            <div class="modal-footer justify-content-center mb-5">
+                <a id="takeWBQuizNow" href="#" data-demo-off class="btn btn-teal en">Take the quiz now</a>
+            </div>
+        </div>
+    </div>
+</div>
+
+<script>
+
+    $('#takeWBQuizNow').click(function(e) {
+        setWBQUizModalFlag();
+    });
+
+    function setWBQUizModalFlag() {
+        if (typeof(Storage) !== "undefined") {
+            localStorage.setItem("show_wb_quiz_modal", "Y");
+        }
+    }
+</script>        <div id="iosComingSoonModal" class="modal wb-quiz-modal fade admin-edit-form" tabindex="-1" role="dialog" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered" role="document">
+        <div class="modal-content">
+            <div class="modal-header">
+            <h5 class="modal-title" id="wbQuizModal"></h5>
+                <button type="button" class="close" data-dismiss="modal" aria-label="Close" onclick="setWBQUizModalFlag()">
+                    <span aria-hidden="true">&times;</span>
+                </button>
+            </div>
+            <div class="modal-body text-center">
+                <h5 class="h4 text-purple en">Available on Android</h5>
+                <label class="en">and Coming Soon on iOS</label>
+
+                <img class="px-10 w-100 h-auto" src="remote/assets/app-website/MN_App+Page_Assets_coming+soon.png">
+            </div>
+        </div>
+    </div>
+</div>
+
+<script>
+
+    $('#takeWBQuizNow').click(function(e) {
+        setWBQUizModalFlag();
+    });
+
+    function setWBQUizModalFlag() {
+        if (typeof(Storage) !== "undefined") {
+            localStorage.setItem("show_wb_quiz_modal", "Y");
+        }
+    }
+</script>                 
+
+<script>
+    var slider = $('#employees-slider'),
+        cursor = slider.find('.slider-cursor'),
+        cursorValue = cursor.find('.cursor-value'),
+        lowerFill = slider.find('.lower-fill'),
+        stats_difficulties = $('#stats-difficulties'),
+        stats_days = $('#stats-days'),
+        stats_cost = $('#stats-cost');
+        cursorMoving = false;
+    
+    const multiplier_difficulties = 0.24;
+    const absenteeism_rate = 0.12;
+    const talent_loss = 0.05;
+    const productivity_loss = 0.33;
+    const multiplier_days = 4.5;
+    const multiplier_cost = 30;
+    const initValue = 50.5;
+
+    
+    slider.bind('touchstart mousedown',function(e) {cursorMove(); onCursorMove(e)});
+    $(document).bind('touchend mouseup',cursorStop);
+    $(document).bind('mousemove', onCursorMove);
+
+    slider.bind('touchmove', function(e) {
+        e.preventDefault();
+
+        onCursorMove(e.touches[0]);
+    });
+
+   $(window).resize(initSlider);
+    
+    initSlider();
+    
+    function cursorMove(){
+        cursorMoving = true;
+       
+    }
+    function cursorStop(){
+        cursorMoving = false;
+        
+    }    
+
+    function onCursorMove(e){
+        if(cursorMoving){
+            MoveCursor(e);
+        } 
+    }
+
+    function initSlider(){
+        var sliderWidth = slider.outerWidth(),
+            cursorWidth = cursor.outerWidth();
+        updateSlider(initValue, sliderWidth*(initValue/100) - cursorWidth*(initValue/100));
+    }
+
+    
+    function MoveCursor(e){
+        var sliderWidth = slider.outerWidth(),
+            cursorWidth = cursor.outerWidth(),
+            mousePosX = e.pageX - slider.offset().left - cursorWidth/2,
+            minPos = 0,
+            maxPos = sliderWidth-cursorWidth,
+            cursorPosX = Math.max(minPos, Math.min(mousePosX,maxPos)),
+            cursorPercent = cursorPosX * 100 / (maxPos-minPos);
+        
+            updateSlider(cursorPercent, cursorPosX);         
+    }
+
+    function updateSlider(cursorPercent, cursorPosX){
+        
+        var employees = numberOfEmployees(cursorPercent),
+            cursorWidth = cursor.outerWidth();
+        cursorValue.text(format(employees));
+        updateStats(employees);
+
+        cursor.css('left', cursorPosX+'px');
+        lowerFill.css('width', (cursorPosX+cursorWidth/2)+'px');
+    }
+
+    function numberOfEmployees(percent) {
+        const min = Math.log(10);
+        const max = Math.log(100000);
+
+        const scale = (max - min) / 99;
+        return Math.max(Math.round(Math.exp(min + scale * (percent - 1))),10);
+    }
+
+    function updateStats (employees){
+        var difficulties = employees*multiplier_difficulties;
+        var days = (employees*absenteeism_rate*5) + (employees*talent_loss*15) 
+            + (difficulties*productivity_loss*(1.5/9)*262);
+        var cost = days*multiplier_cost;
+
+        stats_difficulties.text(format(difficulties));
+        stats_days.text(format(days));
+        stats_cost.text(format(cost));  
+    }
+
+    function format(num){
+        num = Math.round(num);
+        var string = num.toString();
+        return string.replace(/(\d)(?=(\d\d\d)+(?!\d))/g, "$1,");
+    }
+
+</script>
+
+
+    <script src="member-tools.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,73 @@
+#profile-photo:hover {
+    -webkit-transition: -webkit-transform .2s;
+    transition: -webkit-transform .2s;
+    transition: transform .2s;
+    transition: transform .2s, -webkit-transform .2s;
+    -webkit-transform: scale(1.1);
+    transform: scale(1.1);
+}
+
+#profile-photo-modal:hover {
+    -webkit-transition: -webkit-transform .2s;
+    transition: -webkit-transform .2s;
+    transition: transform .2s;
+    transition: transform .2s, -webkit-transform .2s;
+    -webkit-transform: scale(1.1);
+    transform: scale(1.1);
+}
+
+.content-title{
+    font-size:24px;
+    padding:0px;
+    margin:0px;
+}
+
+/* start spacing classes */
+.mt-2px{
+    margin-top:2px;
+}
+
+.ml-10px{
+    margin-left:10px;
+}
+
+.ml-40px{
+    margin-left:40px;
+}
+
+.mr-5px{
+    margin-right:5px;
+}
+
+.mt-5px{
+    margin-top:5px;
+}
+
+.mt-7px{
+    margin-top:7px;
+}
+
+.mt-10px{
+    margin-top:10px;
+}
+
+.mt-13px{
+    margin-top:13px;
+}
+
+.mt-15px{
+    margin-top:15px;
+}
+
+.mt-20px{
+    margin-top:20px;
+}
+
+.pl-42px{
+    padding-left:42px;
+}
+
+.mgx-auto{
+    margin:0 auto;
+}
+/* end spacing classes */

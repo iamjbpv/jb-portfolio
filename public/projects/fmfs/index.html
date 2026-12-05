@@ -1,0 +1,902 @@
+<!doctype html>
+<html lang="en-US">
+  <head>
+  <meta charset="utf-8">
+  <meta http-equiv="x-ua-compatible" content="ie=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+  <link href="https://fonts.googleapis.com/css?family=Open+Sans:400,600,700&display=swap" rel="stylesheet">
+  <title>FMFS (static demo)</title>
+<meta name='robots' content='max-image-preview:large' />
+<style id="wp-img-auto-sizes-contain-inline-css">
+img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
+/*# sourceURL=wp-img-auto-sizes-contain-inline-css */
+</style>
+<style id="wp-block-library-inline-css">
+:root{--wp-block-synced-color:#7a00df;--wp-block-synced-color--rgb:122,0,223;--wp-bound-block-color:var(--wp-block-synced-color);--wp-editor-canvas-background:#ddd;--wp-admin-theme-color:#007cba;--wp-admin-theme-color--rgb:0,124,186;--wp-admin-theme-color-darker-10:#006ba1;--wp-admin-theme-color-darker-10--rgb:0,107,160.5;--wp-admin-theme-color-darker-20:#005a87;--wp-admin-theme-color-darker-20--rgb:0,90,135;--wp-admin-border-width-focus:2px}@media (min-resolution:192dpi){:root{--wp-admin-border-width-focus:1.5px}}.wp-element-button{cursor:pointer}:root .has-very-light-gray-background-color{background-color:#eee}:root .has-very-dark-gray-background-color{background-color:#313131}:root .has-very-light-gray-color{color:#eee}:root .has-very-dark-gray-color{color:#313131}:root .has-vivid-green-cyan-to-vivid-cyan-blue-gradient-background{background:linear-gradient(135deg,#00d084,#0693e3)}:root .has-purple-crush-gradient-background{background:linear-gradient(135deg,#34e2e4,#4721fb 50%,#ab1dfe)}:root .has-hazy-dawn-gradient-background{background:linear-gradient(135deg,#faaca8,#dad0ec)}:root .has-subdued-olive-gradient-background{background:linear-gradient(135deg,#fafae1,#67a671)}:root .has-atomic-cream-gradient-background{background:linear-gradient(135deg,#fdd79a,#004a59)}:root .has-nightshade-gradient-background{background:linear-gradient(135deg,#330968,#31cdcf)}:root .has-midnight-gradient-background{background:linear-gradient(135deg,#020381,#2874fc)}:root{--wp--preset--font-size--normal:16px;--wp--preset--font-size--huge:42px}.has-regular-font-size{font-size:1em}.has-larger-font-size{font-size:2.625em}.has-normal-font-size{font-size:var(--wp--preset--font-size--normal)}.has-huge-font-size{font-size:var(--wp--preset--font-size--huge)}:root .has-text-align-center{text-align:center}:root .has-text-align-left{text-align:left}:root .has-text-align-right{text-align:right}.has-fit-text{white-space:nowrap!important}#end-resizable-editor-section{display:none}.aligncenter{clear:both}.items-justified-left{justify-content:flex-start}.items-justified-center{justify-content:center}.items-justified-right{justify-content:flex-end}.items-justified-space-between{justify-content:space-between}.screen-reader-text{word-wrap:normal!important;border:0;clip-path:inset(50%);height:1px;margin:-1px;overflow:hidden;padding:0;position:absolute;width:1px;word-break:normal!important}.screen-reader-text:focus{background-color:#ddd;clip-path:none;color:#444;display:block;font-size:1em;height:auto;left:5px;line-height:normal;padding:15px 23px 14px;text-decoration:none;top:5px;width:auto;z-index:100000}html :where(.has-border-color){border-style:solid}html :where([style^=border-color],[style*=";border-color"],[style*="; border-color"]){border-style:solid}html :where([style^=border-top-color],[style*=";border-top-color"],[style*="; border-top-color"]){border-top-style:solid}html :where([style^=border-right-color],[style*=";border-right-color"],[style*="; border-right-color"]){border-right-style:solid}html :where([style^=border-bottom-color],[style*=";border-bottom-color"],[style*="; border-bottom-color"]){border-bottom-style:solid}html :where([style^=border-left-color],[style*=";border-left-color"],[style*="; border-left-color"]){border-left-style:solid}html :where([style^=border-width],[style*=";border-width"],[style*="; border-width"]){border-style:solid}html :where([style^=border-top-width],[style*=";border-top-width"],[style*="; border-top-width"]){border-top-style:solid}html :where([style^=border-right-width],[style*=";border-right-width"],[style*="; border-right-width"]){border-right-style:solid}html :where([style^=border-bottom-width],[style*=";border-bottom-width"],[style*="; border-bottom-width"]){border-bottom-style:solid}html :where([style^=border-left-width],[style*=";border-left-width"],[style*="; border-left-width"]){border-left-style:solid}html :where(img[class*=wp-image-]){height:auto;max-width:100%}:where(figure){margin:0 0 1em}html :where(.is-position-sticky){--wp-admin--admin-bar--position-offset:var(--wp-admin--admin-bar--height,0px)}@media screen and (max-width:600px){html :where(.is-position-sticky){--wp-admin--admin-bar--position-offset:0px}}
+/*# sourceURL=/wp-includes/css/dist/block-library/common.min.css */
+</style>
+<style id="wp-block-styles-placeholder-inline-css">
+:root { --wp-internal-comment: "Placeholder for wp_hoist_late_printed_styles() to replace with the block styles printed at wp_footer." }
+/*# sourceURL=wp-block-styles-placeholder-inline-css */
+</style>
+<style id="wp-global-styles-placeholder-inline-css">
+:root { --wp-internal-comment: "Placeholder for wp_hoist_late_printed_styles() to replace with the global-styles printed at wp_footer." }
+/*# sourceURL=wp-global-styles-placeholder-inline-css */
+</style>
+<link rel='stylesheet' id='contact-form-7-css' href='wp-content/plugins/contact-form-7/includes/css/styles.css' media='all' />
+<link rel='stylesheet' id='sage/main.css-css' href='wp-content/themes/fmfs-staging/dist/styles/main_dbb234ef.css' media='all' />
+<link rel='stylesheet' id='fontawesome.css-css' href='https://use.fontawesome.com/releases/v5.8.1/css/all.css' media='all' />
+<script id="jquery-core-js" src="wp-includes/js/jquery/jquery.min.js"></script>
+<script id="jquery-migrate-js" src="wp-includes/js/jquery/jquery-migrate.min.js"></script>
+<script src="static/data.js"></script>
+<script src="static/ajax-shim.js"></script>
+<style>.recentcomments a{display:inline !important;padding:0 !important;margin:0 !important;}</style><meta name="robots" content="noindex, nofollow" />
+</head>
+  <body class="home wp-singular page-template-default page page-id-28 wp-theme-fmfs-stagingresources app-data index-data singular-data page-data page-28-data page-homepage-data front-page-data">
+        <header class="fixed-top nav-sticky-wrapper">
+  <nav class="navbar navbar-expand-lg px-0 block-padding nav-main">
+    <a class="navbar-brand mr-auto" href="index.html">
+      <img alt="Energetic Smile" src="wp-content/themes/fmfs-staging/dist/images/banner@2x_19f2abf5.png" height="67px" class="align-top d-none d-md-block" alt="">
+      <img alt="Energetic Smile" src="wp-content/themes/fmfs-staging/dist/images/header/logo-small_4e02adfb.png" height="67px" class="align-top d-block d-md-none" alt="">
+    </a>
+
+    <!--<a href="#" class="btn btn-blue">DONATE NOW</a>-->
+    <a href="https://app.mobilecause.com/form/Td9AGw" target="_blank" class="btn btn-blue">DONATE NOW</a>
+    <a href="#/" class="menu-text ml-3 toggle-nav-menu">
+      <div class="d-flex">
+        <span class="mr-2"><img class="menu-icon" height="20px" width="30px" src="wp-content/themes/fmfs-staging/dist/images/header/hamburger-menu-icon_0a3011b6.svg" data-close="wp-content/themes/fmfs-staging/dist/images/header/close-icon_3a5efb3d.svg" data-open="wp-content/themes/fmfs-staging/dist/images/header/hamburger-menu-icon_0a3011b6.svg" /></span>
+        <span id="menu-text-span">MENU</span>
+      </div>
+    </a>
+  </nav>
+</header>
+<div id="fs-nav" class="fullscreen-navigation">
+  <div class="block-padding">
+    <div class="nav-container">
+        <div class="row">
+          <div class="col-12 col-md-6 d-flex order-2 order-md-1">
+            <div class="row pr-0 pr-lg-5">
+              <div class="col-12 mb-30px">
+                <div class="">
+                                                                                                    <div class="latest-media" style="background: url(wp-content/uploads/2020/01/CIPHERTRACE-DEFENDERS-LEAGUE-UNITE.jpg);background-size:cover;">
+                        <div class="media-item h-100 p-4">
+                          <div class="d-flex flex-column h-100">
+                            <div class="mb-auto latest-category-text">
+                                <h5>Latest Media</h5>
+                            </div>
+                            <div>
+                                <small>January 30, 2020</small>
+                            </div>
+                            <div class="mt-1">
+                                <h4><a class="text-white anchor-hover" href="">EDUCATION ALERT: &#8216;CIPHERTRACE DEFENDERS LEAGUE&#8217; UNITE</a></h4>
+                            </div>
+                            <div class="mt-1">
+                                <p class="mb-0">
+                                                                  </p>
+                            </div>
+                                                        <div class="d-flex justify-content-start ne-play play-media pt-3" data-video-title="EDUCATION ALERT: &#8216;CIPHERTRACE DEFENDERS LEAGUE&#8217; UNITE" data-video-type="Link" data-video-data="https://blocktv.com/watch/2020-01-14/5e1cb83de3c91">
+                                <div class="mr-auto d-flex">
+                                    <img class="mr-3" height="40px" width="40px" src="wp-content/themes/fmfs-staging/dist/images/frontpage/play-icon_00b24ad3.svg">
+                                    <small class="my-auto"><span>Watch Now</span></small>
+                                </div>
+                            </div>
+                          </div>
+                        </div>
+                      </div>
+                                                                        </div>
+              </div>
+              <div class="col-12 col-lg-6 mb-30px mb-lg-0">
+                <div class="">
+                                                                                                              <div class="latest-box" style="background: url(wp-content/uploads/2020/02/Human-Trafficking-Crypto-AML-Jan.-2020.jpg);background-size:cover;">
+                            <div class="latest-item h-100 p-4">
+                              <div class="d-flex flex-column h-100">
+                                  <div class="mb-auto latest-category-text">
+                                      <h5>Latest News</h5>
+                                  </div>
+                                  <div class="mt-1">
+                                      <h4><a class="text-white anchor-hover" href="news-top-five-ways-to-detect-counter-human-trafficking-in-bank-crypto-exchange-transactions.html">Top five ways to detect, counter human trafficking in bank, crypto exchange transactions </a></h4>
+                                  </div>
+                                  <div class="mt-1">
+                                    <p class="mb-0">
+                                      By Brian Monroebmonroe@acfcs.orgJanuary 30, 2020 The scourge of human trafficki...                                    </p>
+                                  </div>
+                              </div>
+                            </div>
+                          </div>
+                                                                          </div>
+              </div>
+              <div class="col-12 col-lg-6">
+                <div class="">
+                                                                                                              <div class="latest-box" style="background: url(wp-content/uploads/2020/02/Optimized-david-rodrigues-oo3teQgOmWI-unsplash.jpg);background-size:cover;">
+                            <div class="latest-item h-100 p-4">
+                              <div class="d-flex flex-column h-100">
+                                  <div class="mb-auto latest-category-text">
+                                      <h5>Latest Blog</h5>
+                                  </div>
+                                  <div class="mt-1">
+                                      <h4><a class="text-white anchor-hover" href="blog-human-trafficking.html">Human Trafficking </a></h4>
+                                  </div>
+                                  <div class="mt-1">
+                                    <p class="mb-0">
+                                      The crime of human trafficking, which is also referred to as modern slavery, is ...                                    </p>
+                                  </div>
+                              </div>
+                            </div>
+                          </div>
+                                                                          </div>
+              </div>
+            </div>
+          </div>
+          <div class="col-12 col-md-6 d-flex mt-2 mt-lg-0 order-1 order-md-2">
+            <div class="pl-2 pl-lg-5">
+              <div class="d-flex flex-wrap h-100 nav-overlay-container w-100">
+                <div class="w-50">
+                  <ul>
+                    <li><a class="fs-main-menu mt-0" data-target="ul-about" href="about-us.html">ABOUT US</a></li>
+<!--                     <li><a class="fs-main-menu" data-target="ul-initiative" href="initiatives.html">INITIATIVES</a></li> -->
+                    <li><a class="fs-main-menu" data-target="ul-news-events" href="news-events.html">NEWS & EVENTS</a></li>
+<!--                     <li><a class="fs-main-menu" data-target="ul-resources-and-education" href="resources-and-education.html">INNOVATION</a></li> -->
+                    <li><a class="fs-main-menu" data-target="ul-blogs" href="blogs.html">BLOGS</a></li>
+<!--                     <li><a class="fs-main-menu" data-target="ul-contact-us" href="contact-us.html">GET INVOLVED</a></li>
+                    <li><a class="fs-main-menu" data-target="ul-shop" href="shop.html">SHOP</a></li> -->
+                    <li><a class="fs-main-menu" data-target="ul-contact-us" href="contact-us.html">CONTACT US</a></li>
+                  </ul>
+                </div>
+<!--                 <div class="w-50 fs-sub-menu">
+                  <ul id="ul-about" class="fs-ul-class" style="display:none;">
+                    <li><i class="fas fa-chevron-right mr-3 r-arrow-nav"></i><a href="about-us.html#who-we-are">WHO WE ARE</a></li>
+                    <li><i class="fas fa-chevron-right mr-3 r-arrow-nav"></i><a href="about-us.html#who-we-are">OUR TEAM</a></li>
+                    <li><i class="fas fa-chevron-right mr-3 r-arrow-nav"></i><a href="about-us.html#who-we-are">ADVISORY COUNCIL</a></li>
+                    <li><i class="fas fa-chevron-right mr-3 r-arrow-nav"></i><a href="about-us.html#who-we-are">BOARD OF DIRECTORS</a></li>
+                    <li><i class="fas fa-chevron-right mr-3 r-arrow-nav"></i><a href="about-us.html#who-we-are">STRATEGIC PARTNERS</a></li>
+                    <li><i class="fas fa-chevron-right mr-3 r-arrow-nav"></i><a href="about-us.html#who-we-are">CORPORATE SPONSORS</a></li>
+                    <li><i class="fas fa-chevron-right mr-3 r-arrow-nav"></i><a href="about-us.html#who-we-are">NON-PROFIT AFFILIATES</a></li>
+                  </ul>
+                  <ul id="ul-initiative" class="fs-ul-class" style="display:none;">
+                    <li><i class="fas fa-chevron-right mr-3 r-arrow-nav"></i><a href="initiatives.html#who-we-are">WHY WORK WITH US</a></li>
+                    <li><i class="fas fa-chevron-right mr-3 r-arrow-nav"></i><a href="initiatives.html#who-we-are">GUIDING PRINCIPLE</a></li>
+                  </ul>
+                  <ul id="ul-news-events" class="fs-ul-class" style="display:none;">
+                    <li><i class="fas fa-chevron-right mr-3 r-arrow-nav"></i><a href="news-events.html#who-we-are">LATEST</a></li>
+                    <li><i class="fas fa-chevron-right mr-3 r-arrow-nav"></i><a href="news-events.html#who-we-are">UPCOMING EVENTS</a></li>
+                  </ul>
+                  <ul id="ul-resources-and-education" class="fs-ul-class" style="display:none;">
+                    <li><i class="fas fa-chevron-right mr-3 r-arrow-nav"></i><a href="resources-and-education.html#who-we-are">LATEST TOPIC</a></li>
+                    <li><i class="fas fa-chevron-right mr-3 r-arrow-nav"></i><a href="resources-and-education.html#who-we-are">RESOURCES</a></li>
+                  </ul>
+                </div> -->
+                <div class="mt-4 mt-lg-auto">
+                  <div class="row">
+<!--                     <div class="col-6 col-lg-4 mb-4 mb-lg-0">
+                      <div class="fn-bot-items">
+                        <h5>WHERE WE ARE</h5>
+                        <p class="pt-0">
+                          Coming Soon.
+                        </p>
+                      </div>
+                    </div>
+                    <div class="col-6 col-lg-4 mb-4 mb-lg-0">
+                      <div class="fn-bot-items">
+                        <h5>HOW TO REACH US</h5>
+                        <p class="pt-0">
+                          Coming Soon.
+                        </p>
+                      </div>
+                    </div> -->
+                    <div class="col-12 col-lg-4 mb-4 mb-lg-0">
+                      <div class="fn-bot-items">
+                        <h5>FOLLOW US</h5>
+                        <div class="d-flex justify-content-start pt-0">
+                          <div class="mr-3">
+                              <a href="https://www.facebook.com/Anti-Human-Trafficking-Initiative-115610819843902" target="_blank">
+                                <img width="30px" height="30px" alt="Facebook Icon" src="wp-content/themes/fmfs-staging/dist/images/home/fb-icon-inverted_4bdb7ddb.svg" />
+                              </a>
+                          </div>
+                          <div class="mr-3">
+                            <a href="https://www.linkedin.com/company/anti-human-trafficking-intelligence-initiative" target="_blank">
+                              <img width="30px" height="30px" alt="Linkedin Icon" src="wp-content/themes/fmfs-staging/dist/images/home/linkedin-icon-inverted2_453df7f6.svg" />
+                            </a>
+                          </div>
+                          <div class="mr-3">
+                            <a href="https://twitter.com/TeamATII" target="_blank">
+                              <img width="30px" height="30px" alt="Twiiter Icon" src="wp-content/themes/fmfs-staging/dist/images/home/twitter-icon-inverted_821be6c7.svg" />
+                            </a>
+                          </div>
+                          <div>
+                            <a href="https://www.youtube.com/channel/UCF7KKrDZ3ns5eqnpJeLriKA" target="_blank">
+                              <img width="30px" height="30px" alt="Youtube Icon" src="wp-content/themes/fmfs-staging/dist/images/home/youtube-icon-inverted_bdc3b592.svg" />
+                            </a>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+    </div>
+  </div>
+</div>    <div class="wrap" role="document">
+      <div class="content">
+        <main class="main">
+              <div class="banner-hero" style="background:url(wp-content/uploads/2020/02/front.jpg )no-repeat center center;background-size:cover;">
+    <div class="banner-container h-100 w-100">
+        <div class="block-padding d-flex h-100 flex-wrap relative">
+            <div class="align-self-center">
+                <div class="col-7 px-0 banner-text no-padding">
+                    <h5 class="banner-title-sm pb-1">FOLLOW MONEY FIGHT SLAVERY</h5>
+<h1 class="banner-title-lg pt-4">PRIORITIZING HUMAN IN HUMAN TRAFFICKING</h1>
+<p><a href="index.html"><button class="btn btn-cyan mt-4">VOLUNTEER</button></a></p>
+                </div>
+            </div>
+            <div class="left-more">
+                <img class="mr-1 mr-md-3" height="50px" src="wp-content/themes/fmfs-staging/dist/images/frontpage/down-icon_5313af6a.svg" />
+                <span class="more-text">Find out more</span>
+            </div>
+<!--             <div class="right-video">
+                <div class="d-flex justify-content-start">
+                    <div class="my-auto">
+                        <img height="60px" src="wp-content/themes/fmfs-staging/dist/images/frontpage/play-icon_00b24ad3.svg" />
+                    </div>
+                    <div class="d-flex flex-wrap ml-2 ml-md-3">
+                        <div class="w-100">
+                            <span class="text-center top-span">Get to know more</span>
+                        </div>
+                        <div class="w-100 mt-1">
+                            <h3>ABOUT US</h3>
+                        </div>
+                        <div class="w-100">
+                            <small>WATCH VIDEO (3 MINS)</small>
+                        </div>
+                    </div>
+                </div>
+            </div> -->
+        </div>
+    </div>
+</div>
+
+<div class="section-divider" id="look-inside">
+    <div class="block-padding">
+        <div class="text-center section-title">LOOK INSIDE</div>
+<div class="row mt-5">
+<div class="col-lg-3">
+<h4>Who we are</h4>
+<p class="mt-3 pr-4">Coming Soon.</p>
+</div>
+<div class="col-lg-3">
+<h4>What we do</h4>
+<p class="mt-3 pr-4">Coming Soon.</p>
+</div>
+<div class="col-lg-3">
+<h4>Meet our team</h4>
+<p class="mt-3 pr-4">Coming Soon.</p>
+</div>
+<div class="col-lg-3">
+<h4>Our Initiatives</h4>
+<p class="mt-3 pr-4">Coming Soon.</p>
+</div>
+</div>
+        <!-- <div class="text-center section-title">
+            LOOK INSIDE
+        </div>
+        <div class="row mt-5">
+            <div class="col-lg-3">
+                <h4>Who we are</h4>
+                <p class="mt-3 pr-4">
+                    Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nunc venenatis pretium augue sed dictum. Phasellus vehicula at diam sed auctor. Donec bibendum arcu non erat ullamcorper consectetur.
+                </p>
+            </div>
+            <div class="col-lg-3">
+                <h4>What we do</h4>
+                <p class="mt-3 pr-4">
+                    Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nunc venenatis pretium augue sed dictum. Phasellus vehicula at diam sed auctor. Donec bibendum arcu non erat ullamcorper consectetur.
+                </p>
+            </div>
+            <div class="col-lg-3">
+                <h4>Meet our team</h4>
+                <p class="mt-3 pr-4">
+                    Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nunc venenatis pretium augue sed dictum. Phasellus vehicula at diam sed auctor. Donec bibendum arcu non erat ullamcorper consectetur.
+                </p>
+            </div>
+            <div class="col-lg-3">
+                <h4>Our Initiatives</h4>
+                <p class="mt-3 pr-4">
+                    Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nunc venenatis pretium augue sed dictum. Phasellus vehicula at diam sed auctor. Donec bibendum arcu non erat ullamcorper consectetur.
+                </p>
+            </div>
+        </div> -->
+    </div>
+</div>
+
+<div class="section-two">
+    <div class="block-padding">
+        <div class="text-center section-title">
+            LATEST NEWS AND EVENTS
+        </div>
+                                                    <div class="d-flex justify-content-start mt-5 news-events-container flex-wrap flex-lg-nowrap">
+            <div class="w-50 event-video" data-siteurl="" style="background: url(wp-content/uploads/2019/12/media-1-1.jpg);background-size:cover;background-repeat: no-repeat;background-position:center;">
+                <!-- <img height="auto" width="100%" src="wp-content/themes/fmfs-staging/dist/images/frontpage/blog-3-img_bfcc9b25.jpg"/> -->
+                <div class="dark-overlay">
+                    <div class="img-overlay">
+                                <div class="content-video p-4 p-md-5 w-100">
+                                    <div class="d-flex justify-content-start">
+                                        <div class="w-75">
+                                            <h4 class="video-item-title">Faces of the missing, let&#8217;s bring them home.</h4>
+                                            <div class="content-html text-white">
+                                                <p>The Anti-Human Trafficking Intelligence Initiative is rallying around the missing. It is well known that missing children are among the more...</p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                                                        <div class="d-flex justify-content-start video-controls">
+                                        <div class="mr-auto d-flex play-media" data-video-title="Faces of the missing, let&#8217;s bring them home." data-video-type="Embed" data-video-data="&lt;p&gt;&lt;iframe title=&quot;Faces of the Missing - Let&amp;amp;apos;s Bring Them Home&quot; width=&quot;500&quot; height=&quot;281&quot; src=&quot;https://www.youtube.com/embed/aI0uVmIo0R0?feature=oembed&quot; frameborder=&quot;0&quot; allow=&quot;accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share&quot; referrerpolicy=&quot;strict-origin-when-cross-origin&quot; allowfullscreen&gt;&lt;/iframe&gt;&lt;/p&gt;
+">
+                                            <img class="mr-3" height="40px" width="40px" src="wp-content/themes/fmfs-staging/dist/images/frontpage/play-icon_00b24ad3.svg" />
+                                            <small class="my-auto"><span>PLAY VIDEO</span></small>
+                                        </div>
+                                        <div>
+                                            <img style="cursor:pointer;" class="mr-2 left-media-frontpage" height="40px" width="40px" src="wp-content/themes/fmfs-staging/dist/images/frontpage/back-icon_66b25567.svg" />
+                                            <img style="cursor:pointer;" height="40px" width="40px" class="right-media-frontpage" src="wp-content/themes/fmfs-staging/dist/images/frontpage/next-icon_bed2167c.svg" />
+                                        </div>
+                                    </div>
+                                </div>
+                                                                                                </div>
+                </div>
+            </div>
+            <div class="w-50 p-4 p-md-5 right-blogs">
+                <div class="news-events-items">
+                    <div class="row">
+                                                                                                                                            <div class="col-12">
+                                    <span class="ne-item-category">news</span>
+                                    <h4 class="mt-2 ne-item-title">Top five ways to detect, counter human trafficking in bank, crypto exchange transactions</h4>
+                                    <p>
+                                    By Brian Monroebmonroe@acfcs.orgJanuary 30, 2020 The scourge of human trafficking is one of the fastest growing crimes in the world today, generating billions ...                                    </p>
+                                    <a href="news-top-five-ways-to-detect-counter-human-trafficking-in-bank-crypto-exchange-transactions.html">Read More <img src="wp-content/themes/fmfs-staging/dist/images/frontpage/next-icon-blue_a1d21e09.svg" /></a>
+                                                                        <hr>
+                                                                    </div>
+                                                                                            <div class="col-12">
+                                    <span class="ne-item-category">news</span>
+                                    <h4 class="mt-2 ne-item-title">X-Mode and the Anti-Human Trafficking Intelligence Initiative Announce Partnership to Fight Human Trafficking</h4>
+                                    <p>
+                                    Company Debuts ‘Picket’ Initiative to Help Nonprofits Use Location Data for Good RESTON, Va., Nov. 26, 2019 (GLOBE NEWSWIRE) &#8212;&nbsp;X-Mode, the privac...                                    </p>
+                                    <a href="news-x-mode-and-the-anti-human-trafficking-intelligence-initiative-announce-partnership-to-fight-human-trafficking.html">Read More <img src="wp-content/themes/fmfs-staging/dist/images/frontpage/next-icon-blue_a1d21e09.svg" /></a>
+                                                                        <hr>
+                                                                    </div>
+                                                                                            <div class="col-12">
+                                    <span class="ne-item-category">news</span>
+                                    <h4 class="mt-2 ne-item-title">CipherTrace to Partner with the Anti-Human Trafficking Intelligence Initiative</h4>
+                                    <p>
+                                    MENLO PARK, Calif.&#8211;(BUSINESS WIRE)&#8211;CipherTrace, the world’s leading provider of cryptocurrency intelligence and blockchain security, announced tha...                                    </p>
+                                    <a href="news-ciphertrace-to-partner-with-the-anti-human-trafficking-intelligence-initiative.html">Read More <img src="wp-content/themes/fmfs-staging/dist/images/frontpage/next-icon-blue_a1d21e09.svg" /></a>
+                                                                    </div>
+                                                                                                </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="section-divider">
+    <div class="block-padding">
+        <div class="text-center section-title">WHAT WE DO</div>
+<div class="text-center section-title-big mt-5">Our Guiding Principles</div>
+<div class="row mt-5">
+<div class="col-lg-4">
+<h4>Accelerate</h4>
+<p class="mt-3 pr-4">Accelerate the abolition of modern slavery through strategic partnerships in finance, technology and boots on the ground organizations.</p>
+</div>
+<div class="col-lg-4">
+<h4>Collaborate</h4>
+<p class="mt-3 pr-4">Collaborate to position ourselves as a funding vehicle for anti-Human Trafficking nonprofits as a result of sponsorships from our corporate strategic partners.</p>
+</div>
+<div class="col-lg-4">
+<h4>Disrupt</h4>
+<p class="mt-3 pr-4">Disrupt the economics of Human Trafficking by developing technology aimed at connecting financial institutions with collaborative data to provide law enforcement.</p>
+</div>
+</div>
+ 
+    </div>
+</div>
+
+<div class="section-three">
+    <div class="block-margin">
+        <div class="d-flex justify-content-start flex-wrap flex-lg-nowrap">
+            <div class="w-50 left-content">
+                <div class="d-flex h-100 flex-wrap left-content-overlay w-100">
+                    <div class="align-self-center">
+                        <div class="content-overlay">
+                            <div class="text-center mb-4 section-title">
+                                OUR MISSION
+                            </div>
+                            <p class="pr-4 text-center">
+                                To combat global human trafficking by leveraging corporate social responsibilities directly through advocacy awareness, intelligence integration, technology advancement and strategic data collaboration.                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="w-50 right-content">
+                <div class="d-flex h-100 flex-wrap right-content-overlay w-100">
+                    <div class="align-self-center">
+                        <div class="content-overlay">
+                            <div class="text-center mb-4 section-title">
+                                OUR VISION
+                            </div>
+                            <p class="text-center">
+                                Disrupting the operations, economics and anonymity of Human Trafficking at the source. By partnering with economic gatekeepers such as financial institutions and corporations we can cumulatively intervene in criminal access to financial markets inhibiting the ability in which traffickers exploit the vulnerabilities of our society. <br />
+<br />
+We aspire to pioneer necessary change in the approach to trafficking prevention, detection, reporting and collaboration to achieve justice and save lives.                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="section-four">
+    <div class="block-padding">
+        <div class="text-center section-title">
+            LATEST BLOGS
+        </div>
+        <div class="row latest-blogs-container  mt-5">
+                                                                                <div class="col-lg-4 mb-4 mb-lg-0">
+                        <a href="blog-human-trafficking.html">
+                            <div class="w-100 h-100 relative">
+                                <img width="100%" height="450px" alt="Human Trafficking" src="wp-content/uploads/2020/02/Optimized-david-rodrigues-oo3teQgOmWI-unsplash.jpg" />
+                                <div class="blog-content-overlay">
+                                    <div class="content py-3 px-4">
+                                        <h5 class="anchor-hover">Human Trafficking</h5>
+                                        The crime of human trafficking, which is also referred to as modern slavery, is a booming business. It has infiltrated every corner of the globe, even here, in ...                                        <div class="mt-3 anchor-hover">Read More</div>
+                                    </div>
+                                </div>
+                            </div>
+                        </a>
+                    </div>
+                                                        <div class="col-lg-4 mb-4 mb-lg-0">
+                        <a href="blog-organ-harvesting.html">
+                            <div class="w-100 h-100 relative">
+                                <img width="100%" height="450px" alt="Organ Harvesting" src="wp-content/uploads/2020/01/anxious-black-and-white-blur-568027.jpg" />
+                                <div class="blog-content-overlay">
+                                    <div class="content py-3 px-4">
+                                        <h5 class="anchor-hover">Organ Harvesting</h5>
+                                        Background When we hear the phrase “human trafficking” our collective minds tend to conjure up dark and unsettling visions of the sexual exploitation of hel...                                        <div class="mt-3 anchor-hover">Read More</div>
+                                    </div>
+                                </div>
+                            </div>
+                        </a>
+                    </div>
+                                                </div>
+    </div>
+</div>
+
+<div class="section-five">
+    <div class="block-padding">
+        <div class="d-flex">
+            <div class="pr-md-1 pr-lg-5">
+                <div class="box-panel p-4 p-md-5">
+                    <h2>Join us to combat global human trafficking</h2>
+<p class="mt-3">Coming Soon.</p>
+<p><a class="btn btn-dark mt-3">MAKE A DONATION</a></p>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="section-six">
+    <div class="block-padding">
+        <div class="text-center section-title">
+            OUR PARTNERS
+        </div>
+        <div class="mt-5 pb-2 partners-slider mb-2">
+                                                                                <a href="partner-precharge.html" class="no-decoration">
+                        <div class="h-100 mx-3">
+                            <div class="w-100 h-100 d-flex partners-container">
+                                                                    <div class="my-auto w-100">
+                                        <div class="d-flex justify-content-center w-100">
+                                            <img class="text-center" height="auto" width="auto" src="wp-content/uploads/2019/12/precharge-logo.png" />
+                                            
+                                        </div>
+                                        <div class="text-center partner-description">
+                                            <p>
+                                            
+preCharge is a global solution provider with a core focus to provide consumers with an easy-to-use system to establish a digital currency wallet without having to remember or safely store long privat...                                            </p>
+                                        </div>
+                                    </div>
+                                                            </div>
+                        </div>
+                    </a>
+                                                        <a href="partner-precharge-copy.html" class="no-decoration">
+                        <div class="h-100 mx-3">
+                            <div class="w-100 h-100 d-flex partners-container">
+                                                                    <div class="my-auto w-100">
+                                        <div class="d-flex justify-content-center w-100">
+                                            <img class="text-center" height="auto" width="auto" src="wp-content/uploads/2019/12/nomino-logo.png" />
+                                            
+                                        </div>
+                                        <div class="text-center partner-description">
+                                            <p>
+                                            
+NominoData is a solutions company formed to help clients with worldwide identity, compliance, and risk management issues associated with modern day commerce. Our team leverages their expertise into i...                                            </p>
+                                        </div>
+                                    </div>
+                                                            </div>
+                        </div>
+                    </a>
+                                                        <a href="partner-precharge-copy-copy.html" class="no-decoration">
+                        <div class="h-100 mx-3">
+                            <div class="w-100 h-100 d-flex partners-container">
+                                                                    <div class="my-auto w-100">
+                                        <div class="d-flex justify-content-center w-100">
+                                            <img class="text-center" height="auto" width="auto" src="wp-content/uploads/2019/12/the-data-initiative-logo.png" />
+                                            
+                                        </div>
+                                        <div class="text-center partner-description">
+                                            <p>
+                                            
+ Builds a process to collect, unify, and curate fragmented data and software offers customers efficiently accessible and more intelligent insights.   
+                                            </p>
+                                        </div>
+                                    </div>
+                                                            </div>
+                        </div>
+                    </a>
+                                                        <a href="partner-precharge-copy-copy-copy.html" class="no-decoration">
+                        <div class="h-100 mx-3">
+                            <div class="w-100 h-100 d-flex partners-container">
+                                                                    <div class="my-auto w-100">
+                                        <div class="d-flex justify-content-center w-100">
+                                            <img class="text-center" height="auto" width="auto" src="wp-content/uploads/2019/12/chiper-trace-logo.png" />
+                                            
+                                        </div>
+                                        <div class="text-center partner-description">
+                                            <p>
+                                            
+CipherTrace is the leader in blockchain security, providing intel solutions in anti-money laundering, blockchain analytics, and crypto threat powered by advanced cryptocurrency intelligence.  
+                                            </p>
+                                        </div>
+                                    </div>
+                                                            </div>
+                        </div>
+                    </a>
+                                                        <a href="partner-x-mode.html" class="no-decoration">
+                        <div class="h-100 mx-3">
+                            <div class="w-100 h-100 d-flex partners-container">
+                                                                    <div class="my-auto w-100">
+                                        <div class="d-flex justify-content-center w-100">
+                                            <img class="text-center" height="auto" width="auto" src="wp-content/uploads/2019/12/xmode.jpg" />
+                                            
+                                        </div>
+                                        <div class="text-center partner-description">
+                                            <p>
+                                            
+ creating the new standard for accuracy and transparency in location data&nbsp; 
+                                            </p>
+                                        </div>
+                                    </div>
+                                                            </div>
+                        </div>
+                    </a>
+                                                        <a href="partner-siren.html" class="no-decoration">
+                        <div class="h-100 mx-3">
+                            <div class="w-100 h-100 d-flex partners-container">
+                                                                    <div class="my-auto w-100">
+                                        <div class="d-flex justify-content-center w-100">
+                                            <img class="text-center" height="auto" width="auto" src="wp-content/uploads/2020/01/Siren-small_V1.1.png" />
+                                            
+                                        </div>
+                                        <div class="text-center partner-description">
+                                            <p>
+                                            
+Siren is a modern investigative intelligence platform – it uses the data schema (ontology) to coherently coordinate BI style dashboards with best in class, full text search, knowledge graph link ex...                                            </p>
+                                        </div>
+                                    </div>
+                                                            </div>
+                        </div>
+                    </a>
+                                                        <a href="partner-association-of-certified-financial-crime-specialists.html" class="no-decoration">
+                        <div class="h-100 mx-3">
+                            <div class="w-100 h-100 d-flex partners-container">
+                                                                    <div class="my-auto w-100">
+                                        <div class="d-flex justify-content-center w-100">
+                                            <img class="text-center" height="auto" width="auto" src="wp-content/uploads/2019/12/cf-cs-1.png" />
+                                            
+                                        </div>
+                                        <div class="text-center partner-description">
+                                            <p>
+                                            
+ ACFCS is a leading association&nbsp;and&nbsp; provider&nbsp;of practical tools and knowledge to help professionals improve results in financial crime detection and prevention.&nbsp; 
+                                            </p>
+                                        </div>
+                                    </div>
+                                                            </div>
+                        </div>
+                    </a>
+                                                        <a href="partner-kpn-consulting.html" class="no-decoration">
+                        <div class="h-100 mx-3">
+                            <div class="w-100 h-100 d-flex partners-container">
+                                                                    <div class="my-auto w-100">
+                                        <div class="d-flex justify-content-center w-100">
+                                            <img class="text-center" height="auto" width="auto" src="wp-content/uploads/2019/12/kpn-1.png" />
+                                            
+                                        </div>
+                                        <div class="text-center partner-description">
+                                            <p>
+                                            
+KPN Consulting assists banking associations, vendors, and community banks improve productivity and profitability through industry education.&nbsp; 
+                                            </p>
+                                        </div>
+                                    </div>
+                                                            </div>
+                        </div>
+                    </a>
+                                                        <a href="partner-manchester-cf.html" class="no-decoration">
+                        <div class="h-100 mx-3">
+                            <div class="w-100 h-100 d-flex partners-container">
+                                                                    <div class="my-auto w-100">
+                                        <div class="d-flex justify-content-center w-100">
+                                            <img class="text-center" height="auto" width="auto" src="wp-content/uploads/2020/01/Manchester-CF.png" />
+                                            
+                                        </div>
+                                        <div class="text-center partner-description">
+                                            <p>
+                                            
+ ManchesterCF&nbsp;in Toronto provides online financial intelligence training programs to financial institutions, public-sector agencies and multinational corporations.&nbsp; 
+                                            </p>
+                                        </div>
+                                    </div>
+                                                            </div>
+                        </div>
+                    </a>
+                                                    <!-- <div class="col-12 col-md-6 col-lg-3 mb-3">
+                <div class="w-100 h-100 d-flex partners-container">
+                    <div class="my-auto mx-auto">
+                        <img height="auto" width="auto" src="wp-content/themes/fmfs-staging/dist/images/frontpage/precharge-logo_3b163c41.png" />
+                    </div>
+                </div>
+            </div> -->
+            <!-- <div class="col-12 col-md-6 col-lg-3 mb-3">
+                <div class="w-100 h-100 d-flex justify-content-center partners-container">
+                    <div class="my-auto">
+                        <div class="d-flex justify-content-center">
+                            <img class="text-center" height="auto" width="auto" src="wp-content/themes/fmfs-staging/dist/images/frontpage/nomino-logo_81bbe88f.png" />
+                            
+                        </div>
+                        <div class="text-center">
+                            <p class="mt-3">
+                                NominoData is a solutions company formed to help clients with worldwide identity, compliance, and risk management issues associated with modern day commerce. Our team leverages their expertise into innovative and productivity-boosting solutions that revolutionize their field.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="col-12 col-md-6 col-lg-3 mb-3">
+                <div class="w-100 h-100 d-flex partners-container">
+                    <div class="my-auto mx-auto">
+                        <img height="auto" width="auto" src="wp-content/themes/fmfs-staging/dist/images/frontpage/the-data-initiative-logo_dac7c807.png" />
+                    </div>
+                </div>
+            </div>
+            <div class="col-12 col-md-6 col-lg-3 mb-3">
+                <div class="w-100 h-100 d-flex partners-container">
+                    <div class="my-auto mx-auto">
+                        <img height="auto" width="auto" src="wp-content/themes/fmfs-staging/dist/images/frontpage/chiper-trace-logo_ce788719.png" />
+                    </div>
+                </div>
+            </div>
+            <div class="col-12 col-md-6 col-lg-3 mb-3">
+                <div class="w-100 h-100 d-flex partners-container">
+                    <div class="my-auto mx-auto">
+                        <img height="auto" width="auto" src="wp-content/themes/fmfs-staging/dist/images/frontpage/chiper-trace-logo_ce788719.png" />
+                    </div>
+                </div>
+            </div> -->
+        </div>
+        <div class="d-flex justify-content-center pt-4">
+            <div  id="partners-slider-left-trigger" class="mr-3">
+                <img height="45px" width="45px" src="wp-content/themes/fmfs-staging/dist/images/frontpage/back-icon_66b25567.svg" />
+            </div>
+            <div id="partners-slider-right-trigger">
+                <img height="45px" width="45px" src="wp-content/themes/fmfs-staging/dist/images/frontpage/next-icon_bed2167c.svg" />
+            </div>
+        </div>
+    </div>
+</div>
+
+<!--
+<div class="section-sub-footer d-none d-lg-block">
+    <div class="block-padding">
+        <div class="d-flex justify-content-start">
+            <div class="w-50 sf-content">
+                <div>
+                    <h2>
+                        Follow our actions
+                    </h2>
+                    <p>
+                        Sign up below to receive our newsletter as well as information on <br> emergencies.
+                    </p>
+                    <div class="pt-3">
+                        <div class="d-flex justify-content-start">
+                            <div class="w-50 mr-3">
+                                <input class="form-control subscribe-input" placeholder="Enter your email" >
+                            </div>
+                            <div class="w-25">
+                                <a class="btn btn-dark">SUBSCRIBE</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="w-50 sf-content">
+                <div class="right-subfooter">
+                    <h2>
+                        Need something else?
+                    </h2>
+                    <p>
+                        Coming Soon.
+                    </p>
+                    <a href="contact-us.html" class="btn btn-dark mt-3">TALK TO US</a>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="section-sub-footer-sm-top d-block d-lg-none">
+    <div class="block-padding">
+        <div class="d-flex justify-content-start flex-wrap">
+            <div class="w-100">
+                <div>
+                    <h2>
+                        Follow our actions
+                    </h2>
+                    <p>
+                        Sign up below to receive our newsletter as well as information on <br> emergencies.
+                    </p>
+                    <div class="pt-3">
+                        <div class="d-flex justify-content-start">
+                            <div class="w-50 mr-3">
+                                <input class="form-control subscribe-input" placeholder="Enter your email" >
+                            </div>
+                            <div class="w-25">
+                                <a class="btn btn-dark">SUBSCRIBE</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="section-sub-footer-sm-bottom d-block d-lg-none">
+    <div class="block-padding">
+        <div class="d-flex justify-content-start flex-wrap">
+            <div class="w-100">
+                <h2>
+                    Need something else?
+                </h2>
+                <p>
+                    Coming Soon.
+                </p>
+                <a class="btn btn-dark mt-3">TALK TO US</a>
+            </div>
+        </div>
+    </div>
+</div>
+-->        </main>
+              </div>
+    </div>
+        <!-- Modal Video Player -->
+<div class="modal fade" id="modal_video_player" role="dialog" aria-labelledby="modal_video_player" aria-hidden="true">
+  <div class="modal-dialog modal-lg" role="document">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h5 class="modal-title" id="modal_video_player_title">title here</h5>
+        <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+          <span aria-hidden="true">&times;</span>
+        </button>
+      </div>
+      <div class="modal-body">
+        <div class="video-player-container">
+            <!-- video player goes here -->
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<footer class="footer" style="padding-top:50px;">
+    <div class="block-padding">
+    <div class="row">
+    <div class="col-12 col-md-9">
+        <h3>QUICK LINKS</h3>
+        <ul class="mt-3">
+            <li><a class="text-white" href="about-us.html">About Us</a></li>
+            <li><a class="text-white" href="initiatives.html">Initiatives</a></li>
+            <li><a class="text-white" href="news-events.html">News & Media</a></li>
+            <li><a class="text-white" href="news-events.html">Events</a></li>
+            <li><a class="text-white" href="contact-us.html">Get Involved</a></li>
+            <li><a class="text-white" href="contact-us.html">Contact Us</a></li>
+        </ul> 
+</div>
+<div class="col-12 col-md-3">
+<p class="mb-1">Anti-Human Trafficking Intelligence Initiative is a registered 501(c)3 nonprofit organization | EIN: 84-2843410.
+</p>
+<a style="color:#27ecfb;" href="https://app.mobilecause.com/form/4kkpxg?vid=4o7fm" target="_blank">Please contribute now.</a>
+</div>
+</div>
+        <hr>
+        <div class="d-flex justify-content-start pt-3 flex-wrap">
+            <div class="mr-auto mr-md-5">
+                <h5>
+                    FOLLOW US
+                </h5>
+            </div>
+            <div class="mr-2 mr-md-3">
+              <a href="https://www.facebook.com/Anti-Human-Trafficking-Initiative-115610819843902" target="_blank">
+                <img width="33px" height="33px" src="wp-content/themes/fmfs-staging/dist/images/frontpage/fb-icon_902dbbde.svg" />
+              </a>
+            </div>
+            <div class="mr-2 mr-md-3">
+              <a href="https://www.linkedin.com/company/anti-human-trafficking-intelligence-initiative" target="_blank">
+                <img width="33px" height="33px" src="wp-content/themes/fmfs-staging/dist/images/frontpage/linkedin-icon_d75429c5.svg" />
+              </a>
+            </div>
+            <div class="mr-2 mr-md-3">
+              <a href="https://twitter.com/TeamATII" target="_blank">
+                <img width="33px" height="33px" src="wp-content/themes/fmfs-staging/dist/images/frontpage/twitter-icon_ef699f23.svg" />
+              </a>
+            </div>
+            <div class="mr-0 mr-md-auto">
+              <a href="https://www.youtube.com/channel/UCF7KKrDZ3ns5eqnpJeLriKA" target="_blank">
+                <img width="33px" height="33px" src="wp-content/themes/fmfs-staging/dist/images/frontpage/youtube-icon_6247908d.svg" />
+              </a>
+            </div>
+            <div class="copyright mt-3 mt-lg-1 text-center text-lg-right">
+                Copyright © 2019 | Anti-Human Trafficking Intelligence Initiative
+            </div>
+        </div>
+    </div>
+</footer>    <style id="wp-block-paragraph-inline-css">
+.is-small-text{font-size:.875em}.is-regular-text{font-size:1em}.is-large-text{font-size:2.25em}.is-larger-text{font-size:3em}.has-drop-cap:not(:focus):first-letter{float:left;font-size:8.4em;font-style:normal;font-weight:100;line-height:.68;margin:.05em .1em 0 0;text-transform:uppercase}body.rtl .has-drop-cap:not(:focus):first-letter{float:none;margin-left:.1em}p.has-drop-cap.has-background{overflow:hidden}:root :where(p.has-background){padding:1.25em 2.375em}:where(p.has-text-color:not(.has-link-color)) a{color:inherit}p.has-text-align-left[style*="writing-mode:vertical-lr"],p.has-text-align-right[style*="writing-mode:vertical-rl"]{rotate:180deg}
+/*# sourceURL=wp-includes/blocks/paragraph/style.min.css */
+</style>
+<style id="wp-block-list-inline-css">
+ol,ul{box-sizing:border-box}:root :where(.wp-block-list.has-background){padding:1.25em 2.375em}
+/*# sourceURL=wp-includes/blocks/list/style.min.css */
+</style>
+<style id="wp-block-heading-inline-css">
+h1:where(.wp-block-heading).has-background,h2:where(.wp-block-heading).has-background,h3:where(.wp-block-heading).has-background,h4:where(.wp-block-heading).has-background,h5:where(.wp-block-heading).has-background,h6:where(.wp-block-heading).has-background{padding:1.25em 2.375em}h1.has-text-align-left[style*=writing-mode]:where([style*=vertical-lr]),h1.has-text-align-right[style*=writing-mode]:where([style*=vertical-rl]),h2.has-text-align-left[style*=writing-mode]:where([style*=vertical-lr]),h2.has-text-align-right[style*=writing-mode]:where([style*=vertical-rl]),h3.has-text-align-left[style*=writing-mode]:where([style*=vertical-lr]),h3.has-text-align-right[style*=writing-mode]:where([style*=vertical-rl]),h4.has-text-align-left[style*=writing-mode]:where([style*=vertical-lr]),h4.has-text-align-right[style*=writing-mode]:where([style*=vertical-rl]),h5.has-text-align-left[style*=writing-mode]:where([style*=vertical-lr]),h5.has-text-align-right[style*=writing-mode]:where([style*=vertical-rl]),h6.has-text-align-left[style*=writing-mode]:where([style*=vertical-lr]),h6.has-text-align-right[style*=writing-mode]:where([style*=vertical-rl]){rotate:180deg}
+/*# sourceURL=wp-includes/blocks/heading/style.min.css */
+</style>
+<style id="wp-block-quote-inline-css">
+.wp-block-quote{box-sizing:border-box;overflow-wrap:break-word}.wp-block-quote.is-large:where(:not(.is-style-plain)),.wp-block-quote.is-style-large:where(:not(.is-style-plain)){margin-bottom:1em;padding:0 1em}.wp-block-quote.is-large:where(:not(.is-style-plain)) p,.wp-block-quote.is-style-large:where(:not(.is-style-plain)) p{font-size:1.5em;font-style:italic;line-height:1.6}.wp-block-quote.is-large:where(:not(.is-style-plain)) cite,.wp-block-quote.is-large:where(:not(.is-style-plain)) footer,.wp-block-quote.is-style-large:where(:not(.is-style-plain)) cite,.wp-block-quote.is-style-large:where(:not(.is-style-plain)) footer{font-size:1.125em;text-align:right}.wp-block-quote>cite{display:block}
+/*# sourceURL=wp-includes/blocks/quote/style.min.css */
+</style>
+<style id="global-styles-inline-css">
+:root{--wp--preset--aspect-ratio--square: 1;--wp--preset--aspect-ratio--4-3: 4/3;--wp--preset--aspect-ratio--3-4: 3/4;--wp--preset--aspect-ratio--3-2: 3/2;--wp--preset--aspect-ratio--2-3: 2/3;--wp--preset--aspect-ratio--16-9: 16/9;--wp--preset--aspect-ratio--9-16: 9/16;--wp--preset--color--black: #000000;--wp--preset--color--cyan-bluish-gray: #abb8c3;--wp--preset--color--white: #ffffff;--wp--preset--color--pale-pink: #f78da7;--wp--preset--color--vivid-red: #cf2e2e;--wp--preset--color--luminous-vivid-orange: #ff6900;--wp--preset--color--luminous-vivid-amber: #fcb900;--wp--preset--color--light-green-cyan: #7bdcb5;--wp--preset--color--vivid-green-cyan: #00d084;--wp--preset--color--pale-cyan-blue: #8ed1fc;--wp--preset--color--vivid-cyan-blue: #0693e3;--wp--preset--color--vivid-purple: #9b51e0;--wp--preset--gradient--vivid-cyan-blue-to-vivid-purple: linear-gradient(135deg,rgb(6,147,227) 0%,rgb(155,81,224) 100%);--wp--preset--gradient--light-green-cyan-to-vivid-green-cyan: linear-gradient(135deg,rgb(122,220,180) 0%,rgb(0,208,130) 100%);--wp--preset--gradient--luminous-vivid-amber-to-luminous-vivid-orange: linear-gradient(135deg,rgb(252,185,0) 0%,rgb(255,105,0) 100%);--wp--preset--gradient--luminous-vivid-orange-to-vivid-red: linear-gradient(135deg,rgb(255,105,0) 0%,rgb(207,46,46) 100%);--wp--preset--gradient--very-light-gray-to-cyan-bluish-gray: linear-gradient(135deg,rgb(238,238,238) 0%,rgb(169,184,195) 100%);--wp--preset--gradient--cool-to-warm-spectrum: linear-gradient(135deg,rgb(74,234,220) 0%,rgb(151,120,209) 20%,rgb(207,42,186) 40%,rgb(238,44,130) 60%,rgb(251,105,98) 80%,rgb(254,248,76) 100%);--wp--preset--gradient--blush-light-purple: linear-gradient(135deg,rgb(255,206,236) 0%,rgb(152,150,240) 100%);--wp--preset--gradient--blush-bordeaux: linear-gradient(135deg,rgb(254,205,165) 0%,rgb(254,45,45) 50%,rgb(107,0,62) 100%);--wp--preset--gradient--luminous-dusk: linear-gradient(135deg,rgb(255,203,112) 0%,rgb(199,81,192) 50%,rgb(65,88,208) 100%);--wp--preset--gradient--pale-ocean: linear-gradient(135deg,rgb(255,245,203) 0%,rgb(182,227,212) 50%,rgb(51,167,181) 100%);--wp--preset--gradient--electric-grass: linear-gradient(135deg,rgb(202,248,128) 0%,rgb(113,206,126) 100%);--wp--preset--gradient--midnight: linear-gradient(135deg,rgb(2,3,129) 0%,rgb(40,116,252) 100%);--wp--preset--font-size--small: 13px;--wp--preset--font-size--medium: 20px;--wp--preset--font-size--large: 36px;--wp--preset--font-size--x-large: 42px;--wp--preset--spacing--20: 0.44rem;--wp--preset--spacing--30: 0.67rem;--wp--preset--spacing--40: 1rem;--wp--preset--spacing--50: 1.5rem;--wp--preset--spacing--60: 2.25rem;--wp--preset--spacing--70: 3.38rem;--wp--preset--spacing--80: 5.06rem;--wp--preset--shadow--natural: 6px 6px 9px rgba(0, 0, 0, 0.2);--wp--preset--shadow--deep: 12px 12px 50px rgba(0, 0, 0, 0.4);--wp--preset--shadow--sharp: 6px 6px 0px rgba(0, 0, 0, 0.2);--wp--preset--shadow--outlined: 6px 6px 0px -3px rgb(255, 255, 255), 6px 6px rgb(0, 0, 0);--wp--preset--shadow--crisp: 6px 6px 0px rgb(0, 0, 0);}.wp-block-button{--wp--preset--dimension--25: 25%;--wp--preset--dimension--50: 50%;--wp--preset--dimension--75: 75%;--wp--preset--dimension--100: 100%;}:where(body) { margin: 0; }.wp-site-blocks > .alignleft { float: left; margin-right: 2em; }.wp-site-blocks > .alignright { float: right; margin-left: 2em; }.wp-site-blocks > .aligncenter { justify-content: center; margin-left: auto; margin-right: auto; }:where(.is-layout-flex){gap: 0.5em;}:where(.is-layout-grid){gap: 0.5em;}.is-layout-flow > .alignleft{float: left;margin-inline-start: 0;margin-inline-end: 2em;}.is-layout-flow > .alignright{float: right;margin-inline-start: 2em;margin-inline-end: 0;}.is-layout-flow > .aligncenter{margin-left: auto !important;margin-right: auto !important;}.is-layout-constrained > .alignleft{float: left;margin-inline-start: 0;margin-inline-end: 2em;}.is-layout-constrained > .alignright{float: right;margin-inline-start: 2em;margin-inline-end: 0;}.is-layout-constrained > .aligncenter{margin-left: auto !important;margin-right: auto !important;}.is-layout-constrained > :where(:not(.alignleft):not(.alignright):not(.alignfull)){margin-left: auto !important;margin-right: auto !important;}body .is-layout-flex{display: flex;}.is-layout-flex{flex-wrap: wrap;align-items: center;}.is-layout-flex > :is(*, div){margin: 0;}body .is-layout-grid{display: grid;}.is-layout-grid > :is(*, div){margin: 0;}body{padding-top: 0px;padding-right: 0px;padding-bottom: 0px;padding-left: 0px;}:root :where(.wp-element-button, .wp-block-button__link){background-color: #32373c;border-width: 0;color: #fff;font-family: inherit;font-size: inherit;font-style: inherit;font-weight: inherit;letter-spacing: inherit;line-height: inherit;padding-top: calc(0.667em + 2px);padding-right: calc(1.333em + 2px);padding-bottom: calc(0.667em + 2px);padding-left: calc(1.333em + 2px);text-decoration: none;text-transform: inherit;}.has-black-color{color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-color{color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-color{color: var(--wp--preset--color--white) !important;}.has-pale-pink-color{color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-color{color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-color{color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-color{color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-color{color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-color{color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-color{color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-color{color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-color{color: var(--wp--preset--color--vivid-purple) !important;}.has-black-background-color{background-color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-background-color{background-color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-background-color{background-color: var(--wp--preset--color--white) !important;}.has-pale-pink-background-color{background-color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-background-color{background-color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-background-color{background-color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-background-color{background-color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-background-color{background-color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-background-color{background-color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-background-color{background-color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-background-color{background-color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-background-color{background-color: var(--wp--preset--color--vivid-purple) !important;}.has-black-border-color{border-color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-border-color{border-color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-border-color{border-color: var(--wp--preset--color--white) !important;}.has-pale-pink-border-color{border-color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-border-color{border-color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-border-color{border-color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-border-color{border-color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-border-color{border-color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-border-color{border-color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-border-color{border-color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-border-color{border-color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-border-color{border-color: var(--wp--preset--color--vivid-purple) !important;}.has-vivid-cyan-blue-to-vivid-purple-gradient-background{background: var(--wp--preset--gradient--vivid-cyan-blue-to-vivid-purple) !important;}.has-light-green-cyan-to-vivid-green-cyan-gradient-background{background: var(--wp--preset--gradient--light-green-cyan-to-vivid-green-cyan) !important;}.has-luminous-vivid-amber-to-luminous-vivid-orange-gradient-background{background: var(--wp--preset--gradient--luminous-vivid-amber-to-luminous-vivid-orange) !important;}.has-luminous-vivid-orange-to-vivid-red-gradient-background{background: var(--wp--preset--gradient--luminous-vivid-orange-to-vivid-red) !important;}.has-very-light-gray-to-cyan-bluish-gray-gradient-background{background: var(--wp--preset--gradient--very-light-gray-to-cyan-bluish-gray) !important;}.has-cool-to-warm-spectrum-gradient-background{background: var(--wp--preset--gradient--cool-to-warm-spectrum) !important;}.has-blush-light-purple-gradient-background{background: var(--wp--preset--gradient--blush-light-purple) !important;}.has-blush-bordeaux-gradient-background{background: var(--wp--preset--gradient--blush-bordeaux) !important;}.has-luminous-dusk-gradient-background{background: var(--wp--preset--gradient--luminous-dusk) !important;}.has-pale-ocean-gradient-background{background: var(--wp--preset--gradient--pale-ocean) !important;}.has-electric-grass-gradient-background{background: var(--wp--preset--gradient--electric-grass) !important;}.has-midnight-gradient-background{background: var(--wp--preset--gradient--midnight) !important;}.has-small-font-size{font-size: var(--wp--preset--font-size--small) !important;}.has-medium-font-size{font-size: var(--wp--preset--font-size--medium) !important;}.has-large-font-size{font-size: var(--wp--preset--font-size--large) !important;}.has-x-large-font-size{font-size: var(--wp--preset--font-size--x-large) !important;}
+/*# sourceURL=global-styles-inline-css */
+</style>
+<script id="sage/main.js-js" src="wp-content/themes/fmfs-staging/dist/scripts/main_dbb234ef.js"></script>
+<script>
+/* Static demo: forms are shown but never submitted. */
+document.querySelectorAll('form').forEach(function (form) {
+  form.addEventListener('submit', function (e) {
+    e.preventDefault();
+    var out = form.querySelector('.wpcf7-response-output');
+    if (out) {
+      out.textContent = 'This is a static demo. Form submissions are disabled.';
+      out.removeAttribute('aria-hidden');
+      out.style.display = 'block';
+    } else {
+      alert('This is a static demo. Search and forms are disabled.');
+    }
+  });
+});
+</script>
+<a id="static-demo-pill" href="/#work" style="position:fixed;left:16px;bottom:16px;z-index:9999;padding:8px 14px;border-radius:9999px;background:rgba(20,20,20,.88);border:1px solid rgba(255,255,255,.25);color:#fff;font:500 13px/1.2 system-ui,sans-serif;text-decoration:none;backdrop-filter:blur(6px)">Static demo &middot; Back to portfolio</a>
+<script>if (/[?&]capture/.test(location.search)) document.getElementById('static-demo-pill').remove();</script>
+</body>
+</html>

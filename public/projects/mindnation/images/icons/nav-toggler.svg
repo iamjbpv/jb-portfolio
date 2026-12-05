@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="31" height="20" viewBox="0 0 31 20">
+  <defs>
+    <rect id="rect-1" width="31" height="20" x="0" y="0"/>
+  </defs>
+  <g>
+    <path fill="rgb(119,78,157)" fill-rule="evenodd" d="M2 0h27c1.10383005 0 2 .89616995 2 2s-.89616995 2-2 2H2C.89616995 4 0 3.10383005 0 2s.89616995-2 2-2z"/>
+    <path fill="rgb(119,78,157)" fill-rule="evenodd" d="M2 8h27c1.10383005 0 2 .89616995 2 2s-.89616995 2-2 2H2c-1.10383005 0-2-.89616995-2-2s.89616995-2 2-2z"/>
+    <path fill="rgb(119,78,157)" fill-rule="evenodd" d="M7 16h22c1.10383005 0 2 .89616995 2 2s-.89616995 2-2 2H7c-1.10383005 0-2-.89616995-2-2s.89616995-2 2-2z"/>
+  </g>
+</svg>

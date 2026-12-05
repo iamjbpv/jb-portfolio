@@ -1,0 +1,5609 @@
+{
+ "user_types": [
+  {
+   "id": 1,
+   "name": "Boss",
+   "label": "label-default"
+  },
+  {
+   "id": 2,
+   "name": "Admin",
+   "label": "label-danger"
+  },
+  {
+   "id": 3,
+   "name": "HQ",
+   "label": "label-info"
+  },
+  {
+   "id": 4,
+   "name": "Station Personnel",
+   "label": "label-success"
+  }
+ ],
+ "priorities": [
+  {
+   "id": 1,
+   "priority_name": "high",
+   "max_days": 1,
+   "label": "danger",
+   "color": "#dd4b39"
+  },
+  {
+   "id": 2,
+   "priority_name": "medium",
+   "max_days": 3,
+   "label": "warning",
+   "color": "#f39c12"
+  },
+  {
+   "id": 3,
+   "priority_name": "low",
+   "max_days": 7,
+   "label": "primary",
+   "color": "#3c8dbc"
+  },
+  {
+   "id": 4,
+   "priority_name": "basic",
+   "max_days": 30,
+   "label": "default",
+   "color": "#d2d6de"
+  }
+ ],
+ "branches": [
+  {
+   "id": 1,
+   "branch_name": "Dau Station",
+   "branch_address": "MacArthur Hwy, Dau, Mabalacat City, Pampanga",
+   "branch_color": "#e74c3c"
+  },
+  {
+   "id": 2,
+   "branch_name": "San Fernando Station",
+   "branch_address": "Jose Abad Santos Ave, San Fernando, Pampanga",
+   "branch_color": "#3498db"
+  },
+  {
+   "id": 3,
+   "branch_name": "Balibago Station",
+   "branch_address": "Fil-Am Friendship Hwy, Balibago, Angeles City",
+   "branch_color": "#2ecc71"
+  },
+  {
+   "id": 4,
+   "branch_name": "Mexico Station",
+   "branch_address": "Jose Abad Santos Ave, Lagundi, Mexico, Pampanga",
+   "branch_color": "#9b59b6"
+  },
+  {
+   "id": 5,
+   "branch_name": "Capas Station",
+   "branch_address": "McArthur Hwy, Sto. Domingo, Capas, Tarlac",
+   "branch_color": "#f1c40f"
+  },
+  {
+   "id": 6,
+   "branch_name": "Matatalaib Station",
+   "branch_address": "McArthur Hwy, Matatalaib, Tarlac City",
+   "branch_color": "#e67e22"
+  },
+  {
+   "id": 7,
+   "branch_name": "Concepcion Station",
+   "branch_address": "Concepcion-Magalang Rd, Concepcion, Tarlac",
+   "branch_color": "#1abc9c"
+  },
+  {
+   "id": 8,
+   "branch_name": "Bamban Station",
+   "branch_address": "McArthur Hwy, Anupul, Bamban, Tarlac",
+   "branch_color": "#34495e"
+  }
+ ],
+ "users": [
+  {
+   "id": 1,
+   "full_name": "Ricardo Manalo",
+   "user_type_id": 1,
+   "branch_id": null,
+   "department_name": null,
+   "email": "ricardo.manalo@kkk-demo.test",
+   "mobile": "09175550101",
+   "image": "storage/images/user/1.svg"
+  },
+  {
+   "id": 2,
+   "full_name": "Angela Cruz",
+   "user_type_id": 2,
+   "branch_id": null,
+   "department_name": null,
+   "email": "angela.cruz@kkk-demo.test",
+   "mobile": "09175550102",
+   "image": "storage/images/user/2.svg"
+  },
+  {
+   "id": 3,
+   "full_name": "Paolo Dizon",
+   "user_type_id": 2,
+   "branch_id": null,
+   "department_name": null,
+   "email": "paolo.dizon@kkk-demo.test",
+   "mobile": "09175550103",
+   "image": "storage/images/user/3.svg"
+  },
+  {
+   "id": 4,
+   "full_name": "Ramon Bautista",
+   "user_type_id": 3,
+   "branch_id": null,
+   "department_name": "Maintenance",
+   "email": "ramon.bautista@kkk-demo.test",
+   "mobile": "09175550104",
+   "image": "storage/images/user/4.svg"
+  },
+  {
+   "id": 5,
+   "full_name": "Jerome Santos",
+   "user_type_id": 3,
+   "branch_id": null,
+   "department_name": "Maintenance",
+   "email": "jerome.santos@kkk-demo.test",
+   "mobile": "09175550105",
+   "image": "storage/images/user/5.svg"
+  },
+  {
+   "id": 6,
+   "full_name": "Kristine Lim",
+   "user_type_id": 3,
+   "branch_id": null,
+   "department_name": "IT",
+   "email": "kristine.lim@kkk-demo.test",
+   "mobile": "09175550106",
+   "image": "storage/images/user/6.svg"
+  },
+  {
+   "id": 7,
+   "full_name": "Liza Navarro",
+   "user_type_id": 3,
+   "branch_id": null,
+   "department_name": "Accounting",
+   "email": "liza.navarro@kkk-demo.test",
+   "mobile": "09175550107",
+   "image": "storage/images/user/7.svg"
+  },
+  {
+   "id": 8,
+   "full_name": "Mark Villanueva",
+   "user_type_id": 3,
+   "branch_id": null,
+   "department_name": "Operations",
+   "email": "mark.villanueva@kkk-demo.test",
+   "mobile": "09175550108",
+   "image": "storage/images/user/8.svg"
+  },
+  {
+   "id": 9,
+   "full_name": "Joy Garcia",
+   "user_type_id": 3,
+   "branch_id": null,
+   "department_name": "HR",
+   "email": "joy.garcia@kkk-demo.test",
+   "mobile": "09175550109",
+   "image": "storage/images/user/9.svg"
+  },
+  {
+   "id": 10,
+   "full_name": "Noel Aquino",
+   "user_type_id": 4,
+   "branch_id": 1,
+   "department_name": null,
+   "email": "noel.aquino@kkk-demo.test",
+   "mobile": "09175550110",
+   "image": "storage/images/user/10.svg"
+  },
+  {
+   "id": 11,
+   "full_name": "Grace Mendoza",
+   "user_type_id": 4,
+   "branch_id": 2,
+   "department_name": null,
+   "email": "grace.mendoza@kkk-demo.test",
+   "mobile": "09175550111",
+   "image": "storage/images/user/11.svg"
+  },
+  {
+   "id": 12,
+   "full_name": "Dennis Reyes",
+   "user_type_id": 4,
+   "branch_id": 3,
+   "department_name": null,
+   "email": "dennis.reyes@kkk-demo.test",
+   "mobile": "09175550112",
+   "image": "storage/images/user/12.svg"
+  },
+  {
+   "id": 13,
+   "full_name": "Carla Tolentino",
+   "user_type_id": 4,
+   "branch_id": 4,
+   "department_name": null,
+   "email": "carla.tolentino@kkk-demo.test",
+   "mobile": "09175550113",
+   "image": "storage/images/user/13.svg"
+  },
+  {
+   "id": 14,
+   "full_name": "Arnel Pascual",
+   "user_type_id": 4,
+   "branch_id": 5,
+   "department_name": null,
+   "email": "arnel.pascual@kkk-demo.test",
+   "mobile": "09175550114",
+   "image": "storage/images/user/14.svg"
+  },
+  {
+   "id": 15,
+   "full_name": "Rhea Castillo",
+   "user_type_id": 4,
+   "branch_id": 6,
+   "department_name": null,
+   "email": "rhea.castillo@kkk-demo.test",
+   "mobile": "09175550115",
+   "image": "storage/images/user/15.svg"
+  },
+  {
+   "id": 16,
+   "full_name": "Jun Ocampo",
+   "user_type_id": 4,
+   "branch_id": 7,
+   "department_name": null,
+   "email": "jun.ocampo@kkk-demo.test",
+   "mobile": "09175550116",
+   "image": "storage/images/user/16.svg"
+  },
+  {
+   "id": 17,
+   "full_name": "Mae Fernandez",
+   "user_type_id": 4,
+   "branch_id": 8,
+   "department_name": null,
+   "email": "mae.fernandez@kkk-demo.test",
+   "mobile": "09175550117",
+   "image": "storage/images/user/17.svg"
+  }
+ ],
+ "tickets": [
+  {
+   "f": 0.007926368619956346,
+   "user_id": 5,
+   "assigned_to": 4,
+   "branch_id": 2,
+   "for": "Ramon Bautista",
+   "subject": "Fire extinguisher refill",
+   "description": "Three extinguishers are past their refill date. Requesting pickup and replacement units.",
+   "image": null,
+   "priority": 3,
+   "status": 3,
+   "due_offset": 10080,
+   "completed_offset": 10861,
+   "id": 1
+  },
+  {
+   "f": 0.014061072494181322,
+   "user_id": 4,
+   "assigned_to": 4,
+   "branch_id": 5,
+   "for": "Ramon Bautista",
+   "subject": "Fire extinguisher refill",
+   "description": "Three extinguishers are past their refill date. Requesting pickup and replacement units.",
+   "image": null,
+   "priority": 4,
+   "status": 3,
+   "due_offset": 43200,
+   "completed_offset": 9224,
+   "id": 2
+  },
+  {
+   "f": 0.02478501546284066,
+   "user_id": 11,
+   "assigned_to": 5,
+   "branch_id": 2,
+   "for": "Jerome Santos",
+   "subject": "Restroom plumbing repair",
+   "description": "Customer restroom sink is clogged and the flush valve keeps running.",
+   "image": null,
+   "priority": 2,
+   "status": 3,
+   "due_offset": 4467,
+   "completed_offset": 2427,
+   "id": 3
+  },
+  {
+   "f": 0.080888439561513,
+   "user_id": 12,
+   "assigned_to": 4,
+   "branch_id": 3,
+   "for": "Maintenance Team",
+   "subject": "Generator monthly check",
+   "description": "Monthly generator run test is due. Please schedule the technician visit.",
+   "image": null,
+   "priority": 2,
+   "status": 3,
+   "due_offset": 4612,
+   "completed_offset": 4743,
+   "id": 4
+  },
+  {
+   "f": 0.09408846174668498,
+   "user_id": 17,
+   "assigned_to": 4,
+   "branch_id": 8,
+   "for": "Maintenance Team",
+   "subject": "Restroom plumbing repair",
+   "description": "Customer restroom sink is clogged and the flush valve keeps running.",
+   "image": null,
+   "priority": 3,
+   "status": 3,
+   "due_offset": 10080,
+   "completed_offset": 10811,
+   "id": 5
+  },
+  {
+   "f": 0.10345237873091098,
+   "user_id": 14,
+   "assigned_to": 7,
+   "branch_id": 5,
+   "for": "Liza Navarro",
+   "subject": "Cash count discrepancy",
+   "description": "End-of-day cash count is short by 1,250.00 compared to the POS Z-reading. Requesting review of the shift report.",
+   "image": null,
+   "priority": 4,
+   "status": 3,
+   "due_offset": 43200,
+   "completed_offset": 31545,
+   "id": 6
+  },
+  {
+   "f": 0.14550838698831586,
+   "user_id": 10,
+   "assigned_to": 6,
+   "branch_id": 1,
+   "for": "IT Team",
+   "subject": "CCTV camera 4 offline",
+   "description": "Camera 4 covering the cash office shows no signal on the DVR.",
+   "image": null,
+   "priority": 3,
+   "status": 3,
+   "due_offset": 10080,
+   "completed_offset": 5143,
+   "id": 7
+  },
+  {
+   "f": 0.16777608934241556,
+   "user_id": 13,
+   "assigned_to": 4,
+   "branch_id": 4,
+   "for": "Ramon Bautista",
+   "subject": "Dispenser display blank",
+   "description": "The price display on dispenser 2 went blank this morning. Pump still dispenses but customers cannot see the reading.",
+   "image": null,
+   "priority": 3,
+   "status": 3,
+   "due_offset": 10210,
+   "completed_offset": 7195,
+   "id": 8
+  },
+  {
+   "f": 0.19293830193971204,
+   "user_id": 10,
+   "assigned_to": 4,
+   "branch_id": 1,
+   "for": "Ramon Bautista",
+   "subject": "Dispenser display blank",
+   "description": "The price display on dispenser 2 went blank this morning. Pump still dispenses but customers cannot see the reading.",
+   "image": null,
+   "priority": 1,
+   "status": 3,
+   "due_offset": 1575,
+   "completed_offset": 612,
+   "id": 9
+  },
+  {
+   "f": 0.20020073595843146,
+   "user_id": 10,
+   "assigned_to": 4,
+   "branch_id": 1,
+   "for": "Ramon Bautista",
+   "subject": "Repaint lane markings",
+   "description": "Lane markings and arrows are fading. Requesting repaint before the inspection.",
+   "image": null,
+   "priority": 4,
+   "status": 3,
+   "due_offset": 43200,
+   "completed_offset": 34492,
+   "id": 10
+  },
+  {
+   "f": 0.21877201337803973,
+   "user_id": 16,
+   "assigned_to": 5,
+   "branch_id": 7,
+   "for": "Jerome Santos",
+   "subject": "Aircon in office leaking",
+   "description": "Office aircon is leaking water onto the cashier counter.",
+   "image": null,
+   "priority": 2,
+   "status": 3,
+   "due_offset": 4320,
+   "completed_offset": 3167,
+   "id": 11
+  },
+  {
+   "f": 0.26049082357161807,
+   "user_id": 17,
+   "assigned_to": 4,
+   "branch_id": 8,
+   "for": "Maintenance Team",
+   "subject": "Generator monthly check",
+   "description": "Monthly generator run test is due. Please schedule the technician visit.",
+   "image": null,
+   "priority": 3,
+   "status": 2,
+   "due_offset": 10369,
+   "completed_offset": null,
+   "id": 12
+  },
+  {
+   "f": 0.2879445850281284,
+   "user_id": 13,
+   "assigned_to": 6,
+   "branch_id": 4,
+   "for": "IT Team",
+   "subject": "Internet connection down",
+   "description": "No internet since 6AM. Card payments are offline, cash only for now.",
+   "image": null,
+   "priority": 3,
+   "status": 2,
+   "due_offset": 10080,
+   "completed_offset": null,
+   "id": 13
+  },
+  {
+   "f": 0.29059556287674876,
+   "user_id": 2,
+   "assigned_to": 6,
+   "branch_id": null,
+   "for": "IT Team",
+   "subject": "POS not printing receipts",
+   "description": "Receipt printer on POS 1 feeds paper but prints blank. Already replaced the paper roll.",
+   "image": null,
+   "priority": 2,
+   "status": 3,
+   "due_offset": 4320,
+   "completed_offset": 2458,
+   "id": 14
+  },
+  {
+   "f": 0.3063753766171002,
+   "user_id": 11,
+   "assigned_to": 6,
+   "branch_id": 2,
+   "for": "Kristine Lim",
+   "subject": "Card terminal error 51",
+   "description": "Card terminal shows error 51 on every transaction since the update last night.",
+   "image": null,
+   "priority": 1,
+   "status": 3,
+   "due_offset": 1508,
+   "completed_offset": 1533,
+   "id": 15
+  },
+  {
+   "f": 0.316909440206221,
+   "user_id": 16,
+   "assigned_to": 8,
+   "branch_id": 7,
+   "for": "Operations Team",
+   "subject": "Diesel delivery schedule",
+   "description": "We are running low on diesel. Requesting an earlier delivery than the Thursday schedule.",
+   "image": null,
+   "priority": 3,
+   "status": 3,
+   "due_offset": 10080,
+   "completed_offset": 4564,
+   "id": 16
+  },
+  {
+   "f": 0.31854703254136907,
+   "user_id": 14,
+   "assigned_to": 4,
+   "branch_id": 5,
+   "for": "Maintenance Team",
+   "subject": "Pump #3 nozzle leaking",
+   "description": "Nozzle on pump #3 drips after every fill-up. We placed a drip tray for now but customers are complaining about the smell.",
+   "image": null,
+   "priority": 3,
+   "status": 3,
+   "due_offset": 10080,
+   "completed_offset": 8572,
+   "id": 17
+  },
+  {
+   "f": 0.3252872313220927,
+   "user_id": 7,
+   "assigned_to": 4,
+   "branch_id": null,
+   "for": "Maintenance Team",
+   "subject": "Repaint lane markings",
+   "description": "Lane markings and arrows are fading. Requesting repaint before the inspection.",
+   "image": null,
+   "priority": 1,
+   "status": 3,
+   "due_offset": 1779,
+   "completed_offset": 704,
+   "id": 18
+  },
+  {
+   "f": 0.33508566909437754,
+   "user_id": 4,
+   "assigned_to": 5,
+   "branch_id": 3,
+   "for": "Maintenance Team",
+   "subject": "Tank #2 calibration",
+   "description": "Dipstick reading and ATG reading for tank #2 are off by about 150 liters. Requesting calibration.",
+   "image": null,
+   "priority": 1,
+   "status": 3,
+   "due_offset": 1440,
+   "completed_offset": 1238,
+   "id": 19
+  },
+  {
+   "f": 0.34512731306800415,
+   "user_id": 16,
+   "assigned_to": 6,
+   "branch_id": 7,
+   "for": "IT Team",
+   "subject": "Office PC very slow",
+   "description": "Station office PC takes 10 minutes to boot and freezes when opening the sales report.",
+   "image": null,
+   "priority": 2,
+   "status": 3,
+   "due_offset": 4320,
+   "completed_offset": 4051,
+   "id": 20
+  },
+  {
+   "f": 0.3749352011436985,
+   "user_id": 13,
+   "assigned_to": 8,
+   "branch_id": 4,
+   "for": "Mark Villanueva",
+   "subject": "Diesel delivery schedule",
+   "description": "We are running low on diesel. Requesting an earlier delivery than the Thursday schedule.",
+   "image": null,
+   "priority": 3,
+   "status": 3,
+   "due_offset": 10080,
+   "completed_offset": 6818,
+   "id": 21
+  },
+  {
+   "f": 0.3813635361344354,
+   "user_id": 15,
+   "assigned_to": 6,
+   "branch_id": 6,
+   "for": "Kristine Lim",
+   "subject": "POS not printing receipts",
+   "description": "Receipt printer on POS 1 feeds paper but prints blank. Already replaced the paper roll.",
+   "image": null,
+   "priority": 2,
+   "status": 3,
+   "due_offset": 4320,
+   "completed_offset": 4723,
+   "id": 22
+  },
+  {
+   "f": 0.4073709026450317,
+   "user_id": 9,
+   "assigned_to": 6,
+   "branch_id": null,
+   "for": "IT Team",
+   "subject": "Internet connection down",
+   "description": "No internet since 6AM. Card payments are offline, cash only for now.",
+   "image": null,
+   "priority": 3,
+   "status": 3,
+   "due_offset": 10206,
+   "completed_offset": 2225,
+   "id": 23
+  },
+  {
+   "f": 0.40875609450580513,
+   "user_id": 17,
+   "assigned_to": 6,
+   "branch_id": 8,
+   "for": "Kristine Lim",
+   "subject": "Need new email account",
+   "description": "New cashier starts on Monday and needs an email account and POS login.",
+   "image": null,
+   "priority": 2,
+   "status": 3,
+   "due_offset": 4411,
+   "completed_offset": 3322,
+   "id": 24
+  },
+  {
+   "f": 0.4129724967487939,
+   "user_id": 11,
+   "assigned_to": 8,
+   "branch_id": 2,
+   "for": "Mark Villanueva",
+   "subject": "Request extra cashier",
+   "description": "Weekend volume is high. Requesting one extra cashier for Saturday and Sunday shifts.",
+   "image": null,
+   "priority": 3,
+   "status": 3,
+   "due_offset": 10239,
+   "completed_offset": 8287,
+   "id": 25
+  },
+  {
+   "f": 0.41967890080462883,
+   "user_id": 11,
+   "assigned_to": 6,
+   "branch_id": 2,
+   "for": "IT Team",
+   "subject": "POS not printing receipts",
+   "description": "Receipt printer on POS 1 feeds paper but prints blank. Already replaced the paper roll.",
+   "image": null,
+   "priority": 3,
+   "status": 3,
+   "due_offset": 10080,
+   "completed_offset": 3771,
+   "id": 26
+  },
+  {
+   "f": 0.42351702735441177,
+   "user_id": 11,
+   "assigned_to": 6,
+   "branch_id": 2,
+   "for": "IT Team",
+   "subject": "Office PC very slow",
+   "description": "Station office PC takes 10 minutes to boot and freezes when opening the sales report.",
+   "image": null,
+   "priority": 2,
+   "status": 3,
+   "due_offset": 4320,
+   "completed_offset": 2669,
+   "id": 27
+  },
+  {
+   "f": 0.4269422555559487,
+   "user_id": 16,
+   "assigned_to": 6,
+   "branch_id": 7,
+   "for": "IT Team",
+   "subject": "CCTV camera 4 offline",
+   "description": "Camera 4 covering the cash office shows no signal on the DVR.",
+   "image": null,
+   "priority": 2,
+   "status": 3,
+   "due_offset": 4521,
+   "completed_offset": 2400,
+   "id": 28
+  },
+  {
+   "f": 0.4275983235444296,
+   "user_id": 17,
+   "assigned_to": 8,
+   "branch_id": 8,
+   "for": "Mark Villanueva",
+   "subject": "Diesel delivery schedule",
+   "description": "We are running low on diesel. Requesting an earlier delivery than the Thursday schedule.",
+   "image": null,
+   "priority": 3,
+   "status": 2,
+   "due_offset": 10132,
+   "completed_offset": null,
+   "id": 29
+  },
+  {
+   "f": 0.4383676393077663,
+   "user_id": 17,
+   "assigned_to": 6,
+   "branch_id": 8,
+   "for": "IT Team",
+   "subject": "Card terminal error 51",
+   "description": "Card terminal shows error 51 on every transaction since the update last night.",
+   "image": null,
+   "priority": 1,
+   "status": 3,
+   "due_offset": 1440,
+   "completed_offset": 935,
+   "id": 30
+  },
+  {
+   "f": 0.4420191827500476,
+   "user_id": 3,
+   "assigned_to": 4,
+   "branch_id": null,
+   "for": "Ramon Bautista",
+   "subject": "Pump #3 nozzle leaking",
+   "description": "Nozzle on pump #3 drips after every fill-up. We placed a drip tray for now but customers are complaining about the smell.",
+   "image": null,
+   "priority": 2,
+   "status": 3,
+   "due_offset": 4677,
+   "completed_offset": 3489,
+   "id": 31
+  },
+  {
+   "f": 0.445637773131601,
+   "user_id": 16,
+   "assigned_to": 5,
+   "branch_id": 7,
+   "for": "Jerome Santos",
+   "subject": "Air compressor not working",
+   "description": "Tire air compressor trips the breaker as soon as it starts. Motorists are being turned away.",
+   "image": null,
+   "priority": 3,
+   "status": 3,
+   "due_offset": 10283,
+   "completed_offset": 6930,
+   "id": 32
+  },
+  {
+   "f": 0.45687836629926154,
+   "user_id": 12,
+   "assigned_to": 5,
+   "branch_id": 3,
+   "for": "Maintenance Team",
+   "subject": "Fire extinguisher refill",
+   "description": "Three extinguishers are past their refill date. Requesting pickup and replacement units.",
+   "image": null,
+   "priority": 4,
+   "status": 3,
+   "due_offset": 43365,
+   "completed_offset": 12491,
+   "id": 33
+  },
+  {
+   "f": 0.4663076085633621,
+   "user_id": 13,
+   "assigned_to": 6,
+   "branch_id": 4,
+   "for": "Kristine Lim",
+   "subject": "POS not printing receipts",
+   "description": "Receipt printer on POS 1 feeds paper but prints blank. Already replaced the paper roll.",
+   "image": null,
+   "priority": 2,
+   "status": 3,
+   "due_offset": 4320,
+   "completed_offset": 3590,
+   "id": 34
+  },
+  {
+   "f": 0.47059212889359847,
+   "user_id": 11,
+   "assigned_to": 4,
+   "branch_id": 2,
+   "for": "Ramon Bautista",
+   "subject": "Aircon in office leaking",
+   "description": "Office aircon is leaking water onto the cashier counter.",
+   "image": null,
+   "priority": 3,
+   "status": 3,
+   "due_offset": 10080,
+   "completed_offset": 11079,
+   "id": 35
+  },
+  {
+   "f": 0.4836070174544389,
+   "user_id": 8,
+   "assigned_to": 5,
+   "branch_id": null,
+   "for": "Jerome Santos",
+   "subject": "Aircon in office leaking",
+   "description": "Office aircon is leaking water onto the cashier counter.",
+   "image": null,
+   "priority": 1,
+   "status": 3,
+   "due_offset": 1440,
+   "completed_offset": 1562,
+   "id": 36
+  },
+  {
+   "f": 0.4999023089089087,
+   "user_id": 5,
+   "assigned_to": 6,
+   "branch_id": 6,
+   "for": "IT Team",
+   "subject": "CCTV camera 4 offline",
+   "description": "Camera 4 covering the cash office shows no signal on the DVR.",
+   "image": null,
+   "priority": 3,
+   "status": 3,
+   "due_offset": 10080,
+   "completed_offset": 7876,
+   "id": 37
+  },
+  {
+   "f": 0.5057109645254225,
+   "user_id": 14,
+   "assigned_to": 5,
+   "branch_id": 5,
+   "for": "Jerome Santos",
+   "subject": "Repaint lane markings",
+   "description": "Lane markings and arrows are fading. Requesting repaint before the inspection.",
+   "image": null,
+   "priority": 2,
+   "status": 2,
+   "due_offset": 4624,
+   "completed_offset": null,
+   "id": 38
+  },
+  {
+   "f": 0.5064538663993501,
+   "user_id": 13,
+   "assigned_to": 5,
+   "branch_id": 4,
+   "for": "Maintenance Team",
+   "subject": "Canopy light busted",
+   "description": "Two canopy lights above lanes 1 and 2 are out. The forecourt is too dark at night.",
+   "image": null,
+   "priority": 2,
+   "status": 3,
+   "due_offset": 4528,
+   "completed_offset": 2283,
+   "id": 39
+  },
+  {
+   "f": 0.531694452158535,
+   "user_id": 16,
+   "assigned_to": 9,
+   "branch_id": 7,
+   "for": "HR Team",
+   "subject": "Payslip correction",
+   "description": "Overtime for the last cut-off was not reflected in two attendants' payslips.",
+   "image": null,
+   "priority": 1,
+   "status": 3,
+   "due_offset": 1440,
+   "completed_offset": 659,
+   "id": 40
+  },
+  {
+   "f": 0.5323588182862549,
+   "user_id": 10,
+   "assigned_to": 6,
+   "branch_id": 1,
+   "for": "Kristine Lim",
+   "subject": "Office PC very slow",
+   "description": "Station office PC takes 10 minutes to boot and freezes when opening the sales report.",
+   "image": null,
+   "priority": 2,
+   "status": 3,
+   "due_offset": 4624,
+   "completed_offset": 3854,
+   "id": 41
+  },
+  {
+   "f": 0.5416606012442905,
+   "user_id": 15,
+   "assigned_to": 7,
+   "branch_id": 6,
+   "for": "Accounting Team",
+   "subject": "Cash count discrepancy",
+   "description": "End-of-day cash count is short by 1,250.00 compared to the POS Z-reading. Requesting review of the shift report.",
+   "image": null,
+   "priority": 2,
+   "status": 3,
+   "due_offset": 4497,
+   "completed_offset": 4681,
+   "id": 42
+  },
+  {
+   "f": 0.543864122374529,
+   "user_id": 7,
+   "assigned_to": 9,
+   "branch_id": 5,
+   "for": "HR Team",
+   "subject": "Payslip correction",
+   "description": "Overtime for the last cut-off was not reflected in two attendants' payslips.",
+   "image": null,
+   "priority": 2,
+   "status": 3,
+   "due_offset": 4320,
+   "completed_offset": 2201,
+   "id": 43
+  },
+  {
+   "f": 0.5579782114430656,
+   "user_id": 16,
+   "assigned_to": 7,
+   "branch_id": 7,
+   "for": "Liza Navarro",
+   "subject": "Supplier invoice mismatch",
+   "description": "Lubricant supplier invoice does not match the delivery receipt quantities.",
+   "image": null,
+   "priority": 2,
+   "status": 3,
+   "due_offset": 4320,
+   "completed_offset": 2696,
+   "id": 44
+  },
+  {
+   "f": 0.5664293917801726,
+   "user_id": 13,
+   "assigned_to": 9,
+   "branch_id": 4,
+   "for": "Joy Garcia",
+   "subject": "Uniform request",
+   "description": "Requesting 4 sets of uniforms for the new pump attendants.",
+   "image": null,
+   "priority": 1,
+   "status": 3,
+   "due_offset": 1557,
+   "completed_offset": 1172,
+   "id": 45
+  },
+  {
+   "f": 0.5765582237999165,
+   "user_id": 9,
+   "assigned_to": 4,
+   "branch_id": null,
+   "for": "Ramon Bautista",
+   "subject": "Air compressor not working",
+   "description": "Tire air compressor trips the breaker as soon as it starts. Motorists are being turned away.",
+   "image": null,
+   "priority": 4,
+   "status": 3,
+   "due_offset": 43296,
+   "completed_offset": 27399,
+   "id": 46
+  },
+  {
+   "f": 0.5800583314131931,
+   "user_id": 14,
+   "assigned_to": 9,
+   "branch_id": 5,
+   "for": "Joy Garcia",
+   "subject": "Uniform request",
+   "description": "Requesting 4 sets of uniforms for the new pump attendants.",
+   "image": null,
+   "priority": 4,
+   "status": 3,
+   "due_offset": 43200,
+   "completed_offset": 32000,
+   "id": 47
+  },
+  {
+   "f": 0.5932340884699857,
+   "user_id": 12,
+   "assigned_to": 6,
+   "branch_id": 3,
+   "for": "IT Team",
+   "subject": "Card terminal error 51",
+   "description": "Card terminal shows error 51 on every transaction since the update last night.",
+   "image": null,
+   "priority": 3,
+   "status": 3,
+   "due_offset": 10080,
+   "completed_offset": 4924,
+   "id": 48
+  },
+  {
+   "f": 0.6054552657263732,
+   "user_id": 17,
+   "assigned_to": 5,
+   "branch_id": 8,
+   "for": "Maintenance Team",
+   "subject": "Canopy light busted",
+   "description": "Two canopy lights above lanes 1 and 2 are out. The forecourt is too dark at night.",
+   "image": null,
+   "priority": 2,
+   "status": 3,
+   "due_offset": 4320,
+   "completed_offset": 3614,
+   "id": 49
+  },
+  {
+   "f": 0.6195164923255326,
+   "user_id": 9,
+   "assigned_to": 5,
+   "branch_id": null,
+   "for": "Maintenance Team",
+   "subject": "Dispenser display blank",
+   "description": "The price display on dispenser 2 went blank this morning. Pump still dispenses but customers cannot see the reading.",
+   "image": null,
+   "priority": 1,
+   "status": 3,
+   "due_offset": 1440,
+   "completed_offset": 1078,
+   "id": 50
+  },
+  {
+   "f": 0.6280268404579936,
+   "user_id": 17,
+   "assigned_to": 4,
+   "branch_id": 8,
+   "for": "Ramon Bautista",
+   "subject": "Repaint lane markings",
+   "description": "Lane markings and arrows are fading. Requesting repaint before the inspection.",
+   "image": null,
+   "priority": 3,
+   "status": 3,
+   "due_offset": 10359,
+   "completed_offset": 8706,
+   "id": 51
+  },
+  {
+   "f": 0.6377551478351575,
+   "user_id": 16,
+   "assigned_to": 8,
+   "branch_id": 7,
+   "for": "Mark Villanueva",
+   "subject": "Request extra cashier",
+   "description": "Weekend volume is high. Requesting one extra cashier for Saturday and Sunday shifts.",
+   "image": null,
+   "priority": 3,
+   "status": 3,
+   "due_offset": 10263,
+   "completed_offset": 3859,
+   "id": 52
+  },
+  {
+   "f": 0.6493245342414852,
+   "user_id": 16,
+   "assigned_to": 6,
+   "branch_id": 7,
+   "for": "Kristine Lim",
+   "subject": "Internet connection down",
+   "description": "No internet since 6AM. Card payments are offline, cash only for now.",
+   "image": null,
+   "priority": 2,
+   "status": 3,
+   "due_offset": 4320,
+   "completed_offset": 2099,
+   "id": 53
+  },
+  {
+   "f": 0.6643325771334917,
+   "user_id": 8,
+   "assigned_to": 9,
+   "branch_id": null,
+   "for": "HR Team",
+   "subject": "Uniform request",
+   "description": "Requesting 4 sets of uniforms for the new pump attendants.",
+   "image": null,
+   "priority": 3,
+   "status": 3,
+   "due_offset": 10080,
+   "completed_offset": 4715,
+   "id": 54
+  },
+  {
+   "f": 0.6720122534254037,
+   "user_id": 15,
+   "assigned_to": 6,
+   "branch_id": 6,
+   "for": "Kristine Lim",
+   "subject": "Office PC very slow",
+   "description": "Station office PC takes 10 minutes to boot and freezes when opening the sales report.",
+   "image": null,
+   "priority": 2,
+   "status": 3,
+   "due_offset": 4389,
+   "completed_offset": 2766,
+   "id": 55
+  },
+  {
+   "f": 0.6731273112649221,
+   "user_id": 17,
+   "assigned_to": 6,
+   "branch_id": 8,
+   "for": "Kristine Lim",
+   "subject": "Card terminal error 51",
+   "description": "Card terminal shows error 51 on every transaction since the update last night.",
+   "image": null,
+   "priority": 3,
+   "status": 3,
+   "due_offset": 10080,
+   "completed_offset": 3217,
+   "id": 56
+  },
+  {
+   "f": 0.67382920999871,
+   "user_id": 11,
+   "assigned_to": 7,
+   "branch_id": 2,
+   "for": "Liza Navarro",
+   "subject": "Cash count discrepancy",
+   "description": "End-of-day cash count is short by 1,250.00 compared to the POS Z-reading. Requesting review of the shift report.",
+   "image": null,
+   "priority": 3,
+   "status": 3,
+   "due_offset": 10080,
+   "completed_offset": 7295,
+   "id": 57
+  },
+  {
+   "f": 0.6883993877780117,
+   "user_id": 4,
+   "assigned_to": 6,
+   "branch_id": 4,
+   "for": "Kristine Lim",
+   "subject": "CCTV camera 4 offline",
+   "description": "Camera 4 covering the cash office shows no signal on the DVR.",
+   "image": null,
+   "priority": 2,
+   "status": 3,
+   "due_offset": 4320,
+   "completed_offset": 4220,
+   "id": 58
+  },
+  {
+   "f": 0.6907682484551335,
+   "user_id": 16,
+   "assigned_to": 4,
+   "branch_id": 7,
+   "for": "Ramon Bautista",
+   "subject": "Air compressor not working",
+   "description": "Tire air compressor trips the breaker as soon as it starts. Motorists are being turned away.",
+   "image": null,
+   "priority": 1,
+   "status": 3,
+   "due_offset": 1505,
+   "completed_offset": 1495,
+   "id": 59
+  },
+  {
+   "f": 0.6972923355113017,
+   "user_id": 10,
+   "assigned_to": 5,
+   "branch_id": 1,
+   "for": "Maintenance Team",
+   "subject": "Pump #3 nozzle leaking",
+   "description": "Nozzle on pump #3 drips after every fill-up. We placed a drip tray for now but customers are complaining about the smell.",
+   "image": null,
+   "priority": 3,
+   "status": 3,
+   "due_offset": 10080,
+   "completed_offset": 2095,
+   "id": 60
+  },
+  {
+   "f": 0.7213680772571369,
+   "user_id": 14,
+   "assigned_to": 4,
+   "branch_id": 5,
+   "for": "Ramon Bautista",
+   "subject": "Generator monthly check",
+   "description": "Monthly generator run test is due. Please schedule the technician visit.",
+   "image": null,
+   "priority": 1,
+   "status": 3,
+   "due_offset": 1440,
+   "completed_offset": 480,
+   "id": 61
+  },
+  {
+   "f": 0.7358216619507766,
+   "user_id": 11,
+   "assigned_to": 5,
+   "branch_id": 2,
+   "for": "Jerome Santos",
+   "subject": "Fire extinguisher refill",
+   "description": "Three extinguishers are past their refill date. Requesting pickup and replacement units.",
+   "image": null,
+   "priority": 3,
+   "status": 3,
+   "due_offset": 10145,
+   "completed_offset": 5844,
+   "id": 62
+  },
+  {
+   "f": 0.7390744651491954,
+   "user_id": 17,
+   "assigned_to": 7,
+   "branch_id": 8,
+   "for": "Liza Navarro",
+   "subject": "Supplier invoice mismatch",
+   "description": "Lubricant supplier invoice does not match the delivery receipt quantities.",
+   "image": null,
+   "priority": 1,
+   "status": 3,
+   "due_offset": 1440,
+   "completed_offset": 591,
+   "id": 63
+  },
+  {
+   "f": 0.7411589487340519,
+   "user_id": 13,
+   "assigned_to": 6,
+   "branch_id": 4,
+   "for": "IT Team",
+   "subject": "Card terminal error 51",
+   "description": "Card terminal shows error 51 on every transaction since the update last night.",
+   "image": null,
+   "priority": 4,
+   "status": 3,
+   "due_offset": 43476,
+   "completed_offset": 14074,
+   "id": 64
+  },
+  {
+   "f": 0.7563618672956088,
+   "user_id": 3,
+   "assigned_to": 4,
+   "branch_id": 8,
+   "for": "Maintenance Team",
+   "subject": "Canopy light busted",
+   "description": "Two canopy lights above lanes 1 and 2 are out. The forecourt is too dark at night.",
+   "image": null,
+   "priority": 2,
+   "status": 2,
+   "due_offset": 4356,
+   "completed_offset": null,
+   "id": 65
+  },
+  {
+   "f": 0.760198732072565,
+   "user_id": 14,
+   "assigned_to": 6,
+   "branch_id": 5,
+   "for": "IT Team",
+   "subject": "CCTV camera 4 offline",
+   "description": "Camera 4 covering the cash office shows no signal on the DVR.",
+   "image": null,
+   "priority": 3,
+   "status": 2,
+   "due_offset": 10229,
+   "completed_offset": null,
+   "id": 66
+  },
+  {
+   "f": 0.76670797476269,
+   "user_id": 11,
+   "assigned_to": 5,
+   "branch_id": 2,
+   "for": "Jerome Santos",
+   "subject": "Generator monthly check",
+   "description": "Monthly generator run test is due. Please schedule the technician visit.",
+   "image": null,
+   "priority": 3,
+   "status": 2,
+   "due_offset": 10080,
+   "completed_offset": null,
+   "id": 67
+  },
+  {
+   "f": 0.7927197107018206,
+   "user_id": 16,
+   "assigned_to": 4,
+   "branch_id": 7,
+   "for": "Ramon Bautista",
+   "subject": "Aircon in office leaking",
+   "description": "Office aircon is leaking water onto the cashier counter.",
+   "image": null,
+   "priority": 4,
+   "status": 2,
+   "due_offset": 43523,
+   "completed_offset": null,
+   "id": 68
+  },
+  {
+   "f": 0.7987123955553559,
+   "user_id": 14,
+   "assigned_to": 6,
+   "branch_id": 5,
+   "for": "Kristine Lim",
+   "subject": "CCTV camera 4 offline",
+   "description": "Camera 4 covering the cash office shows no signal on the DVR.",
+   "image": null,
+   "priority": 2,
+   "status": 2,
+   "due_offset": 4614,
+   "completed_offset": null,
+   "id": 69
+  },
+  {
+   "f": 0.8048561642046511,
+   "user_id": 17,
+   "assigned_to": 5,
+   "branch_id": 8,
+   "for": "Maintenance Team",
+   "subject": "Air compressor not working",
+   "description": "Tire air compressor trips the breaker as soon as it starts. Motorists are being turned away.",
+   "image": null,
+   "priority": 4,
+   "status": 2,
+   "due_offset": 43372,
+   "completed_offset": null,
+   "id": 70
+  },
+  {
+   "f": 0.8126230910095719,
+   "user_id": 17,
+   "assigned_to": 6,
+   "branch_id": 8,
+   "for": "Kristine Lim",
+   "subject": "Office PC very slow",
+   "description": "Station office PC takes 10 minutes to boot and freezes when opening the sales report.",
+   "image": null,
+   "priority": 3,
+   "status": 3,
+   "due_offset": 10080,
+   "completed_offset": 10588,
+   "id": 71
+  },
+  {
+   "f": 0.8321964843506724,
+   "user_id": 15,
+   "assigned_to": 9,
+   "branch_id": 6,
+   "for": "Joy Garcia",
+   "subject": "Payslip correction",
+   "description": "Overtime for the last cut-off was not reflected in two attendants' payslips.",
+   "image": null,
+   "priority": 2,
+   "status": 3,
+   "due_offset": 4320,
+   "completed_offset": 2771,
+   "id": 72
+  },
+  {
+   "f": 0.8499171657867101,
+   "user_id": 16,
+   "assigned_to": 6,
+   "branch_id": 7,
+   "for": "Kristine Lim",
+   "subject": "Need new email account",
+   "description": "New cashier starts on Monday and needs an email account and POS login.",
+   "image": null,
+   "priority": 3,
+   "status": 2,
+   "due_offset": 10080,
+   "completed_offset": null,
+   "id": 73
+  },
+  {
+   "f": 0.871132848494432,
+   "user_id": 15,
+   "assigned_to": 7,
+   "branch_id": 6,
+   "for": "Liza Navarro",
+   "subject": "Cash count discrepancy",
+   "description": "End-of-day cash count is short by 1,250.00 compared to the POS Z-reading. Requesting review of the shift report.",
+   "image": null,
+   "priority": 4,
+   "status": 2,
+   "due_offset": 43200,
+   "completed_offset": null,
+   "id": 74
+  },
+  {
+   "f": 0.8712022083089317,
+   "user_id": 14,
+   "assigned_to": null,
+   "branch_id": 5,
+   "for": "Ramon Bautista",
+   "subject": "Pump #3 nozzle leaking",
+   "description": "Nozzle on pump #3 drips after every fill-up. We placed a drip tray for now but customers are complaining about the smell.",
+   "image": null,
+   "priority": 1,
+   "status": 1,
+   "due_offset": 1440,
+   "completed_offset": null,
+   "id": 75
+  },
+  {
+   "f": 0.8935267884084946,
+   "user_id": 4,
+   "assigned_to": 6,
+   "branch_id": null,
+   "for": "Kristine Lim",
+   "subject": "CCTV camera 4 offline",
+   "description": "Camera 4 covering the cash office shows no signal on the DVR.",
+   "image": null,
+   "priority": 3,
+   "status": 2,
+   "due_offset": 10080,
+   "completed_offset": null,
+   "id": 76
+  },
+  {
+   "f": 0.9033413735641072,
+   "user_id": 12,
+   "assigned_to": 4,
+   "branch_id": 3,
+   "for": "Maintenance Team",
+   "subject": "Tank #2 calibration",
+   "description": "Dipstick reading and ATG reading for tank #2 are off by about 150 liters. Requesting calibration.",
+   "image": null,
+   "priority": 4,
+   "status": 2,
+   "due_offset": 43200,
+   "completed_offset": null,
+   "id": 77
+  },
+  {
+   "f": 0.9035163664289398,
+   "user_id": 17,
+   "assigned_to": 5,
+   "branch_id": 8,
+   "for": "Jerome Santos",
+   "subject": "Restroom plumbing repair",
+   "description": "Customer restroom sink is clogged and the flush valve keeps running.",
+   "image": null,
+   "priority": 3,
+   "status": 3,
+   "due_offset": 10324,
+   "completed_offset": 10719,
+   "id": 78
+  },
+  {
+   "f": 0.9088562936159482,
+   "user_id": 14,
+   "assigned_to": 5,
+   "branch_id": 5,
+   "for": "Jerome Santos",
+   "subject": "Generator monthly check",
+   "description": "Monthly generator run test is due. Please schedule the technician visit.",
+   "image": null,
+   "priority": 4,
+   "status": 3,
+   "due_offset": 43200,
+   "completed_offset": 39876,
+   "id": 79
+  },
+  {
+   "f": 0.9204108615967769,
+   "user_id": 15,
+   "assigned_to": 4,
+   "branch_id": 6,
+   "for": "Maintenance Team",
+   "subject": "Canopy light busted",
+   "description": "Two canopy lights above lanes 1 and 2 are out. The forecourt is too dark at night.",
+   "image": null,
+   "priority": 3,
+   "status": 2,
+   "due_offset": 10080,
+   "completed_offset": null,
+   "id": 80
+  },
+  {
+   "f": 0.9252595181064632,
+   "user_id": 9,
+   "assigned_to": 4,
+   "branch_id": null,
+   "for": "Ramon Bautista",
+   "subject": "Aircon in office leaking",
+   "description": "Office aircon is leaking water onto the cashier counter.",
+   "image": null,
+   "priority": 2,
+   "status": 2,
+   "due_offset": 4498,
+   "completed_offset": null,
+   "id": 81
+  },
+  {
+   "f": 0.9342212380278672,
+   "user_id": 17,
+   "assigned_to": null,
+   "branch_id": 8,
+   "for": "Joy Garcia",
+   "subject": "Payslip correction",
+   "description": "Overtime for the last cut-off was not reflected in two attendants' payslips.",
+   "image": null,
+   "priority": 2,
+   "status": 1,
+   "due_offset": 4320,
+   "completed_offset": null,
+   "id": 82
+  },
+  {
+   "f": 0.9764763516091657,
+   "user_id": 16,
+   "assigned_to": 5,
+   "branch_id": 7,
+   "for": "Jerome Santos",
+   "subject": "Repaint lane markings",
+   "description": "Lane markings and arrows are fading. Requesting repaint before the inspection.",
+   "image": null,
+   "priority": 3,
+   "status": 2,
+   "due_offset": 10342,
+   "completed_offset": null,
+   "id": 83
+  },
+  {
+   "f": 0.9931206714055759,
+   "user_id": 13,
+   "assigned_to": null,
+   "branch_id": 4,
+   "for": "Maintenance Team",
+   "subject": "Fire extinguisher refill",
+   "description": "Three extinguishers are past their refill date. Requesting pickup and replacement units.",
+   "image": null,
+   "priority": 2,
+   "status": 1,
+   "due_offset": 4320,
+   "completed_offset": null,
+   "id": 84
+  }
+ ],
+ "replies": [
+  {
+   "ticket_id": 1,
+   "user_id": 4,
+   "message": "Noted. Technician will be there tomorrow morning.",
+   "image": null,
+   "offset": 1552
+  },
+  {
+   "ticket_id": 1,
+   "user_id": 5,
+   "message": "Thanks, we'll keep the area cordoned off.",
+   "image": null,
+   "offset": 3103
+  },
+  {
+   "ticket_id": 1,
+   "user_id": 4,
+   "message": "Technician on site now, replacing the part.",
+   "image": null,
+   "offset": 4655
+  },
+  {
+   "ticket_id": 1,
+   "user_id": 5,
+   "message": "Okay, noted.",
+   "image": null,
+   "offset": 6206
+  },
+  {
+   "ticket_id": 1,
+   "user_id": 4,
+   "message": "Done and tested. Please check and confirm.",
+   "image": null,
+   "offset": 7758
+  },
+  {
+   "ticket_id": 1,
+   "user_id": 5,
+   "message": "Confirmed working. Thank you!",
+   "image": null,
+   "offset": 9309
+  },
+  {
+   "ticket_id": 2,
+   "user_id": 4,
+   "message": "Noted. Technician will be there tomorrow morning.",
+   "image": null,
+   "offset": 1318
+  },
+  {
+   "ticket_id": 2,
+   "user_id": 4,
+   "message": "Thanks, we'll keep the area cordoned off.",
+   "image": null,
+   "offset": 2635
+  },
+  {
+   "ticket_id": 2,
+   "user_id": 4,
+   "message": "Technician on site now, replacing the part.",
+   "image": null,
+   "offset": 3953
+  },
+  {
+   "ticket_id": 2,
+   "user_id": 4,
+   "message": "Okay, noted.",
+   "image": null,
+   "offset": 5271
+  },
+  {
+   "ticket_id": 2,
+   "user_id": 4,
+   "message": "Done and tested. Please check and confirm.",
+   "image": null,
+   "offset": 6589
+  },
+  {
+   "ticket_id": 2,
+   "user_id": 4,
+   "message": "Confirmed working. Thank you!",
+   "image": null,
+   "offset": 7906
+  },
+  {
+   "ticket_id": 3,
+   "user_id": 5,
+   "message": "Noted. Technician will be there tomorrow morning.",
+   "image": null,
+   "offset": 473
+  },
+  {
+   "ticket_id": 3,
+   "user_id": 11,
+   "message": "Thanks, we'll keep the area cordoned off.",
+   "image": null,
+   "offset": 798
+  },
+  {
+   "ticket_id": 3,
+   "user_id": 5,
+   "message": "Technician on site now, replacing the part.",
+   "image": null,
+   "offset": 1124
+  },
+  {
+   "ticket_id": 3,
+   "user_id": 11,
+   "message": "Okay, noted.",
+   "image": null,
+   "offset": 1450
+  },
+  {
+   "ticket_id": 3,
+   "user_id": 5,
+   "message": "Done and tested. Please check and confirm.",
+   "image": null,
+   "offset": 1776
+  },
+  {
+   "ticket_id": 3,
+   "user_id": 11,
+   "message": "Confirmed working. Thank you!",
+   "image": null,
+   "offset": 2101
+  },
+  {
+   "ticket_id": 4,
+   "user_id": 4,
+   "message": "Noted. Technician will be there tomorrow morning.",
+   "image": null,
+   "offset": 928
+  },
+  {
+   "ticket_id": 4,
+   "user_id": 12,
+   "message": "Thanks, we'll keep the area cordoned off.",
+   "image": null,
+   "offset": 1564
+  },
+  {
+   "ticket_id": 4,
+   "user_id": 4,
+   "message": "Technician on site now, replacing the part.",
+   "image": null,
+   "offset": 2200
+  },
+  {
+   "ticket_id": 4,
+   "user_id": 12,
+   "message": "Okay, noted.",
+   "image": null,
+   "offset": 2835
+  },
+  {
+   "ticket_id": 4,
+   "user_id": 4,
+   "message": "Done and tested. Please check and confirm.",
+   "image": null,
+   "offset": 3471
+  },
+  {
+   "ticket_id": 4,
+   "user_id": 12,
+   "message": "Confirmed working. Thank you!",
+   "image": null,
+   "offset": 4107
+  },
+  {
+   "ticket_id": 5,
+   "user_id": 4,
+   "message": "Noted. Technician will be there tomorrow morning.",
+   "image": null,
+   "offset": 1544
+  },
+  {
+   "ticket_id": 5,
+   "user_id": 17,
+   "message": "Thanks, we'll keep the area cordoned off.",
+   "image": null,
+   "offset": 3089
+  },
+  {
+   "ticket_id": 5,
+   "user_id": 4,
+   "message": "Technician on site now, replacing the part.",
+   "image": null,
+   "offset": 4633
+  },
+  {
+   "ticket_id": 5,
+   "user_id": 17,
+   "message": "Okay, noted.",
+   "image": null,
+   "offset": 6178
+  },
+  {
+   "ticket_id": 5,
+   "user_id": 4,
+   "message": "Done and tested. Please check and confirm.",
+   "image": null,
+   "offset": 7722
+  },
+  {
+   "ticket_id": 5,
+   "user_id": 17,
+   "message": "Confirmed working. Thank you!",
+   "image": null,
+   "offset": 9267
+  },
+  {
+   "ticket_id": 6,
+   "user_id": 7,
+   "message": "Please send the shift report and Z-reading.",
+   "image": null,
+   "offset": 6309
+  },
+  {
+   "ticket_id": 6,
+   "user_id": 14,
+   "message": "Sent to your email this afternoon.",
+   "image": null,
+   "offset": 12618
+  },
+  {
+   "ticket_id": 6,
+   "user_id": 7,
+   "message": "Reviewed. Adjustment posted on our side.",
+   "image": null,
+   "offset": 18927
+  },
+  {
+   "ticket_id": 6,
+   "user_id": 14,
+   "message": "Received, thank you.",
+   "image": null,
+   "offset": 25236
+  },
+  {
+   "ticket_id": 7,
+   "user_id": 6,
+   "message": "Can you restart the device and send a photo of the error?",
+   "image": null,
+   "offset": 735
+  },
+  {
+   "ticket_id": 7,
+   "user_id": 10,
+   "message": "Restarted already, same error.",
+   "image": null,
+   "offset": 1469
+  },
+  {
+   "ticket_id": 7,
+   "user_id": 6,
+   "message": "Remoting in now, please keep the PC on.",
+   "image": null,
+   "offset": 2204
+  },
+  {
+   "ticket_id": 7,
+   "user_id": 10,
+   "message": "Okay, it's on.",
+   "image": null,
+   "offset": 2939
+  },
+  {
+   "ticket_id": 7,
+   "user_id": 6,
+   "message": "Fixed. It was a driver issue. Please test.",
+   "image": null,
+   "offset": 3674
+  },
+  {
+   "ticket_id": 7,
+   "user_id": 10,
+   "message": "Working now. Thanks!",
+   "image": null,
+   "offset": 4408
+  },
+  {
+   "ticket_id": 8,
+   "user_id": 4,
+   "message": "Noted. Technician will be there tomorrow morning.",
+   "image": null,
+   "offset": 1139
+  },
+  {
+   "ticket_id": 8,
+   "user_id": 13,
+   "message": "Thanks, we'll keep the area cordoned off.",
+   "image": null,
+   "offset": 2149
+  },
+  {
+   "ticket_id": 8,
+   "user_id": 4,
+   "message": "Technician on site now, replacing the part.",
+   "image": null,
+   "offset": 3158
+  },
+  {
+   "ticket_id": 8,
+   "user_id": 13,
+   "message": "Okay, noted.",
+   "image": null,
+   "offset": 4167
+  },
+  {
+   "ticket_id": 8,
+   "user_id": 4,
+   "message": "Done and tested. Please check and confirm.",
+   "image": null,
+   "offset": 5176
+  },
+  {
+   "ticket_id": 8,
+   "user_id": 13,
+   "message": "Confirmed working. Thank you!",
+   "image": null,
+   "offset": 6186
+  },
+  {
+   "ticket_id": 9,
+   "user_id": 4,
+   "message": "Noted. Technician will be there tomorrow morning.",
+   "image": null,
+   "offset": 203
+  },
+  {
+   "ticket_id": 9,
+   "user_id": 10,
+   "message": "Thanks, we'll keep the area cordoned off.",
+   "image": null,
+   "offset": 271
+  },
+  {
+   "ticket_id": 9,
+   "user_id": 4,
+   "message": "Technician on site now, replacing the part.",
+   "image": null,
+   "offset": 339
+  },
+  {
+   "ticket_id": 9,
+   "user_id": 10,
+   "message": "Okay, noted.",
+   "image": null,
+   "offset": 408
+  },
+  {
+   "ticket_id": 9,
+   "user_id": 4,
+   "message": "Done and tested. Please check and confirm.",
+   "image": null,
+   "offset": 476
+  },
+  {
+   "ticket_id": 9,
+   "user_id": 10,
+   "message": "Confirmed working. Thank you!",
+   "image": null,
+   "offset": 544
+  },
+  {
+   "ticket_id": 10,
+   "user_id": 4,
+   "message": "Noted. Technician will be there tomorrow morning.",
+   "image": null,
+   "offset": 4927
+  },
+  {
+   "ticket_id": 10,
+   "user_id": 10,
+   "message": "Thanks, we'll keep the area cordoned off.",
+   "image": null,
+   "offset": 9855
+  },
+  {
+   "ticket_id": 10,
+   "user_id": 4,
+   "message": "Technician on site now, replacing the part.",
+   "image": null,
+   "offset": 14782
+  },
+  {
+   "ticket_id": 10,
+   "user_id": 10,
+   "message": "Okay, noted.",
+   "image": null,
+   "offset": 19710
+  },
+  {
+   "ticket_id": 10,
+   "user_id": 4,
+   "message": "Done and tested. Please check and confirm.",
+   "image": null,
+   "offset": 24637
+  },
+  {
+   "ticket_id": 10,
+   "user_id": 10,
+   "message": "Confirmed working. Thank you!",
+   "image": null,
+   "offset": 29565
+  },
+  {
+   "ticket_id": 11,
+   "user_id": 5,
+   "message": "Noted. Technician will be there tomorrow morning.",
+   "image": null,
+   "offset": 452
+  },
+  {
+   "ticket_id": 11,
+   "user_id": 16,
+   "message": "Thanks, we'll keep the area cordoned off.",
+   "image": null,
+   "offset": 905
+  },
+  {
+   "ticket_id": 11,
+   "user_id": 5,
+   "message": "Technician on site now, replacing the part.",
+   "image": null,
+   "offset": 1357
+  },
+  {
+   "ticket_id": 11,
+   "user_id": 16,
+   "message": "Okay, noted.",
+   "image": null,
+   "offset": 1810
+  },
+  {
+   "ticket_id": 11,
+   "user_id": 5,
+   "message": "Done and tested. Please check and confirm.",
+   "image": null,
+   "offset": 2262
+  },
+  {
+   "ticket_id": 11,
+   "user_id": 16,
+   "message": "Confirmed working. Thank you!",
+   "image": null,
+   "offset": 2715
+  },
+  {
+   "ticket_id": 12,
+   "user_id": 4,
+   "message": "Noted. Technician will be there tomorrow morning.",
+   "image": null,
+   "offset": 1153
+  },
+  {
+   "ticket_id": 12,
+   "user_id": 17,
+   "message": "Thanks, we'll keep the area cordoned off.",
+   "image": null,
+   "offset": 2016
+  },
+  {
+   "ticket_id": 13,
+   "user_id": 6,
+   "message": "Can you restart the device and send a photo of the error?",
+   "image": null,
+   "offset": 720
+  },
+  {
+   "ticket_id": 13,
+   "user_id": 13,
+   "message": "Restarted already, same error.",
+   "image": null,
+   "offset": 1440
+  },
+  {
+   "ticket_id": 13,
+   "user_id": 6,
+   "message": "Remoting in now, please keep the PC on.",
+   "image": null,
+   "offset": 2160
+  },
+  {
+   "ticket_id": 14,
+   "user_id": 6,
+   "message": "Can you restart the device and send a photo of the error?",
+   "image": null,
+   "offset": 351
+  },
+  {
+   "ticket_id": 14,
+   "user_id": 2,
+   "message": "Restarted already, same error.",
+   "image": null,
+   "offset": 702
+  },
+  {
+   "ticket_id": 14,
+   "user_id": 6,
+   "message": "Remoting in now, please keep the PC on.",
+   "image": null,
+   "offset": 1053
+  },
+  {
+   "ticket_id": 14,
+   "user_id": 2,
+   "message": "Okay, it's on.",
+   "image": null,
+   "offset": 1405
+  },
+  {
+   "ticket_id": 14,
+   "user_id": 6,
+   "message": "Fixed. It was a driver issue. Please test.",
+   "image": null,
+   "offset": 1756
+  },
+  {
+   "ticket_id": 14,
+   "user_id": 2,
+   "message": "Working now. Thanks!",
+   "image": null,
+   "offset": 2107
+  },
+  {
+   "ticket_id": 15,
+   "user_id": 6,
+   "message": "Can you restart the device and send a photo of the error?",
+   "image": null,
+   "offset": 277
+  },
+  {
+   "ticket_id": 15,
+   "user_id": 11,
+   "message": "Restarted already, same error.",
+   "image": null,
+   "offset": 487
+  },
+  {
+   "ticket_id": 15,
+   "user_id": 6,
+   "message": "Remoting in now, please keep the PC on.",
+   "image": null,
+   "offset": 696
+  },
+  {
+   "ticket_id": 15,
+   "user_id": 11,
+   "message": "Okay, it's on.",
+   "image": null,
+   "offset": 905
+  },
+  {
+   "ticket_id": 15,
+   "user_id": 6,
+   "message": "Fixed. It was a driver issue. Please test.",
+   "image": null,
+   "offset": 1114
+  },
+  {
+   "ticket_id": 15,
+   "user_id": 11,
+   "message": "Working now. Thanks!",
+   "image": null,
+   "offset": 1324
+  },
+  {
+   "ticket_id": 16,
+   "user_id": 8,
+   "message": "Checking with the hauler for an earlier slot.",
+   "image": null,
+   "offset": 913
+  },
+  {
+   "ticket_id": 16,
+   "user_id": 16,
+   "message": "Thank you, we have around 2 days of stock left.",
+   "image": null,
+   "offset": 1826
+  },
+  {
+   "ticket_id": 16,
+   "user_id": 8,
+   "message": "Confirmed for tomorrow 7AM.",
+   "image": null,
+   "offset": 2738
+  },
+  {
+   "ticket_id": 16,
+   "user_id": 16,
+   "message": "Noted, we'll prepare the tank area.",
+   "image": null,
+   "offset": 3651
+  },
+  {
+   "ticket_id": 17,
+   "user_id": 4,
+   "message": "Noted. Technician will be there tomorrow morning.",
+   "image": null,
+   "offset": 1225
+  },
+  {
+   "ticket_id": 17,
+   "user_id": 14,
+   "message": "Thanks, we'll keep the area cordoned off.",
+   "image": null,
+   "offset": 2449
+  },
+  {
+   "ticket_id": 17,
+   "user_id": 4,
+   "message": "Technician on site now, replacing the part.",
+   "image": null,
+   "offset": 3674
+  },
+  {
+   "ticket_id": 17,
+   "user_id": 14,
+   "message": "Okay, noted.",
+   "image": null,
+   "offset": 4898
+  },
+  {
+   "ticket_id": 17,
+   "user_id": 4,
+   "message": "Done and tested. Please check and confirm.",
+   "image": null,
+   "offset": 6123
+  },
+  {
+   "ticket_id": 17,
+   "user_id": 14,
+   "message": "Confirmed working. Thank you!",
+   "image": null,
+   "offset": 7347
+  },
+  {
+   "ticket_id": 18,
+   "user_id": 4,
+   "message": "Noted. Technician will be there tomorrow morning.",
+   "image": null,
+   "offset": 391
+  },
+  {
+   "ticket_id": 18,
+   "user_id": 7,
+   "message": "Thanks, we'll keep the area cordoned off.",
+   "image": null,
+   "offset": 443
+  },
+  {
+   "ticket_id": 18,
+   "user_id": 4,
+   "message": "Technician on site now, replacing the part.",
+   "image": null,
+   "offset": 495
+  },
+  {
+   "ticket_id": 18,
+   "user_id": 7,
+   "message": "Okay, noted.",
+   "image": null,
+   "offset": 548
+  },
+  {
+   "ticket_id": 18,
+   "user_id": 4,
+   "message": "Done and tested. Please check and confirm.",
+   "image": null,
+   "offset": 600
+  },
+  {
+   "ticket_id": 18,
+   "user_id": 7,
+   "message": "Confirmed working. Thank you!",
+   "image": null,
+   "offset": 652
+  },
+  {
+   "ticket_id": 19,
+   "user_id": 5,
+   "message": "Noted. Technician will be there tomorrow morning.",
+   "image": null,
+   "offset": 177
+  },
+  {
+   "ticket_id": 19,
+   "user_id": 4,
+   "message": "Thanks, we'll keep the area cordoned off.",
+   "image": null,
+   "offset": 354
+  },
+  {
+   "ticket_id": 19,
+   "user_id": 5,
+   "message": "Technician on site now, replacing the part.",
+   "image": null,
+   "offset": 531
+  },
+  {
+   "ticket_id": 19,
+   "user_id": 4,
+   "message": "Okay, noted.",
+   "image": null,
+   "offset": 707
+  },
+  {
+   "ticket_id": 19,
+   "user_id": 5,
+   "message": "Done and tested. Please check and confirm.",
+   "image": null,
+   "offset": 884
+  },
+  {
+   "ticket_id": 19,
+   "user_id": 4,
+   "message": "Confirmed working. Thank you!",
+   "image": null,
+   "offset": 1061
+  },
+  {
+   "ticket_id": 20,
+   "user_id": 6,
+   "message": "Can you restart the device and send a photo of the error?",
+   "image": null,
+   "offset": 579
+  },
+  {
+   "ticket_id": 20,
+   "user_id": 16,
+   "message": "Restarted already, same error.",
+   "image": null,
+   "offset": 1157
+  },
+  {
+   "ticket_id": 20,
+   "user_id": 6,
+   "message": "Remoting in now, please keep the PC on.",
+   "image": null,
+   "offset": 1736
+  },
+  {
+   "ticket_id": 20,
+   "user_id": 16,
+   "message": "Okay, it's on.",
+   "image": null,
+   "offset": 2315
+  },
+  {
+   "ticket_id": 20,
+   "user_id": 6,
+   "message": "Fixed. It was a driver issue. Please test.",
+   "image": null,
+   "offset": 2894
+  },
+  {
+   "ticket_id": 20,
+   "user_id": 16,
+   "message": "Working now. Thanks!",
+   "image": null,
+   "offset": 3472
+  },
+  {
+   "ticket_id": 21,
+   "user_id": 8,
+   "message": "Checking with the hauler for an earlier slot.",
+   "image": null,
+   "offset": 1364
+  },
+  {
+   "ticket_id": 21,
+   "user_id": 13,
+   "message": "Thank you, we have around 2 days of stock left.",
+   "image": null,
+   "offset": 2727
+  },
+  {
+   "ticket_id": 21,
+   "user_id": 8,
+   "message": "Confirmed for tomorrow 7AM.",
+   "image": null,
+   "offset": 4091
+  },
+  {
+   "ticket_id": 21,
+   "user_id": 13,
+   "message": "Noted, we'll prepare the tank area.",
+   "image": null,
+   "offset": 5454
+  },
+  {
+   "ticket_id": 22,
+   "user_id": 6,
+   "message": "Can you restart the device and send a photo of the error?",
+   "image": null,
+   "offset": 675
+  },
+  {
+   "ticket_id": 22,
+   "user_id": 15,
+   "message": "Restarted already, same error.",
+   "image": null,
+   "offset": 1349
+  },
+  {
+   "ticket_id": 22,
+   "user_id": 6,
+   "message": "Remoting in now, please keep the PC on.",
+   "image": null,
+   "offset": 2024
+  },
+  {
+   "ticket_id": 22,
+   "user_id": 15,
+   "message": "Okay, it's on.",
+   "image": null,
+   "offset": 2699
+  },
+  {
+   "ticket_id": 22,
+   "user_id": 6,
+   "message": "Fixed. It was a driver issue. Please test.",
+   "image": null,
+   "offset": 3374
+  },
+  {
+   "ticket_id": 22,
+   "user_id": 15,
+   "message": "Working now. Thanks!",
+   "image": null,
+   "offset": 4048
+  },
+  {
+   "ticket_id": 23,
+   "user_id": 6,
+   "message": "Can you restart the device and send a photo of the error?",
+   "image": null,
+   "offset": 426
+  },
+  {
+   "ticket_id": 23,
+   "user_id": 9,
+   "message": "Restarted already, same error.",
+   "image": null,
+   "offset": 726
+  },
+  {
+   "ticket_id": 23,
+   "user_id": 6,
+   "message": "Remoting in now, please keep the PC on.",
+   "image": null,
+   "offset": 1026
+  },
+  {
+   "ticket_id": 23,
+   "user_id": 9,
+   "message": "Okay, it's on.",
+   "image": null,
+   "offset": 1325
+  },
+  {
+   "ticket_id": 23,
+   "user_id": 6,
+   "message": "Fixed. It was a driver issue. Please test.",
+   "image": null,
+   "offset": 1625
+  },
+  {
+   "ticket_id": 23,
+   "user_id": 9,
+   "message": "Working now. Thanks!",
+   "image": null,
+   "offset": 1925
+  },
+  {
+   "ticket_id": 24,
+   "user_id": 6,
+   "message": "Can you restart the device and send a photo of the error?",
+   "image": null,
+   "offset": 553
+  },
+  {
+   "ticket_id": 24,
+   "user_id": 17,
+   "message": "Restarted already, same error.",
+   "image": null,
+   "offset": 1014
+  },
+  {
+   "ticket_id": 24,
+   "user_id": 6,
+   "message": "Remoting in now, please keep the PC on.",
+   "image": null,
+   "offset": 1476
+  },
+  {
+   "ticket_id": 24,
+   "user_id": 17,
+   "message": "Okay, it's on.",
+   "image": null,
+   "offset": 1937
+  },
+  {
+   "ticket_id": 24,
+   "user_id": 6,
+   "message": "Fixed. It was a driver issue. Please test.",
+   "image": null,
+   "offset": 2399
+  },
+  {
+   "ticket_id": 24,
+   "user_id": 17,
+   "message": "Working now. Thanks!",
+   "image": null,
+   "offset": 2860
+  },
+  {
+   "ticket_id": 25,
+   "user_id": 8,
+   "message": "Checking with the hauler for an earlier slot.",
+   "image": null,
+   "offset": 1785
+  },
+  {
+   "ticket_id": 25,
+   "user_id": 11,
+   "message": "Thank you, we have around 2 days of stock left.",
+   "image": null,
+   "offset": 3410
+  },
+  {
+   "ticket_id": 25,
+   "user_id": 8,
+   "message": "Confirmed for tomorrow 7AM.",
+   "image": null,
+   "offset": 5036
+  },
+  {
+   "ticket_id": 25,
+   "user_id": 11,
+   "message": "Noted, we'll prepare the tank area.",
+   "image": null,
+   "offset": 6661
+  },
+  {
+   "ticket_id": 26,
+   "user_id": 6,
+   "message": "Can you restart the device and send a photo of the error?",
+   "image": null,
+   "offset": 539
+  },
+  {
+   "ticket_id": 26,
+   "user_id": 11,
+   "message": "Restarted already, same error.",
+   "image": null,
+   "offset": 1077
+  },
+  {
+   "ticket_id": 26,
+   "user_id": 6,
+   "message": "Remoting in now, please keep the PC on.",
+   "image": null,
+   "offset": 1616
+  },
+  {
+   "ticket_id": 26,
+   "user_id": 11,
+   "message": "Okay, it's on.",
+   "image": null,
+   "offset": 2155
+  },
+  {
+   "ticket_id": 26,
+   "user_id": 6,
+   "message": "Fixed. It was a driver issue. Please test.",
+   "image": null,
+   "offset": 2694
+  },
+  {
+   "ticket_id": 26,
+   "user_id": 11,
+   "message": "Working now. Thanks!",
+   "image": null,
+   "offset": 3232
+  },
+  {
+   "ticket_id": 27,
+   "user_id": 6,
+   "message": "Can you restart the device and send a photo of the error?",
+   "image": null,
+   "offset": 381
+  },
+  {
+   "ticket_id": 27,
+   "user_id": 11,
+   "message": "Restarted already, same error.",
+   "image": null,
+   "offset": 763
+  },
+  {
+   "ticket_id": 27,
+   "user_id": 6,
+   "message": "Remoting in now, please keep the PC on.",
+   "image": null,
+   "offset": 1144
+  },
+  {
+   "ticket_id": 27,
+   "user_id": 11,
+   "message": "Okay, it's on.",
+   "image": null,
+   "offset": 1525
+  },
+  {
+   "ticket_id": 27,
+   "user_id": 6,
+   "message": "Fixed. It was a driver issue. Please test.",
+   "image": null,
+   "offset": 1906
+  },
+  {
+   "ticket_id": 27,
+   "user_id": 11,
+   "message": "Working now. Thanks!",
+   "image": null,
+   "offset": 2288
+  },
+  {
+   "ticket_id": 28,
+   "user_id": 6,
+   "message": "Can you restart the device and send a photo of the error?",
+   "image": null,
+   "offset": 515
+  },
+  {
+   "ticket_id": 28,
+   "user_id": 16,
+   "message": "Restarted already, same error.",
+   "image": null,
+   "offset": 829
+  },
+  {
+   "ticket_id": 28,
+   "user_id": 6,
+   "message": "Remoting in now, please keep the PC on.",
+   "image": null,
+   "offset": 1143
+  },
+  {
+   "ticket_id": 28,
+   "user_id": 16,
+   "message": "Okay, it's on.",
+   "image": null,
+   "offset": 1458
+  },
+  {
+   "ticket_id": 28,
+   "user_id": 6,
+   "message": "Fixed. It was a driver issue. Please test.",
+   "image": null,
+   "offset": 1772
+  },
+  {
+   "ticket_id": 28,
+   "user_id": 16,
+   "message": "Working now. Thanks!",
+   "image": null,
+   "offset": 2086
+  },
+  {
+   "ticket_id": 29,
+   "user_id": 8,
+   "message": "Checking with the hauler for an earlier slot.",
+   "image": null,
+   "offset": 1466
+  },
+  {
+   "ticket_id": 30,
+   "user_id": 6,
+   "message": "Can you restart the device and send a photo of the error?",
+   "image": null,
+   "offset": 134
+  },
+  {
+   "ticket_id": 30,
+   "user_id": 17,
+   "message": "Restarted already, same error.",
+   "image": null,
+   "offset": 267
+  },
+  {
+   "ticket_id": 30,
+   "user_id": 6,
+   "message": "Remoting in now, please keep the PC on.",
+   "image": null,
+   "offset": 401
+  },
+  {
+   "ticket_id": 30,
+   "user_id": 17,
+   "message": "Okay, it's on.",
+   "image": null,
+   "offset": 534
+  },
+  {
+   "ticket_id": 30,
+   "user_id": 6,
+   "message": "Fixed. It was a driver issue. Please test.",
+   "image": null,
+   "offset": 668
+  },
+  {
+   "ticket_id": 30,
+   "user_id": 17,
+   "message": "Working now. Thanks!",
+   "image": null,
+   "offset": 801
+  },
+  {
+   "ticket_id": 31,
+   "user_id": 4,
+   "message": "Noted. Technician will be there tomorrow morning.",
+   "image": null,
+   "offset": 804
+  },
+  {
+   "ticket_id": 31,
+   "user_id": 3,
+   "message": "Thanks, we'll keep the area cordoned off.",
+   "image": null,
+   "offset": 1252
+  },
+  {
+   "ticket_id": 31,
+   "user_id": 4,
+   "message": "Technician on site now, replacing the part.",
+   "image": null,
+   "offset": 1699
+  },
+  {
+   "ticket_id": 31,
+   "user_id": 3,
+   "message": "Okay, noted.",
+   "image": null,
+   "offset": 2147
+  },
+  {
+   "ticket_id": 31,
+   "user_id": 4,
+   "message": "Done and tested. Please check and confirm.",
+   "image": null,
+   "offset": 2594
+  },
+  {
+   "ticket_id": 31,
+   "user_id": 3,
+   "message": "Confirmed working. Thank you!",
+   "image": null,
+   "offset": 3042
+  },
+  {
+   "ticket_id": 32,
+   "user_id": 5,
+   "message": "Noted. Technician will be there tomorrow morning.",
+   "image": null,
+   "offset": 1164
+  },
+  {
+   "ticket_id": 32,
+   "user_id": 16,
+   "message": "Thanks, we'll keep the area cordoned off.",
+   "image": null,
+   "offset": 2125
+  },
+  {
+   "ticket_id": 32,
+   "user_id": 5,
+   "message": "Technician on site now, replacing the part.",
+   "image": null,
+   "offset": 3086
+  },
+  {
+   "ticket_id": 32,
+   "user_id": 16,
+   "message": "Okay, noted.",
+   "image": null,
+   "offset": 4047
+  },
+  {
+   "ticket_id": 32,
+   "user_id": 5,
+   "message": "Done and tested. Please check and confirm.",
+   "image": null,
+   "offset": 5008
+  },
+  {
+   "ticket_id": 32,
+   "user_id": 16,
+   "message": "Confirmed working. Thank you!",
+   "image": null,
+   "offset": 5969
+  },
+  {
+   "ticket_id": 33,
+   "user_id": 5,
+   "message": "Noted. Technician will be there tomorrow morning.",
+   "image": null,
+   "offset": 1926
+  },
+  {
+   "ticket_id": 33,
+   "user_id": 12,
+   "message": "Thanks, we'll keep the area cordoned off.",
+   "image": null,
+   "offset": 3687
+  },
+  {
+   "ticket_id": 33,
+   "user_id": 5,
+   "message": "Technician on site now, replacing the part.",
+   "image": null,
+   "offset": 5448
+  },
+  {
+   "ticket_id": 33,
+   "user_id": 12,
+   "message": "Okay, noted.",
+   "image": null,
+   "offset": 7208
+  },
+  {
+   "ticket_id": 33,
+   "user_id": 5,
+   "message": "Done and tested. Please check and confirm.",
+   "image": null,
+   "offset": 8969
+  },
+  {
+   "ticket_id": 33,
+   "user_id": 12,
+   "message": "Confirmed working. Thank you!",
+   "image": null,
+   "offset": 10730
+  },
+  {
+   "ticket_id": 34,
+   "user_id": 6,
+   "message": "Can you restart the device and send a photo of the error?",
+   "image": null,
+   "offset": 513
+  },
+  {
+   "ticket_id": 34,
+   "user_id": 13,
+   "message": "Restarted already, same error.",
+   "image": null,
+   "offset": 1026
+  },
+  {
+   "ticket_id": 34,
+   "user_id": 6,
+   "message": "Remoting in now, please keep the PC on.",
+   "image": null,
+   "offset": 1539
+  },
+  {
+   "ticket_id": 34,
+   "user_id": 13,
+   "message": "Okay, it's on.",
+   "image": null,
+   "offset": 2051
+  },
+  {
+   "ticket_id": 34,
+   "user_id": 6,
+   "message": "Fixed. It was a driver issue. Please test.",
+   "image": null,
+   "offset": 2564
+  },
+  {
+   "ticket_id": 34,
+   "user_id": 13,
+   "message": "Working now. Thanks!",
+   "image": null,
+   "offset": 3077
+  },
+  {
+   "ticket_id": 35,
+   "user_id": 4,
+   "message": "Noted. Technician will be there tomorrow morning.",
+   "image": null,
+   "offset": 1583
+  },
+  {
+   "ticket_id": 35,
+   "user_id": 11,
+   "message": "Thanks, we'll keep the area cordoned off.",
+   "image": null,
+   "offset": 3165
+  },
+  {
+   "ticket_id": 35,
+   "user_id": 4,
+   "message": "Technician on site now, replacing the part.",
+   "image": null,
+   "offset": 4748
+  },
+  {
+   "ticket_id": 35,
+   "user_id": 11,
+   "message": "Okay, noted.",
+   "image": null,
+   "offset": 6331
+  },
+  {
+   "ticket_id": 35,
+   "user_id": 4,
+   "message": "Done and tested. Please check and confirm.",
+   "image": null,
+   "offset": 7914
+  },
+  {
+   "ticket_id": 35,
+   "user_id": 11,
+   "message": "Confirmed working. Thank you!",
+   "image": null,
+   "offset": 9496
+  },
+  {
+   "ticket_id": 36,
+   "user_id": 5,
+   "message": "Noted. Technician will be there tomorrow morning.",
+   "image": null,
+   "offset": 223
+  },
+  {
+   "ticket_id": 36,
+   "user_id": 8,
+   "message": "Thanks, we'll keep the area cordoned off.",
+   "image": null,
+   "offset": 446
+  },
+  {
+   "ticket_id": 36,
+   "user_id": 5,
+   "message": "Technician on site now, replacing the part.",
+   "image": null,
+   "offset": 669
+  },
+  {
+   "ticket_id": 36,
+   "user_id": 8,
+   "message": "Okay, noted.",
+   "image": null,
+   "offset": 893
+  },
+  {
+   "ticket_id": 36,
+   "user_id": 5,
+   "message": "Done and tested. Please check and confirm.",
+   "image": null,
+   "offset": 1116
+  },
+  {
+   "ticket_id": 36,
+   "user_id": 8,
+   "message": "Confirmed working. Thank you!",
+   "image": null,
+   "offset": 1339
+  },
+  {
+   "ticket_id": 37,
+   "user_id": 6,
+   "message": "Can you restart the device and send a photo of the error?",
+   "image": null,
+   "offset": 1125
+  },
+  {
+   "ticket_id": 37,
+   "user_id": 5,
+   "message": "Restarted already, same error.",
+   "image": null,
+   "offset": 2250
+  },
+  {
+   "ticket_id": 37,
+   "user_id": 6,
+   "message": "Remoting in now, please keep the PC on.",
+   "image": null,
+   "offset": 3375
+  },
+  {
+   "ticket_id": 37,
+   "user_id": 5,
+   "message": "Okay, it's on.",
+   "image": null,
+   "offset": 4501
+  },
+  {
+   "ticket_id": 37,
+   "user_id": 6,
+   "message": "Fixed. It was a driver issue. Please test.",
+   "image": null,
+   "offset": 5626
+  },
+  {
+   "ticket_id": 37,
+   "user_id": 5,
+   "message": "Working now. Thanks!",
+   "image": null,
+   "offset": 6751
+  },
+  {
+   "ticket_id": 39,
+   "user_id": 5,
+   "message": "Noted. Technician will be there tomorrow morning.",
+   "image": null,
+   "offset": 504
+  },
+  {
+   "ticket_id": 39,
+   "user_id": 13,
+   "message": "Thanks, we'll keep the area cordoned off.",
+   "image": null,
+   "offset": 801
+  },
+  {
+   "ticket_id": 39,
+   "user_id": 5,
+   "message": "Technician on site now, replacing the part.",
+   "image": null,
+   "offset": 1097
+  },
+  {
+   "ticket_id": 39,
+   "user_id": 13,
+   "message": "Okay, noted.",
+   "image": null,
+   "offset": 1394
+  },
+  {
+   "ticket_id": 39,
+   "user_id": 5,
+   "message": "Done and tested. Please check and confirm.",
+   "image": null,
+   "offset": 1690
+  },
+  {
+   "ticket_id": 39,
+   "user_id": 13,
+   "message": "Confirmed working. Thank you!",
+   "image": null,
+   "offset": 1987
+  },
+  {
+   "ticket_id": 40,
+   "user_id": 9,
+   "message": "Received. Will process this week.",
+   "image": null,
+   "offset": 132
+  },
+  {
+   "ticket_id": 40,
+   "user_id": 16,
+   "message": "Thank you!",
+   "image": null,
+   "offset": 264
+  },
+  {
+   "ticket_id": 40,
+   "user_id": 9,
+   "message": "Sizes please?",
+   "image": null,
+   "offset": 395
+  },
+  {
+   "ticket_id": 40,
+   "user_id": 16,
+   "message": "Two medium, two large.",
+   "image": null,
+   "offset": 527
+  },
+  {
+   "ticket_id": 41,
+   "user_id": 6,
+   "message": "Can you restart the device and send a photo of the error?",
+   "image": null,
+   "offset": 811
+  },
+  {
+   "ticket_id": 41,
+   "user_id": 10,
+   "message": "Restarted already, same error.",
+   "image": null,
+   "offset": 1318
+  },
+  {
+   "ticket_id": 41,
+   "user_id": 6,
+   "message": "Remoting in now, please keep the PC on.",
+   "image": null,
+   "offset": 1825
+  },
+  {
+   "ticket_id": 41,
+   "user_id": 10,
+   "message": "Okay, it's on.",
+   "image": null,
+   "offset": 2333
+  },
+  {
+   "ticket_id": 41,
+   "user_id": 6,
+   "message": "Fixed. It was a driver issue. Please test.",
+   "image": null,
+   "offset": 2840
+  },
+  {
+   "ticket_id": 41,
+   "user_id": 10,
+   "message": "Working now. Thanks!",
+   "image": null,
+   "offset": 3347
+  },
+  {
+   "ticket_id": 42,
+   "user_id": 7,
+   "message": "Please send the shift report and Z-reading.",
+   "image": null,
+   "offset": 1078
+  },
+  {
+   "ticket_id": 42,
+   "user_id": 15,
+   "message": "Sent to your email this afternoon.",
+   "image": null,
+   "offset": 1979
+  },
+  {
+   "ticket_id": 42,
+   "user_id": 7,
+   "message": "Reviewed. Adjustment posted on our side.",
+   "image": null,
+   "offset": 2879
+  },
+  {
+   "ticket_id": 42,
+   "user_id": 15,
+   "message": "Received, thank you.",
+   "image": null,
+   "offset": 3780
+  },
+  {
+   "ticket_id": 43,
+   "user_id": 9,
+   "message": "Received. Will process this week.",
+   "image": null,
+   "offset": 440
+  },
+  {
+   "ticket_id": 43,
+   "user_id": 7,
+   "message": "Thank you!",
+   "image": null,
+   "offset": 880
+  },
+  {
+   "ticket_id": 43,
+   "user_id": 9,
+   "message": "Sizes please?",
+   "image": null,
+   "offset": 1321
+  },
+  {
+   "ticket_id": 43,
+   "user_id": 7,
+   "message": "Two medium, two large.",
+   "image": null,
+   "offset": 1761
+  },
+  {
+   "ticket_id": 44,
+   "user_id": 7,
+   "message": "Please send the shift report and Z-reading.",
+   "image": null,
+   "offset": 539
+  },
+  {
+   "ticket_id": 44,
+   "user_id": 16,
+   "message": "Sent to your email this afternoon.",
+   "image": null,
+   "offset": 1078
+  },
+  {
+   "ticket_id": 44,
+   "user_id": 7,
+   "message": "Reviewed. Adjustment posted on our side.",
+   "image": null,
+   "offset": 1618
+  },
+  {
+   "ticket_id": 44,
+   "user_id": 16,
+   "message": "Received, thank you.",
+   "image": null,
+   "offset": 2157
+  },
+  {
+   "ticket_id": 45,
+   "user_id": 9,
+   "message": "Received. Will process this week.",
+   "image": null,
+   "offset": 328
+  },
+  {
+   "ticket_id": 45,
+   "user_id": 13,
+   "message": "Thank you!",
+   "image": null,
+   "offset": 539
+  },
+  {
+   "ticket_id": 45,
+   "user_id": 9,
+   "message": "Sizes please?",
+   "image": null,
+   "offset": 750
+  },
+  {
+   "ticket_id": 45,
+   "user_id": 13,
+   "message": "Two medium, two large.",
+   "image": null,
+   "offset": 961
+  },
+  {
+   "ticket_id": 46,
+   "user_id": 4,
+   "message": "Noted. Technician will be there tomorrow morning.",
+   "image": null,
+   "offset": 3996
+  },
+  {
+   "ticket_id": 46,
+   "user_id": 9,
+   "message": "Thanks, we'll keep the area cordoned off.",
+   "image": null,
+   "offset": 7897
+  },
+  {
+   "ticket_id": 46,
+   "user_id": 4,
+   "message": "Technician on site now, replacing the part.",
+   "image": null,
+   "offset": 11797
+  },
+  {
+   "ticket_id": 46,
+   "user_id": 9,
+   "message": "Okay, noted.",
+   "image": null,
+   "offset": 15698
+  },
+  {
+   "ticket_id": 46,
+   "user_id": 4,
+   "message": "Done and tested. Please check and confirm.",
+   "image": null,
+   "offset": 19598
+  },
+  {
+   "ticket_id": 46,
+   "user_id": 9,
+   "message": "Confirmed working. Thank you!",
+   "image": null,
+   "offset": 23499
+  },
+  {
+   "ticket_id": 47,
+   "user_id": 9,
+   "message": "Received. Will process this week.",
+   "image": null,
+   "offset": 6400
+  },
+  {
+   "ticket_id": 47,
+   "user_id": 14,
+   "message": "Thank you!",
+   "image": null,
+   "offset": 12800
+  },
+  {
+   "ticket_id": 47,
+   "user_id": 9,
+   "message": "Sizes please?",
+   "image": null,
+   "offset": 19200
+  },
+  {
+   "ticket_id": 47,
+   "user_id": 14,
+   "message": "Two medium, two large.",
+   "image": null,
+   "offset": 25600
+  },
+  {
+   "ticket_id": 48,
+   "user_id": 6,
+   "message": "Can you restart the device and send a photo of the error?",
+   "image": null,
+   "offset": 703
+  },
+  {
+   "ticket_id": 48,
+   "user_id": 12,
+   "message": "Restarted already, same error.",
+   "image": null,
+   "offset": 1407
+  },
+  {
+   "ticket_id": 48,
+   "user_id": 6,
+   "message": "Remoting in now, please keep the PC on.",
+   "image": null,
+   "offset": 2110
+  },
+  {
+   "ticket_id": 48,
+   "user_id": 12,
+   "message": "Okay, it's on.",
+   "image": null,
+   "offset": 2814
+  },
+  {
+   "ticket_id": 48,
+   "user_id": 6,
+   "message": "Fixed. It was a driver issue. Please test.",
+   "image": null,
+   "offset": 3517
+  },
+  {
+   "ticket_id": 48,
+   "user_id": 12,
+   "message": "Working now. Thanks!",
+   "image": null,
+   "offset": 4221
+  },
+  {
+   "ticket_id": 49,
+   "user_id": 5,
+   "message": "Noted. Technician will be there tomorrow morning.",
+   "image": null,
+   "offset": 516
+  },
+  {
+   "ticket_id": 49,
+   "user_id": 17,
+   "message": "Thanks, we'll keep the area cordoned off.",
+   "image": null,
+   "offset": 1033
+  },
+  {
+   "ticket_id": 49,
+   "user_id": 5,
+   "message": "Technician on site now, replacing the part.",
+   "image": null,
+   "offset": 1549
+  },
+  {
+   "ticket_id": 49,
+   "user_id": 17,
+   "message": "Okay, noted.",
+   "image": null,
+   "offset": 2065
+  },
+  {
+   "ticket_id": 49,
+   "user_id": 5,
+   "message": "Done and tested. Please check and confirm.",
+   "image": null,
+   "offset": 2581
+  },
+  {
+   "ticket_id": 49,
+   "user_id": 17,
+   "message": "Confirmed working. Thank you!",
+   "image": null,
+   "offset": 3098
+  },
+  {
+   "ticket_id": 50,
+   "user_id": 5,
+   "message": "Noted. Technician will be there tomorrow morning.",
+   "image": null,
+   "offset": 154
+  },
+  {
+   "ticket_id": 50,
+   "user_id": 9,
+   "message": "Thanks, we'll keep the area cordoned off.",
+   "image": null,
+   "offset": 308
+  },
+  {
+   "ticket_id": 50,
+   "user_id": 5,
+   "message": "Technician on site now, replacing the part.",
+   "image": null,
+   "offset": 462
+  },
+  {
+   "ticket_id": 50,
+   "user_id": 9,
+   "message": "Okay, noted.",
+   "image": null,
+   "offset": 616
+  },
+  {
+   "ticket_id": 50,
+   "user_id": 5,
+   "message": "Done and tested. Please check and confirm.",
+   "image": null,
+   "offset": 770
+  },
+  {
+   "ticket_id": 50,
+   "user_id": 9,
+   "message": "Confirmed working. Thank you!",
+   "image": null,
+   "offset": 924
+  },
+  {
+   "ticket_id": 51,
+   "user_id": 4,
+   "message": "Noted. Technician will be there tomorrow morning.",
+   "image": null,
+   "offset": 1483
+  },
+  {
+   "ticket_id": 51,
+   "user_id": 17,
+   "message": "Thanks, we'll keep the area cordoned off.",
+   "image": null,
+   "offset": 2687
+  },
+  {
+   "ticket_id": 51,
+   "user_id": 4,
+   "message": "Technician on site now, replacing the part.",
+   "image": null,
+   "offset": 3891
+  },
+  {
+   "ticket_id": 51,
+   "user_id": 17,
+   "message": "Okay, noted.",
+   "image": null,
+   "offset": 5094
+  },
+  {
+   "ticket_id": 51,
+   "user_id": 4,
+   "message": "Done and tested. Please check and confirm.",
+   "image": null,
+   "offset": 6298
+  },
+  {
+   "ticket_id": 51,
+   "user_id": 17,
+   "message": "Confirmed working. Thank you!",
+   "image": null,
+   "offset": 7502
+  },
+  {
+   "ticket_id": 52,
+   "user_id": 8,
+   "message": "Checking with the hauler for an earlier slot.",
+   "image": null,
+   "offset": 918
+  },
+  {
+   "ticket_id": 52,
+   "user_id": 16,
+   "message": "Thank you, we have around 2 days of stock left.",
+   "image": null,
+   "offset": 1653
+  },
+  {
+   "ticket_id": 52,
+   "user_id": 8,
+   "message": "Confirmed for tomorrow 7AM.",
+   "image": null,
+   "offset": 2389
+  },
+  {
+   "ticket_id": 52,
+   "user_id": 16,
+   "message": "Noted, we'll prepare the tank area.",
+   "image": null,
+   "offset": 3124
+  },
+  {
+   "ticket_id": 53,
+   "user_id": 6,
+   "message": "Can you restart the device and send a photo of the error?",
+   "image": null,
+   "offset": 300
+  },
+  {
+   "ticket_id": 53,
+   "user_id": 16,
+   "message": "Restarted already, same error.",
+   "image": null,
+   "offset": 600
+  },
+  {
+   "ticket_id": 53,
+   "user_id": 6,
+   "message": "Remoting in now, please keep the PC on.",
+   "image": null,
+   "offset": 900
+  },
+  {
+   "ticket_id": 53,
+   "user_id": 16,
+   "message": "Okay, it's on.",
+   "image": null,
+   "offset": 1199
+  },
+  {
+   "ticket_id": 53,
+   "user_id": 6,
+   "message": "Fixed. It was a driver issue. Please test.",
+   "image": null,
+   "offset": 1499
+  },
+  {
+   "ticket_id": 53,
+   "user_id": 16,
+   "message": "Working now. Thanks!",
+   "image": null,
+   "offset": 1799
+  },
+  {
+   "ticket_id": 54,
+   "user_id": 9,
+   "message": "Received. Will process this week.",
+   "image": null,
+   "offset": 943
+  },
+  {
+   "ticket_id": 54,
+   "user_id": 8,
+   "message": "Thank you!",
+   "image": null,
+   "offset": 1886
+  },
+  {
+   "ticket_id": 54,
+   "user_id": 9,
+   "message": "Sizes please?",
+   "image": null,
+   "offset": 2829
+  },
+  {
+   "ticket_id": 54,
+   "user_id": 8,
+   "message": "Two medium, two large.",
+   "image": null,
+   "offset": 3772
+  },
+  {
+   "ticket_id": 55,
+   "user_id": 6,
+   "message": "Can you restart the device and send a photo of the error?",
+   "image": null,
+   "offset": 454
+  },
+  {
+   "ticket_id": 55,
+   "user_id": 15,
+   "message": "Restarted already, same error.",
+   "image": null,
+   "offset": 840
+  },
+  {
+   "ticket_id": 55,
+   "user_id": 6,
+   "message": "Remoting in now, please keep the PC on.",
+   "image": null,
+   "offset": 1225
+  },
+  {
+   "ticket_id": 55,
+   "user_id": 15,
+   "message": "Okay, it's on.",
+   "image": null,
+   "offset": 1610
+  },
+  {
+   "ticket_id": 55,
+   "user_id": 6,
+   "message": "Fixed. It was a driver issue. Please test.",
+   "image": null,
+   "offset": 1995
+  },
+  {
+   "ticket_id": 55,
+   "user_id": 15,
+   "message": "Working now. Thanks!",
+   "image": null,
+   "offset": 2381
+  },
+  {
+   "ticket_id": 56,
+   "user_id": 6,
+   "message": "Can you restart the device and send a photo of the error?",
+   "image": null,
+   "offset": 460
+  },
+  {
+   "ticket_id": 56,
+   "user_id": 17,
+   "message": "Restarted already, same error.",
+   "image": null,
+   "offset": 919
+  },
+  {
+   "ticket_id": 56,
+   "user_id": 6,
+   "message": "Remoting in now, please keep the PC on.",
+   "image": null,
+   "offset": 1379
+  },
+  {
+   "ticket_id": 56,
+   "user_id": 17,
+   "message": "Okay, it's on.",
+   "image": null,
+   "offset": 1838
+  },
+  {
+   "ticket_id": 56,
+   "user_id": 6,
+   "message": "Fixed. It was a driver issue. Please test.",
+   "image": null,
+   "offset": 2298
+  },
+  {
+   "ticket_id": 56,
+   "user_id": 17,
+   "message": "Working now. Thanks!",
+   "image": null,
+   "offset": 2757
+  },
+  {
+   "ticket_id": 57,
+   "user_id": 7,
+   "message": "Please send the shift report and Z-reading.",
+   "image": null,
+   "offset": 1459
+  },
+  {
+   "ticket_id": 57,
+   "user_id": 11,
+   "message": "Sent to your email this afternoon.",
+   "image": null,
+   "offset": 2918
+  },
+  {
+   "ticket_id": 57,
+   "user_id": 7,
+   "message": "Reviewed. Adjustment posted on our side.",
+   "image": null,
+   "offset": 4377
+  },
+  {
+   "ticket_id": 57,
+   "user_id": 11,
+   "message": "Received, thank you.",
+   "image": null,
+   "offset": 5836
+  },
+  {
+   "ticket_id": 58,
+   "user_id": 6,
+   "message": "Can you restart the device and send a photo of the error?",
+   "image": null,
+   "offset": 603
+  },
+  {
+   "ticket_id": 58,
+   "user_id": 4,
+   "message": "Restarted already, same error.",
+   "image": null,
+   "offset": 1206
+  },
+  {
+   "ticket_id": 58,
+   "user_id": 6,
+   "message": "Remoting in now, please keep the PC on.",
+   "image": null,
+   "offset": 1809
+  },
+  {
+   "ticket_id": 58,
+   "user_id": 4,
+   "message": "Okay, it's on.",
+   "image": null,
+   "offset": 2411
+  },
+  {
+   "ticket_id": 58,
+   "user_id": 6,
+   "message": "Fixed. It was a driver issue. Please test.",
+   "image": null,
+   "offset": 3014
+  },
+  {
+   "ticket_id": 58,
+   "user_id": 4,
+   "message": "Working now. Thanks!",
+   "image": null,
+   "offset": 3617
+  },
+  {
+   "ticket_id": 59,
+   "user_id": 4,
+   "message": "Noted. Technician will be there tomorrow morning.",
+   "image": null,
+   "offset": 269
+  },
+  {
+   "ticket_id": 59,
+   "user_id": 16,
+   "message": "Thanks, we'll keep the area cordoned off.",
+   "image": null,
+   "offset": 474
+  },
+  {
+   "ticket_id": 59,
+   "user_id": 4,
+   "message": "Technician on site now, replacing the part.",
+   "image": null,
+   "offset": 678
+  },
+  {
+   "ticket_id": 59,
+   "user_id": 16,
+   "message": "Okay, noted.",
+   "image": null,
+   "offset": 882
+  },
+  {
+   "ticket_id": 59,
+   "user_id": 4,
+   "message": "Done and tested. Please check and confirm.",
+   "image": null,
+   "offset": 1086
+  },
+  {
+   "ticket_id": 59,
+   "user_id": 16,
+   "message": "Confirmed working. Thank you!",
+   "image": null,
+   "offset": 1291
+  },
+  {
+   "ticket_id": 60,
+   "user_id": 5,
+   "message": "Noted. Technician will be there tomorrow morning.",
+   "image": null,
+   "offset": 299
+  },
+  {
+   "ticket_id": 60,
+   "user_id": 10,
+   "message": "Thanks, we'll keep the area cordoned off.",
+   "image": null,
+   "offset": 599
+  },
+  {
+   "ticket_id": 60,
+   "user_id": 5,
+   "message": "Technician on site now, replacing the part.",
+   "image": null,
+   "offset": 898
+  },
+  {
+   "ticket_id": 60,
+   "user_id": 10,
+   "message": "Okay, noted.",
+   "image": null,
+   "offset": 1197
+  },
+  {
+   "ticket_id": 60,
+   "user_id": 5,
+   "message": "Done and tested. Please check and confirm.",
+   "image": null,
+   "offset": 1496
+  },
+  {
+   "ticket_id": 60,
+   "user_id": 10,
+   "message": "Confirmed working. Thank you!",
+   "image": null,
+   "offset": 1796
+  },
+  {
+   "ticket_id": 61,
+   "user_id": 4,
+   "message": "Noted. Technician will be there tomorrow morning.",
+   "image": null,
+   "offset": 69
+  },
+  {
+   "ticket_id": 61,
+   "user_id": 14,
+   "message": "Thanks, we'll keep the area cordoned off.",
+   "image": null,
+   "offset": 137
+  },
+  {
+   "ticket_id": 61,
+   "user_id": 4,
+   "message": "Technician on site now, replacing the part.",
+   "image": null,
+   "offset": 206
+  },
+  {
+   "ticket_id": 61,
+   "user_id": 14,
+   "message": "Okay, noted.",
+   "image": null,
+   "offset": 274
+  },
+  {
+   "ticket_id": 61,
+   "user_id": 4,
+   "message": "Done and tested. Please check and confirm.",
+   "image": null,
+   "offset": 343
+  },
+  {
+   "ticket_id": 61,
+   "user_id": 14,
+   "message": "Confirmed working. Thank you!",
+   "image": null,
+   "offset": 411
+  },
+  {
+   "ticket_id": 62,
+   "user_id": 5,
+   "message": "Noted. Technician will be there tomorrow morning.",
+   "image": null,
+   "offset": 891
+  },
+  {
+   "ticket_id": 62,
+   "user_id": 11,
+   "message": "Thanks, we'll keep the area cordoned off.",
+   "image": null,
+   "offset": 1716
+  },
+  {
+   "ticket_id": 62,
+   "user_id": 5,
+   "message": "Technician on site now, replacing the part.",
+   "image": null,
+   "offset": 2542
+  },
+  {
+   "ticket_id": 62,
+   "user_id": 11,
+   "message": "Okay, noted.",
+   "image": null,
+   "offset": 3367
+  },
+  {
+   "ticket_id": 62,
+   "user_id": 5,
+   "message": "Done and tested. Please check and confirm.",
+   "image": null,
+   "offset": 4193
+  },
+  {
+   "ticket_id": 62,
+   "user_id": 11,
+   "message": "Confirmed working. Thank you!",
+   "image": null,
+   "offset": 5018
+  },
+  {
+   "ticket_id": 63,
+   "user_id": 7,
+   "message": "Please send the shift report and Z-reading.",
+   "image": null,
+   "offset": 118
+  },
+  {
+   "ticket_id": 63,
+   "user_id": 17,
+   "message": "Sent to your email this afternoon.",
+   "image": null,
+   "offset": 236
+  },
+  {
+   "ticket_id": 63,
+   "user_id": 7,
+   "message": "Reviewed. Adjustment posted on our side.",
+   "image": null,
+   "offset": 355
+  },
+  {
+   "ticket_id": 63,
+   "user_id": 17,
+   "message": "Received, thank you.",
+   "image": null,
+   "offset": 473
+  },
+  {
+   "ticket_id": 64,
+   "user_id": 6,
+   "message": "Can you restart the device and send a photo of the error?",
+   "image": null,
+   "offset": 2247
+  },
+  {
+   "ticket_id": 64,
+   "user_id": 13,
+   "message": "Restarted already, same error.",
+   "image": null,
+   "offset": 4218
+  },
+  {
+   "ticket_id": 64,
+   "user_id": 6,
+   "message": "Remoting in now, please keep the PC on.",
+   "image": null,
+   "offset": 6189
+  },
+  {
+   "ticket_id": 64,
+   "user_id": 13,
+   "message": "Okay, it's on.",
+   "image": null,
+   "offset": 8161
+  },
+  {
+   "ticket_id": 64,
+   "user_id": 6,
+   "message": "Fixed. It was a driver issue. Please test.",
+   "image": null,
+   "offset": 10132
+  },
+  {
+   "ticket_id": 64,
+   "user_id": 13,
+   "message": "Working now. Thanks!",
+   "image": null,
+   "offset": 12103
+  },
+  {
+   "ticket_id": 66,
+   "user_id": 6,
+   "message": "Can you restart the device and send a photo of the error?",
+   "image": null,
+   "offset": 1515
+  },
+  {
+   "ticket_id": 67,
+   "user_id": 5,
+   "message": "Noted. Technician will be there tomorrow morning.",
+   "image": null,
+   "offset": 960
+  },
+  {
+   "ticket_id": 67,
+   "user_id": 11,
+   "message": "Thanks, we'll keep the area cordoned off.",
+   "image": null,
+   "offset": 1920
+  },
+  {
+   "ticket_id": 68,
+   "user_id": 4,
+   "message": "Noted. Technician will be there tomorrow morning.",
+   "image": null,
+   "offset": 1175
+  },
+  {
+   "ticket_id": 68,
+   "user_id": 16,
+   "message": "Thanks, we'll keep the area cordoned off.",
+   "image": null,
+   "offset": 2028
+  },
+  {
+   "ticket_id": 70,
+   "user_id": 5,
+   "message": "Noted. Technician will be there tomorrow morning.",
+   "image": null,
+   "offset": 1526
+  },
+  {
+   "ticket_id": 71,
+   "user_id": 6,
+   "message": "Can you restart the device and send a photo of the error?",
+   "image": null,
+   "offset": 1513
+  },
+  {
+   "ticket_id": 71,
+   "user_id": 17,
+   "message": "Restarted already, same error.",
+   "image": null,
+   "offset": 3025
+  },
+  {
+   "ticket_id": 71,
+   "user_id": 6,
+   "message": "Remoting in now, please keep the PC on.",
+   "image": null,
+   "offset": 4538
+  },
+  {
+   "ticket_id": 71,
+   "user_id": 17,
+   "message": "Okay, it's on.",
+   "image": null,
+   "offset": 6050
+  },
+  {
+   "ticket_id": 71,
+   "user_id": 6,
+   "message": "Fixed. It was a driver issue. Please test.",
+   "image": null,
+   "offset": 7563
+  },
+  {
+   "ticket_id": 71,
+   "user_id": 17,
+   "message": "Working now. Thanks!",
+   "image": null,
+   "offset": 9075
+  },
+  {
+   "ticket_id": 72,
+   "user_id": 9,
+   "message": "Received. Will process this week.",
+   "image": null,
+   "offset": 554
+  },
+  {
+   "ticket_id": 72,
+   "user_id": 15,
+   "message": "Thank you!",
+   "image": null,
+   "offset": 1108
+  },
+  {
+   "ticket_id": 72,
+   "user_id": 9,
+   "message": "Sizes please?",
+   "image": null,
+   "offset": 1663
+  },
+  {
+   "ticket_id": 72,
+   "user_id": 15,
+   "message": "Two medium, two large.",
+   "image": null,
+   "offset": 2217
+  },
+  {
+   "ticket_id": 73,
+   "user_id": 6,
+   "message": "Can you restart the device and send a photo of the error?",
+   "image": null,
+   "offset": 960
+  },
+  {
+   "ticket_id": 73,
+   "user_id": 16,
+   "message": "Restarted already, same error.",
+   "image": null,
+   "offset": 1920
+  },
+  {
+   "ticket_id": 74,
+   "user_id": 7,
+   "message": "Please send the shift report and Z-reading.",
+   "image": null,
+   "offset": 1440
+  },
+  {
+   "ticket_id": 76,
+   "user_id": 6,
+   "message": "Can you restart the device and send a photo of the error?",
+   "image": null,
+   "offset": 960
+  },
+  {
+   "ticket_id": 76,
+   "user_id": 4,
+   "message": "Restarted already, same error.",
+   "image": null,
+   "offset": 1920
+  },
+  {
+   "ticket_id": 78,
+   "user_id": 5,
+   "message": "Noted. Technician will be there tomorrow morning.",
+   "image": null,
+   "offset": 1740
+  },
+  {
+   "ticket_id": 78,
+   "user_id": 17,
+   "message": "Thanks, we'll keep the area cordoned off.",
+   "image": null,
+   "offset": 3237
+  },
+  {
+   "ticket_id": 78,
+   "user_id": 5,
+   "message": "Technician on site now, replacing the part.",
+   "image": null,
+   "offset": 4733
+  },
+  {
+   "ticket_id": 78,
+   "user_id": 17,
+   "message": "Okay, noted.",
+   "image": null,
+   "offset": 6230
+  },
+  {
+   "ticket_id": 78,
+   "user_id": 5,
+   "message": "Done and tested. Please check and confirm.",
+   "image": null,
+   "offset": 7726
+  },
+  {
+   "ticket_id": 78,
+   "user_id": 17,
+   "message": "Confirmed working. Thank you!",
+   "image": null,
+   "offset": 9223
+  },
+  {
+   "ticket_id": 79,
+   "user_id": 5,
+   "message": "Noted. Technician will be there tomorrow morning.",
+   "image": null,
+   "offset": 5697
+  },
+  {
+   "ticket_id": 79,
+   "user_id": 14,
+   "message": "Thanks, we'll keep the area cordoned off.",
+   "image": null,
+   "offset": 11393
+  },
+  {
+   "ticket_id": 79,
+   "user_id": 5,
+   "message": "Technician on site now, replacing the part.",
+   "image": null,
+   "offset": 17090
+  },
+  {
+   "ticket_id": 79,
+   "user_id": 14,
+   "message": "Okay, noted.",
+   "image": null,
+   "offset": 22786
+  },
+  {
+   "ticket_id": 79,
+   "user_id": 5,
+   "message": "Done and tested. Please check and confirm.",
+   "image": null,
+   "offset": 28483
+  },
+  {
+   "ticket_id": 79,
+   "user_id": 14,
+   "message": "Confirmed working. Thank you!",
+   "image": null,
+   "offset": 34179
+  },
+  {
+   "ticket_id": 81,
+   "user_id": 4,
+   "message": "Noted. Technician will be there tomorrow morning.",
+   "image": null,
+   "offset": 1529
+  },
+  {
+   "ticket_id": 83,
+   "user_id": 5,
+   "message": "Noted. Technician will be there tomorrow morning.",
+   "image": null,
+   "offset": 1135
+  },
+  {
+   "ticket_id": 83,
+   "user_id": 16,
+   "message": "Thanks, we'll keep the area cordoned off.",
+   "image": null,
+   "offset": 2007
+  }
+ ],
+ "audits": [
+  {
+   "tx_type": "Created Branch",
+   "transaction_info": "Dau Station",
+   "user_id": 2,
+   "ticket_id": null,
+   "offset": -57600
+  },
+  {
+   "tx_type": "Created Branch",
+   "transaction_info": "San Fernando Station",
+   "user_id": 2,
+   "ticket_id": null,
+   "offset": -57168.00000000001
+  },
+  {
+   "tx_type": "Created Branch",
+   "transaction_info": "Balibago Station",
+   "user_id": 2,
+   "ticket_id": null,
+   "offset": -56736
+  },
+  {
+   "tx_type": "Created Branch",
+   "transaction_info": "Mexico Station",
+   "user_id": 2,
+   "ticket_id": null,
+   "offset": -56304
+  },
+  {
+   "tx_type": "Created Branch",
+   "transaction_info": "Capas Station",
+   "user_id": 2,
+   "ticket_id": null,
+   "offset": -55871.99999999999
+  },
+  {
+   "tx_type": "Created Branch",
+   "transaction_info": "Matatalaib Station",
+   "user_id": 2,
+   "ticket_id": null,
+   "offset": -55440
+  },
+  {
+   "tx_type": "Created Branch",
+   "transaction_info": "Concepcion Station",
+   "user_id": 2,
+   "ticket_id": null,
+   "offset": -55008.00000000001
+  },
+  {
+   "tx_type": "Created Branch",
+   "transaction_info": "Bamban Station",
+   "user_id": 2,
+   "ticket_id": null,
+   "offset": -54576
+  },
+  {
+   "tx_type": "Created Account",
+   "transaction_info": "Angela Cruz",
+   "user_id": 1,
+   "ticket_id": null,
+   "offset": -54144
+  },
+  {
+   "tx_type": "Created Account",
+   "transaction_info": "Paolo Dizon",
+   "user_id": 1,
+   "ticket_id": null,
+   "offset": -53711.99999999999
+  },
+  {
+   "tx_type": "Created Account",
+   "transaction_info": "Ramon Bautista",
+   "user_id": 2,
+   "ticket_id": null,
+   "offset": -53280
+  },
+  {
+   "tx_type": "Created Account",
+   "transaction_info": "Jerome Santos",
+   "user_id": 2,
+   "ticket_id": null,
+   "offset": -52848.00000000001
+  },
+  {
+   "tx_type": "Created Account",
+   "transaction_info": "Kristine Lim",
+   "user_id": 2,
+   "ticket_id": null,
+   "offset": -52416
+  },
+  {
+   "tx_type": "Created Account",
+   "transaction_info": "Liza Navarro",
+   "user_id": 2,
+   "ticket_id": null,
+   "offset": -51984
+  },
+  {
+   "tx_type": "Created Account",
+   "transaction_info": "Mark Villanueva",
+   "user_id": 2,
+   "ticket_id": null,
+   "offset": -51551.99999999999
+  },
+  {
+   "tx_type": "Created Account",
+   "transaction_info": "Joy Garcia",
+   "user_id": 2,
+   "ticket_id": null,
+   "offset": -51120
+  },
+  {
+   "tx_type": "Created Account",
+   "transaction_info": "Noel Aquino",
+   "user_id": 2,
+   "ticket_id": null,
+   "offset": -50688.00000000001
+  },
+  {
+   "tx_type": "Created Account",
+   "transaction_info": "Grace Mendoza",
+   "user_id": 2,
+   "ticket_id": null,
+   "offset": -50256
+  },
+  {
+   "tx_type": "Created Account",
+   "transaction_info": "Dennis Reyes",
+   "user_id": 2,
+   "ticket_id": null,
+   "offset": -49824
+  },
+  {
+   "tx_type": "Created Account",
+   "transaction_info": "Carla Tolentino",
+   "user_id": 2,
+   "ticket_id": null,
+   "offset": -49391.99999999999
+  },
+  {
+   "tx_type": "Created Account",
+   "transaction_info": "Arnel Pascual",
+   "user_id": 2,
+   "ticket_id": null,
+   "offset": -48960
+  },
+  {
+   "tx_type": "Created Account",
+   "transaction_info": "Rhea Castillo",
+   "user_id": 2,
+   "ticket_id": null,
+   "offset": -48528.00000000001
+  },
+  {
+   "tx_type": "Created Account",
+   "transaction_info": "Jun Ocampo",
+   "user_id": 2,
+   "ticket_id": null,
+   "offset": -48096
+  },
+  {
+   "tx_type": "Created Account",
+   "transaction_info": "Mae Fernandez",
+   "user_id": 2,
+   "ticket_id": null,
+   "offset": -47664
+  },
+  {
+   "ticket_id": 1,
+   "offset": 0,
+   "user_id": 5,
+   "tx_type": "Created Ticket",
+   "transaction_info": "Ticket # : 1 and assigned to Ramon Bautista"
+  },
+  {
+   "ticket_id": 1,
+   "offset": 10861,
+   "user_id": 5,
+   "tx_type": "Closed Ticket",
+   "transaction_info": "Ticket # : 1"
+  },
+  {
+   "ticket_id": 2,
+   "offset": 0,
+   "user_id": 4,
+   "tx_type": "Created Ticket",
+   "transaction_info": "Ticket # : 2 and assigned to Ramon Bautista"
+  },
+  {
+   "ticket_id": 2,
+   "offset": 9224,
+   "user_id": 4,
+   "tx_type": "Closed Ticket",
+   "transaction_info": "Ticket # : 2"
+  },
+  {
+   "ticket_id": 3,
+   "offset": 0,
+   "user_id": 11,
+   "tx_type": "Created Ticket",
+   "transaction_info": "Ticket # : 3"
+  },
+  {
+   "ticket_id": 3,
+   "offset": 147,
+   "user_id": 3,
+   "tx_type": "Assigned Ticket",
+   "transaction_info": "Ticket # 3 Assigned To Jerome Santos"
+  },
+  {
+   "ticket_id": 3,
+   "offset": 2427,
+   "user_id": 11,
+   "tx_type": "Closed Ticket",
+   "transaction_info": "Ticket # : 3"
+  },
+  {
+   "ticket_id": 4,
+   "offset": 0,
+   "user_id": 12,
+   "tx_type": "Created Ticket",
+   "transaction_info": "Ticket # : 4"
+  },
+  {
+   "ticket_id": 4,
+   "offset": 292,
+   "user_id": 3,
+   "tx_type": "Assigned Ticket",
+   "transaction_info": "Ticket # 4 Assigned To Ramon Bautista"
+  },
+  {
+   "ticket_id": 4,
+   "offset": 4743,
+   "user_id": 12,
+   "tx_type": "Closed Ticket",
+   "transaction_info": "Ticket # : 4"
+  },
+  {
+   "ticket_id": 5,
+   "offset": 0,
+   "user_id": 17,
+   "tx_type": "Created Ticket",
+   "transaction_info": "Ticket # : 5 and assigned to Ramon Bautista"
+  },
+  {
+   "ticket_id": 5,
+   "offset": 10811,
+   "user_id": 17,
+   "tx_type": "Closed Ticket",
+   "transaction_info": "Ticket # : 5"
+  },
+  {
+   "ticket_id": 6,
+   "offset": 0,
+   "user_id": 14,
+   "tx_type": "Created Ticket",
+   "transaction_info": "Ticket # : 6 and assigned to Liza Navarro"
+  },
+  {
+   "ticket_id": 6,
+   "offset": 31545,
+   "user_id": 14,
+   "tx_type": "Closed Ticket",
+   "transaction_info": "Ticket # : 6"
+  },
+  {
+   "ticket_id": 7,
+   "offset": 0,
+   "user_id": 10,
+   "tx_type": "Created Ticket",
+   "transaction_info": "Ticket # : 7 and assigned to Kristine Lim"
+  },
+  {
+   "ticket_id": 7,
+   "offset": 5143,
+   "user_id": 10,
+   "tx_type": "Closed Ticket",
+   "transaction_info": "Ticket # : 7"
+  },
+  {
+   "ticket_id": 8,
+   "offset": 0,
+   "user_id": 13,
+   "tx_type": "Created Ticket",
+   "transaction_info": "Ticket # : 8"
+  },
+  {
+   "ticket_id": 8,
+   "offset": 130,
+   "user_id": 2,
+   "tx_type": "Assigned Ticket",
+   "transaction_info": "Ticket # 8 Assigned To Ramon Bautista"
+  },
+  {
+   "ticket_id": 8,
+   "offset": 7195,
+   "user_id": 13,
+   "tx_type": "Closed Ticket",
+   "transaction_info": "Ticket # : 8"
+  },
+  {
+   "ticket_id": 9,
+   "offset": 0,
+   "user_id": 10,
+   "tx_type": "Created Ticket",
+   "transaction_info": "Ticket # : 9"
+  },
+  {
+   "ticket_id": 9,
+   "offset": 135,
+   "user_id": 2,
+   "tx_type": "Assigned Ticket",
+   "transaction_info": "Ticket # 9 Assigned To Ramon Bautista"
+  },
+  {
+   "ticket_id": 9,
+   "offset": 612,
+   "user_id": 10,
+   "tx_type": "Closed Ticket",
+   "transaction_info": "Ticket # : 9"
+  },
+  {
+   "ticket_id": 10,
+   "offset": 0,
+   "user_id": 10,
+   "tx_type": "Created Ticket",
+   "transaction_info": "Ticket # : 10 and assigned to Ramon Bautista"
+  },
+  {
+   "ticket_id": 10,
+   "offset": 34492,
+   "user_id": 10,
+   "tx_type": "Closed Ticket",
+   "transaction_info": "Ticket # : 10"
+  },
+  {
+   "ticket_id": 11,
+   "offset": 0,
+   "user_id": 16,
+   "tx_type": "Created Ticket",
+   "transaction_info": "Ticket # : 11 and assigned to Jerome Santos"
+  },
+  {
+   "ticket_id": 11,
+   "offset": 3167,
+   "user_id": 16,
+   "tx_type": "Closed Ticket",
+   "transaction_info": "Ticket # : 11"
+  },
+  {
+   "ticket_id": 12,
+   "offset": 0,
+   "user_id": 17,
+   "tx_type": "Created Ticket",
+   "transaction_info": "Ticket # : 12"
+  },
+  {
+   "ticket_id": 12,
+   "offset": 289,
+   "user_id": 2,
+   "tx_type": "Assigned Ticket",
+   "transaction_info": "Ticket # 12 Assigned To Ramon Bautista"
+  },
+  {
+   "ticket_id": 13,
+   "offset": 0,
+   "user_id": 13,
+   "tx_type": "Created Ticket",
+   "transaction_info": "Ticket # : 13 and assigned to Kristine Lim"
+  },
+  {
+   "ticket_id": 14,
+   "offset": 0,
+   "user_id": 2,
+   "tx_type": "Created Ticket",
+   "transaction_info": "Ticket # : 14 and assigned to Kristine Lim"
+  },
+  {
+   "ticket_id": 14,
+   "offset": 2458,
+   "user_id": 2,
+   "tx_type": "Closed Ticket",
+   "transaction_info": "Ticket # : 14"
+  },
+  {
+   "ticket_id": 15,
+   "offset": 0,
+   "user_id": 11,
+   "tx_type": "Created Ticket",
+   "transaction_info": "Ticket # : 15"
+  },
+  {
+   "ticket_id": 15,
+   "offset": 68,
+   "user_id": 3,
+   "tx_type": "Assigned Ticket",
+   "transaction_info": "Ticket # 15 Assigned To Kristine Lim"
+  },
+  {
+   "ticket_id": 15,
+   "offset": 1533,
+   "user_id": 11,
+   "tx_type": "Closed Ticket",
+   "transaction_info": "Ticket # : 15"
+  },
+  {
+   "ticket_id": 16,
+   "offset": 0,
+   "user_id": 16,
+   "tx_type": "Created Ticket",
+   "transaction_info": "Ticket # : 16 and assigned to Mark Villanueva"
+  },
+  {
+   "ticket_id": 16,
+   "offset": 4564,
+   "user_id": 16,
+   "tx_type": "Closed Ticket",
+   "transaction_info": "Ticket # : 16"
+  },
+  {
+   "ticket_id": 17,
+   "offset": 0,
+   "user_id": 14,
+   "tx_type": "Created Ticket",
+   "transaction_info": "Ticket # : 17 and assigned to Ramon Bautista"
+  },
+  {
+   "ticket_id": 17,
+   "offset": 8572,
+   "user_id": 14,
+   "tx_type": "Closed Ticket",
+   "transaction_info": "Ticket # : 17"
+  },
+  {
+   "ticket_id": 18,
+   "offset": 0,
+   "user_id": 7,
+   "tx_type": "Created Ticket",
+   "transaction_info": "Ticket # : 18"
+  },
+  {
+   "ticket_id": 18,
+   "offset": 339,
+   "user_id": 2,
+   "tx_type": "Assigned Ticket",
+   "transaction_info": "Ticket # 18 Assigned To Ramon Bautista"
+  },
+  {
+   "ticket_id": 18,
+   "offset": 704,
+   "user_id": 7,
+   "tx_type": "Closed Ticket",
+   "transaction_info": "Ticket # : 18"
+  },
+  {
+   "ticket_id": 19,
+   "offset": 0,
+   "user_id": 4,
+   "tx_type": "Created Ticket",
+   "transaction_info": "Ticket # : 19 and assigned to Jerome Santos"
+  },
+  {
+   "ticket_id": 19,
+   "offset": 1238,
+   "user_id": 4,
+   "tx_type": "Closed Ticket",
+   "transaction_info": "Ticket # : 19"
+  },
+  {
+   "ticket_id": 20,
+   "offset": 0,
+   "user_id": 16,
+   "tx_type": "Created Ticket",
+   "transaction_info": "Ticket # : 20 and assigned to Kristine Lim"
+  },
+  {
+   "ticket_id": 20,
+   "offset": 4051,
+   "user_id": 16,
+   "tx_type": "Closed Ticket",
+   "transaction_info": "Ticket # : 20"
+  },
+  {
+   "ticket_id": 21,
+   "offset": 0,
+   "user_id": 13,
+   "tx_type": "Created Ticket",
+   "transaction_info": "Ticket # : 21 and assigned to Mark Villanueva"
+  },
+  {
+   "ticket_id": 21,
+   "offset": 6818,
+   "user_id": 13,
+   "tx_type": "Closed Ticket",
+   "transaction_info": "Ticket # : 21"
+  },
+  {
+   "ticket_id": 22,
+   "offset": 0,
+   "user_id": 15,
+   "tx_type": "Created Ticket",
+   "transaction_info": "Ticket # : 22 and assigned to Kristine Lim"
+  },
+  {
+   "ticket_id": 22,
+   "offset": 4723,
+   "user_id": 15,
+   "tx_type": "Closed Ticket",
+   "transaction_info": "Ticket # : 22"
+  },
+  {
+   "ticket_id": 23,
+   "offset": 0,
+   "user_id": 9,
+   "tx_type": "Created Ticket",
+   "transaction_info": "Ticket # : 23"
+  },
+  {
+   "ticket_id": 23,
+   "offset": 126,
+   "user_id": 2,
+   "tx_type": "Assigned Ticket",
+   "transaction_info": "Ticket # 23 Assigned To Kristine Lim"
+  },
+  {
+   "ticket_id": 23,
+   "offset": 2225,
+   "user_id": 9,
+   "tx_type": "Closed Ticket",
+   "transaction_info": "Ticket # : 23"
+  },
+  {
+   "ticket_id": 24,
+   "offset": 0,
+   "user_id": 17,
+   "tx_type": "Created Ticket",
+   "transaction_info": "Ticket # : 24"
+  },
+  {
+   "ticket_id": 24,
+   "offset": 91,
+   "user_id": 2,
+   "tx_type": "Assigned Ticket",
+   "transaction_info": "Ticket # 24 Assigned To Kristine Lim"
+  },
+  {
+   "ticket_id": 24,
+   "offset": 3322,
+   "user_id": 17,
+   "tx_type": "Closed Ticket",
+   "transaction_info": "Ticket # : 24"
+  },
+  {
+   "ticket_id": 25,
+   "offset": 0,
+   "user_id": 11,
+   "tx_type": "Created Ticket",
+   "transaction_info": "Ticket # : 25"
+  },
+  {
+   "ticket_id": 25,
+   "offset": 159,
+   "user_id": 3,
+   "tx_type": "Assigned Ticket",
+   "transaction_info": "Ticket # 25 Assigned To Mark Villanueva"
+  },
+  {
+   "ticket_id": 25,
+   "offset": 8287,
+   "user_id": 11,
+   "tx_type": "Closed Ticket",
+   "transaction_info": "Ticket # : 25"
+  },
+  {
+   "ticket_id": 26,
+   "offset": 0,
+   "user_id": 11,
+   "tx_type": "Created Ticket",
+   "transaction_info": "Ticket # : 26 and assigned to Kristine Lim"
+  },
+  {
+   "ticket_id": 26,
+   "offset": 3771,
+   "user_id": 11,
+   "tx_type": "Closed Ticket",
+   "transaction_info": "Ticket # : 26"
+  },
+  {
+   "ticket_id": 27,
+   "offset": 0,
+   "user_id": 11,
+   "tx_type": "Created Ticket",
+   "transaction_info": "Ticket # : 27 and assigned to Kristine Lim"
+  },
+  {
+   "ticket_id": 27,
+   "offset": 2669,
+   "user_id": 11,
+   "tx_type": "Closed Ticket",
+   "transaction_info": "Ticket # : 27"
+  },
+  {
+   "ticket_id": 28,
+   "offset": 0,
+   "user_id": 16,
+   "tx_type": "Created Ticket",
+   "transaction_info": "Ticket # : 28"
+  },
+  {
+   "ticket_id": 28,
+   "offset": 201,
+   "user_id": 3,
+   "tx_type": "Assigned Ticket",
+   "transaction_info": "Ticket # 28 Assigned To Kristine Lim"
+  },
+  {
+   "ticket_id": 28,
+   "offset": 2400,
+   "user_id": 16,
+   "tx_type": "Closed Ticket",
+   "transaction_info": "Ticket # : 28"
+  },
+  {
+   "ticket_id": 29,
+   "offset": 0,
+   "user_id": 17,
+   "tx_type": "Created Ticket",
+   "transaction_info": "Ticket # : 29"
+  },
+  {
+   "ticket_id": 29,
+   "offset": 52,
+   "user_id": 2,
+   "tx_type": "Assigned Ticket",
+   "transaction_info": "Ticket # 29 Assigned To Mark Villanueva"
+  },
+  {
+   "ticket_id": 30,
+   "offset": 0,
+   "user_id": 17,
+   "tx_type": "Created Ticket",
+   "transaction_info": "Ticket # : 30 and assigned to Kristine Lim"
+  },
+  {
+   "ticket_id": 30,
+   "offset": 935,
+   "user_id": 17,
+   "tx_type": "Closed Ticket",
+   "transaction_info": "Ticket # : 30"
+  },
+  {
+   "ticket_id": 31,
+   "offset": 0,
+   "user_id": 3,
+   "tx_type": "Created Ticket",
+   "transaction_info": "Ticket # : 31"
+  },
+  {
+   "ticket_id": 31,
+   "offset": 357,
+   "user_id": 3,
+   "tx_type": "Assigned Ticket",
+   "transaction_info": "Ticket # 31 Assigned To Ramon Bautista"
+  },
+  {
+   "ticket_id": 31,
+   "offset": 3489,
+   "user_id": 3,
+   "tx_type": "Closed Ticket",
+   "transaction_info": "Ticket # : 31"
+  },
+  {
+   "ticket_id": 32,
+   "offset": 0,
+   "user_id": 16,
+   "tx_type": "Created Ticket",
+   "transaction_info": "Ticket # : 32"
+  },
+  {
+   "ticket_id": 32,
+   "offset": 203,
+   "user_id": 2,
+   "tx_type": "Assigned Ticket",
+   "transaction_info": "Ticket # 32 Assigned To Jerome Santos"
+  },
+  {
+   "ticket_id": 32,
+   "offset": 6930,
+   "user_id": 16,
+   "tx_type": "Closed Ticket",
+   "transaction_info": "Ticket # : 32"
+  },
+  {
+   "ticket_id": 33,
+   "offset": 0,
+   "user_id": 12,
+   "tx_type": "Created Ticket",
+   "transaction_info": "Ticket # : 33"
+  },
+  {
+   "ticket_id": 33,
+   "offset": 165,
+   "user_id": 3,
+   "tx_type": "Assigned Ticket",
+   "transaction_info": "Ticket # 33 Assigned To Jerome Santos"
+  },
+  {
+   "ticket_id": 33,
+   "offset": 12491,
+   "user_id": 12,
+   "tx_type": "Closed Ticket",
+   "transaction_info": "Ticket # : 33"
+  },
+  {
+   "ticket_id": 34,
+   "offset": 0,
+   "user_id": 13,
+   "tx_type": "Created Ticket",
+   "transaction_info": "Ticket # : 34 and assigned to Kristine Lim"
+  },
+  {
+   "ticket_id": 34,
+   "offset": 3590,
+   "user_id": 13,
+   "tx_type": "Closed Ticket",
+   "transaction_info": "Ticket # : 34"
+  },
+  {
+   "ticket_id": 35,
+   "offset": 0,
+   "user_id": 11,
+   "tx_type": "Created Ticket",
+   "transaction_info": "Ticket # : 35 and assigned to Ramon Bautista"
+  },
+  {
+   "ticket_id": 35,
+   "offset": 11079,
+   "user_id": 11,
+   "tx_type": "Closed Ticket",
+   "transaction_info": "Ticket # : 35"
+  },
+  {
+   "ticket_id": 36,
+   "offset": 0,
+   "user_id": 8,
+   "tx_type": "Created Ticket",
+   "transaction_info": "Ticket # : 36 and assigned to Jerome Santos"
+  },
+  {
+   "ticket_id": 36,
+   "offset": 1562,
+   "user_id": 8,
+   "tx_type": "Closed Ticket",
+   "transaction_info": "Ticket # : 36"
+  },
+  {
+   "ticket_id": 37,
+   "offset": 0,
+   "user_id": 5,
+   "tx_type": "Created Ticket",
+   "transaction_info": "Ticket # : 37 and assigned to Kristine Lim"
+  },
+  {
+   "ticket_id": 37,
+   "offset": 7876,
+   "user_id": 5,
+   "tx_type": "Closed Ticket",
+   "transaction_info": "Ticket # : 37"
+  },
+  {
+   "ticket_id": 38,
+   "offset": 0,
+   "user_id": 14,
+   "tx_type": "Created Ticket",
+   "transaction_info": "Ticket # : 38"
+  },
+  {
+   "ticket_id": 38,
+   "offset": 304,
+   "user_id": 2,
+   "tx_type": "Assigned Ticket",
+   "transaction_info": "Ticket # 38 Assigned To Jerome Santos"
+  },
+  {
+   "ticket_id": 39,
+   "offset": 0,
+   "user_id": 13,
+   "tx_type": "Created Ticket",
+   "transaction_info": "Ticket # : 39"
+  },
+  {
+   "ticket_id": 39,
+   "offset": 208,
+   "user_id": 2,
+   "tx_type": "Assigned Ticket",
+   "transaction_info": "Ticket # 39 Assigned To Jerome Santos"
+  },
+  {
+   "ticket_id": 39,
+   "offset": 2283,
+   "user_id": 13,
+   "tx_type": "Closed Ticket",
+   "transaction_info": "Ticket # : 39"
+  },
+  {
+   "ticket_id": 40,
+   "offset": 0,
+   "user_id": 16,
+   "tx_type": "Created Ticket",
+   "transaction_info": "Ticket # : 40 and assigned to Joy Garcia"
+  },
+  {
+   "ticket_id": 40,
+   "offset": 659,
+   "user_id": 16,
+   "tx_type": "Closed Ticket",
+   "transaction_info": "Ticket # : 40"
+  },
+  {
+   "ticket_id": 41,
+   "offset": 0,
+   "user_id": 10,
+   "tx_type": "Created Ticket",
+   "transaction_info": "Ticket # : 41"
+  },
+  {
+   "ticket_id": 41,
+   "offset": 304,
+   "user_id": 3,
+   "tx_type": "Assigned Ticket",
+   "transaction_info": "Ticket # 41 Assigned To Kristine Lim"
+  },
+  {
+   "ticket_id": 41,
+   "offset": 3854,
+   "user_id": 10,
+   "tx_type": "Closed Ticket",
+   "transaction_info": "Ticket # : 41"
+  },
+  {
+   "ticket_id": 42,
+   "offset": 0,
+   "user_id": 15,
+   "tx_type": "Created Ticket",
+   "transaction_info": "Ticket # : 42"
+  },
+  {
+   "ticket_id": 42,
+   "offset": 177,
+   "user_id": 2,
+   "tx_type": "Assigned Ticket",
+   "transaction_info": "Ticket # 42 Assigned To Liza Navarro"
+  },
+  {
+   "ticket_id": 42,
+   "offset": 4681,
+   "user_id": 15,
+   "tx_type": "Closed Ticket",
+   "transaction_info": "Ticket # : 42"
+  },
+  {
+   "ticket_id": 43,
+   "offset": 0,
+   "user_id": 7,
+   "tx_type": "Created Ticket",
+   "transaction_info": "Ticket # : 43 and assigned to Joy Garcia"
+  },
+  {
+   "ticket_id": 43,
+   "offset": 2201,
+   "user_id": 7,
+   "tx_type": "Closed Ticket",
+   "transaction_info": "Ticket # : 43"
+  },
+  {
+   "ticket_id": 44,
+   "offset": 0,
+   "user_id": 16,
+   "tx_type": "Created Ticket",
+   "transaction_info": "Ticket # : 44 and assigned to Liza Navarro"
+  },
+  {
+   "ticket_id": 44,
+   "offset": 2696,
+   "user_id": 16,
+   "tx_type": "Closed Ticket",
+   "transaction_info": "Ticket # : 44"
+  },
+  {
+   "ticket_id": 45,
+   "offset": 0,
+   "user_id": 13,
+   "tx_type": "Created Ticket",
+   "transaction_info": "Ticket # : 45"
+  },
+  {
+   "ticket_id": 45,
+   "offset": 117,
+   "user_id": 3,
+   "tx_type": "Assigned Ticket",
+   "transaction_info": "Ticket # 45 Assigned To Joy Garcia"
+  },
+  {
+   "ticket_id": 45,
+   "offset": 1172,
+   "user_id": 13,
+   "tx_type": "Closed Ticket",
+   "transaction_info": "Ticket # : 45"
+  },
+  {
+   "ticket_id": 46,
+   "offset": 0,
+   "user_id": 9,
+   "tx_type": "Created Ticket",
+   "transaction_info": "Ticket # : 46"
+  },
+  {
+   "ticket_id": 46,
+   "offset": 96,
+   "user_id": 3,
+   "tx_type": "Assigned Ticket",
+   "transaction_info": "Ticket # 46 Assigned To Ramon Bautista"
+  },
+  {
+   "ticket_id": 46,
+   "offset": 27399,
+   "user_id": 9,
+   "tx_type": "Closed Ticket",
+   "transaction_info": "Ticket # : 46"
+  },
+  {
+   "ticket_id": 47,
+   "offset": 0,
+   "user_id": 14,
+   "tx_type": "Created Ticket",
+   "transaction_info": "Ticket # : 47 and assigned to Joy Garcia"
+  },
+  {
+   "ticket_id": 47,
+   "offset": 32000,
+   "user_id": 14,
+   "tx_type": "Closed Ticket",
+   "transaction_info": "Ticket # : 47"
+  },
+  {
+   "ticket_id": 48,
+   "offset": 0,
+   "user_id": 12,
+   "tx_type": "Created Ticket",
+   "transaction_info": "Ticket # : 48 and assigned to Kristine Lim"
+  },
+  {
+   "ticket_id": 48,
+   "offset": 4924,
+   "user_id": 12,
+   "tx_type": "Closed Ticket",
+   "transaction_info": "Ticket # : 48"
+  },
+  {
+   "ticket_id": 49,
+   "offset": 0,
+   "user_id": 17,
+   "tx_type": "Created Ticket",
+   "transaction_info": "Ticket # : 49 and assigned to Jerome Santos"
+  },
+  {
+   "ticket_id": 49,
+   "offset": 3614,
+   "user_id": 17,
+   "tx_type": "Closed Ticket",
+   "transaction_info": "Ticket # : 49"
+  },
+  {
+   "ticket_id": 50,
+   "offset": 0,
+   "user_id": 9,
+   "tx_type": "Created Ticket",
+   "transaction_info": "Ticket # : 50 and assigned to Jerome Santos"
+  },
+  {
+   "ticket_id": 50,
+   "offset": 1078,
+   "user_id": 9,
+   "tx_type": "Closed Ticket",
+   "transaction_info": "Ticket # : 50"
+  },
+  {
+   "ticket_id": 51,
+   "offset": 0,
+   "user_id": 17,
+   "tx_type": "Created Ticket",
+   "transaction_info": "Ticket # : 51"
+  },
+  {
+   "ticket_id": 51,
+   "offset": 279,
+   "user_id": 3,
+   "tx_type": "Assigned Ticket",
+   "transaction_info": "Ticket # 51 Assigned To Ramon Bautista"
+  },
+  {
+   "ticket_id": 51,
+   "offset": 8706,
+   "user_id": 17,
+   "tx_type": "Closed Ticket",
+   "transaction_info": "Ticket # : 51"
+  },
+  {
+   "ticket_id": 52,
+   "offset": 0,
+   "user_id": 16,
+   "tx_type": "Created Ticket",
+   "transaction_info": "Ticket # : 52"
+  },
+  {
+   "ticket_id": 52,
+   "offset": 183,
+   "user_id": 3,
+   "tx_type": "Assigned Ticket",
+   "transaction_info": "Ticket # 52 Assigned To Mark Villanueva"
+  },
+  {
+   "ticket_id": 52,
+   "offset": 3859,
+   "user_id": 16,
+   "tx_type": "Closed Ticket",
+   "transaction_info": "Ticket # : 52"
+  },
+  {
+   "ticket_id": 53,
+   "offset": 0,
+   "user_id": 16,
+   "tx_type": "Created Ticket",
+   "transaction_info": "Ticket # : 53 and assigned to Kristine Lim"
+  },
+  {
+   "ticket_id": 53,
+   "offset": 2099,
+   "user_id": 16,
+   "tx_type": "Closed Ticket",
+   "transaction_info": "Ticket # : 53"
+  },
+  {
+   "ticket_id": 54,
+   "offset": 0,
+   "user_id": 8,
+   "tx_type": "Created Ticket",
+   "transaction_info": "Ticket # : 54 and assigned to Joy Garcia"
+  },
+  {
+   "ticket_id": 54,
+   "offset": 4715,
+   "user_id": 8,
+   "tx_type": "Closed Ticket",
+   "transaction_info": "Ticket # : 54"
+  },
+  {
+   "ticket_id": 55,
+   "offset": 0,
+   "user_id": 15,
+   "tx_type": "Created Ticket",
+   "transaction_info": "Ticket # : 55"
+  },
+  {
+   "ticket_id": 55,
+   "offset": 69,
+   "user_id": 2,
+   "tx_type": "Assigned Ticket",
+   "transaction_info": "Ticket # 55 Assigned To Kristine Lim"
+  },
+  {
+   "ticket_id": 55,
+   "offset": 2766,
+   "user_id": 15,
+   "tx_type": "Closed Ticket",
+   "transaction_info": "Ticket # : 55"
+  },
+  {
+   "ticket_id": 56,
+   "offset": 0,
+   "user_id": 17,
+   "tx_type": "Created Ticket",
+   "transaction_info": "Ticket # : 56 and assigned to Kristine Lim"
+  },
+  {
+   "ticket_id": 56,
+   "offset": 3217,
+   "user_id": 17,
+   "tx_type": "Closed Ticket",
+   "transaction_info": "Ticket # : 56"
+  },
+  {
+   "ticket_id": 57,
+   "offset": 0,
+   "user_id": 11,
+   "tx_type": "Created Ticket",
+   "transaction_info": "Ticket # : 57 and assigned to Liza Navarro"
+  },
+  {
+   "ticket_id": 57,
+   "offset": 7295,
+   "user_id": 11,
+   "tx_type": "Closed Ticket",
+   "transaction_info": "Ticket # : 57"
+  },
+  {
+   "ticket_id": 58,
+   "offset": 0,
+   "user_id": 4,
+   "tx_type": "Created Ticket",
+   "transaction_info": "Ticket # : 58 and assigned to Kristine Lim"
+  },
+  {
+   "ticket_id": 58,
+   "offset": 4220,
+   "user_id": 4,
+   "tx_type": "Closed Ticket",
+   "transaction_info": "Ticket # : 58"
+  },
+  {
+   "ticket_id": 59,
+   "offset": 0,
+   "user_id": 16,
+   "tx_type": "Created Ticket",
+   "transaction_info": "Ticket # : 59"
+  },
+  {
+   "ticket_id": 59,
+   "offset": 65,
+   "user_id": 3,
+   "tx_type": "Assigned Ticket",
+   "transaction_info": "Ticket # 59 Assigned To Ramon Bautista"
+  },
+  {
+   "ticket_id": 59,
+   "offset": 1495,
+   "user_id": 16,
+   "tx_type": "Closed Ticket",
+   "transaction_info": "Ticket # : 59"
+  },
+  {
+   "ticket_id": 60,
+   "offset": 0,
+   "user_id": 10,
+   "tx_type": "Created Ticket",
+   "transaction_info": "Ticket # : 60 and assigned to Jerome Santos"
+  },
+  {
+   "ticket_id": 60,
+   "offset": 2095,
+   "user_id": 10,
+   "tx_type": "Closed Ticket",
+   "transaction_info": "Ticket # : 60"
+  },
+  {
+   "ticket_id": 61,
+   "offset": 0,
+   "user_id": 14,
+   "tx_type": "Created Ticket",
+   "transaction_info": "Ticket # : 61 and assigned to Ramon Bautista"
+  },
+  {
+   "ticket_id": 61,
+   "offset": 480,
+   "user_id": 14,
+   "tx_type": "Closed Ticket",
+   "transaction_info": "Ticket # : 61"
+  },
+  {
+   "ticket_id": 62,
+   "offset": 0,
+   "user_id": 11,
+   "tx_type": "Created Ticket",
+   "transaction_info": "Ticket # : 62"
+  },
+  {
+   "ticket_id": 62,
+   "offset": 65,
+   "user_id": 2,
+   "tx_type": "Assigned Ticket",
+   "transaction_info": "Ticket # 62 Assigned To Jerome Santos"
+  },
+  {
+   "ticket_id": 62,
+   "offset": 5844,
+   "user_id": 11,
+   "tx_type": "Closed Ticket",
+   "transaction_info": "Ticket # : 62"
+  },
+  {
+   "ticket_id": 63,
+   "offset": 0,
+   "user_id": 17,
+   "tx_type": "Created Ticket",
+   "transaction_info": "Ticket # : 63 and assigned to Liza Navarro"
+  },
+  {
+   "ticket_id": 63,
+   "offset": 591,
+   "user_id": 17,
+   "tx_type": "Closed Ticket",
+   "transaction_info": "Ticket # : 63"
+  },
+  {
+   "ticket_id": 64,
+   "offset": 0,
+   "user_id": 13,
+   "tx_type": "Created Ticket",
+   "transaction_info": "Ticket # : 64"
+  },
+  {
+   "ticket_id": 64,
+   "offset": 276,
+   "user_id": 2,
+   "tx_type": "Assigned Ticket",
+   "transaction_info": "Ticket # 64 Assigned To Kristine Lim"
+  },
+  {
+   "ticket_id": 64,
+   "offset": 14074,
+   "user_id": 13,
+   "tx_type": "Closed Ticket",
+   "transaction_info": "Ticket # : 64"
+  },
+  {
+   "ticket_id": 65,
+   "offset": 0,
+   "user_id": 3,
+   "tx_type": "Created Ticket",
+   "transaction_info": "Ticket # : 65"
+  },
+  {
+   "ticket_id": 65,
+   "offset": 36,
+   "user_id": 2,
+   "tx_type": "Assigned Ticket",
+   "transaction_info": "Ticket # 65 Assigned To Ramon Bautista"
+  },
+  {
+   "ticket_id": 66,
+   "offset": 0,
+   "user_id": 14,
+   "tx_type": "Created Ticket",
+   "transaction_info": "Ticket # : 66"
+  },
+  {
+   "ticket_id": 66,
+   "offset": 149,
+   "user_id": 3,
+   "tx_type": "Assigned Ticket",
+   "transaction_info": "Ticket # 66 Assigned To Kristine Lim"
+  },
+  {
+   "ticket_id": 67,
+   "offset": 0,
+   "user_id": 11,
+   "tx_type": "Created Ticket",
+   "transaction_info": "Ticket # : 67 and assigned to Jerome Santos"
+  },
+  {
+   "ticket_id": 68,
+   "offset": 0,
+   "user_id": 16,
+   "tx_type": "Created Ticket",
+   "transaction_info": "Ticket # : 68"
+  },
+  {
+   "ticket_id": 68,
+   "offset": 323,
+   "user_id": 2,
+   "tx_type": "Assigned Ticket",
+   "transaction_info": "Ticket # 68 Assigned To Ramon Bautista"
+  },
+  {
+   "ticket_id": 69,
+   "offset": 0,
+   "user_id": 14,
+   "tx_type": "Created Ticket",
+   "transaction_info": "Ticket # : 69"
+  },
+  {
+   "ticket_id": 69,
+   "offset": 294,
+   "user_id": 3,
+   "tx_type": "Assigned Ticket",
+   "transaction_info": "Ticket # 69 Assigned To Kristine Lim"
+  },
+  {
+   "ticket_id": 70,
+   "offset": 0,
+   "user_id": 17,
+   "tx_type": "Created Ticket",
+   "transaction_info": "Ticket # : 70"
+  },
+  {
+   "ticket_id": 70,
+   "offset": 172,
+   "user_id": 2,
+   "tx_type": "Assigned Ticket",
+   "transaction_info": "Ticket # 70 Assigned To Jerome Santos"
+  },
+  {
+   "ticket_id": 71,
+   "offset": 0,
+   "user_id": 17,
+   "tx_type": "Created Ticket",
+   "transaction_info": "Ticket # : 71 and assigned to Kristine Lim"
+  },
+  {
+   "ticket_id": 71,
+   "offset": 10588,
+   "user_id": 17,
+   "tx_type": "Closed Ticket",
+   "transaction_info": "Ticket # : 71"
+  },
+  {
+   "ticket_id": 72,
+   "offset": 0,
+   "user_id": 15,
+   "tx_type": "Created Ticket",
+   "transaction_info": "Ticket # : 72 and assigned to Joy Garcia"
+  },
+  {
+   "ticket_id": 72,
+   "offset": 2771,
+   "user_id": 15,
+   "tx_type": "Closed Ticket",
+   "transaction_info": "Ticket # : 72"
+  },
+  {
+   "ticket_id": 73,
+   "offset": 0,
+   "user_id": 16,
+   "tx_type": "Created Ticket",
+   "transaction_info": "Ticket # : 73 and assigned to Kristine Lim"
+  },
+  {
+   "ticket_id": 74,
+   "offset": 0,
+   "user_id": 15,
+   "tx_type": "Created Ticket",
+   "transaction_info": "Ticket # : 74 and assigned to Liza Navarro"
+  },
+  {
+   "ticket_id": 75,
+   "offset": 0,
+   "user_id": 14,
+   "tx_type": "Created Ticket",
+   "transaction_info": "Ticket # : 75"
+  },
+  {
+   "ticket_id": 76,
+   "offset": 0,
+   "user_id": 4,
+   "tx_type": "Created Ticket",
+   "transaction_info": "Ticket # : 76 and assigned to Kristine Lim"
+  },
+  {
+   "ticket_id": 77,
+   "offset": 0,
+   "user_id": 12,
+   "tx_type": "Created Ticket",
+   "transaction_info": "Ticket # : 77 and assigned to Ramon Bautista"
+  },
+  {
+   "ticket_id": 78,
+   "offset": 0,
+   "user_id": 17,
+   "tx_type": "Created Ticket",
+   "transaction_info": "Ticket # : 78"
+  },
+  {
+   "ticket_id": 78,
+   "offset": 244,
+   "user_id": 3,
+   "tx_type": "Assigned Ticket",
+   "transaction_info": "Ticket # 78 Assigned To Jerome Santos"
+  },
+  {
+   "ticket_id": 78,
+   "offset": 10719,
+   "user_id": 17,
+   "tx_type": "Closed Ticket",
+   "transaction_info": "Ticket # : 78"
+  },
+  {
+   "ticket_id": 79,
+   "offset": 0,
+   "user_id": 14,
+   "tx_type": "Created Ticket",
+   "transaction_info": "Ticket # : 79 and assigned to Jerome Santos"
+  },
+  {
+   "ticket_id": 79,
+   "offset": 39876,
+   "user_id": 14,
+   "tx_type": "Closed Ticket",
+   "transaction_info": "Ticket # : 79"
+  },
+  {
+   "ticket_id": 80,
+   "offset": 0,
+   "user_id": 15,
+   "tx_type": "Created Ticket",
+   "transaction_info": "Ticket # : 80 and assigned to Ramon Bautista"
+  },
+  {
+   "ticket_id": 81,
+   "offset": 0,
+   "user_id": 9,
+   "tx_type": "Created Ticket",
+   "transaction_info": "Ticket # : 81"
+  },
+  {
+   "ticket_id": 81,
+   "offset": 178,
+   "user_id": 3,
+   "tx_type": "Assigned Ticket",
+   "transaction_info": "Ticket # 81 Assigned To Ramon Bautista"
+  },
+  {
+   "ticket_id": 82,
+   "offset": 0,
+   "user_id": 17,
+   "tx_type": "Created Ticket",
+   "transaction_info": "Ticket # : 82"
+  },
+  {
+   "ticket_id": 83,
+   "offset": 0,
+   "user_id": 16,
+   "tx_type": "Created Ticket",
+   "transaction_info": "Ticket # : 83"
+  },
+  {
+   "ticket_id": 83,
+   "offset": 262,
+   "user_id": 2,
+   "tx_type": "Assigned Ticket",
+   "transaction_info": "Ticket # 83 Assigned To Jerome Santos"
+  },
+  {
+   "ticket_id": 84,
+   "offset": 0,
+   "user_id": 13,
+   "tx_type": "Created Ticket",
+   "transaction_info": "Ticket # : 84"
+  }
+ ]
+}

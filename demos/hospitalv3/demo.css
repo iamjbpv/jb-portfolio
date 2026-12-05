@@ -1,0 +1,13 @@
+.hms-demo-badge {
+  position: fixed;
+  right: 12px;
+  bottom: 12px;
+  z-index: 100000;
+  padding: 6px 12px;
+  border-radius: 999px;
+  background: rgba(17, 24, 39, 0.88);
+  color: #fff;
+  font: 600 12px/1.4 "Source Sans Pro", Arial, sans-serif;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.25);
+}
+.hms-demo-badge a { color: #7dd3fc; }

@@ -1,35 +1,122 @@
 @import "tailwindcss";
 @custom-variant dark (&:where(.dark, .dark *));
 
+/* Design tokens: "blueprint console" look. Light is the design; dark mirrors it. */
 :root {
-  --background: #f4f7fb;
-  --foreground: #0f172a;
-}
-
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+  --ground: #f5f6f8;
+  --card: #ffffff;
+  --sunken: #eef1f5;
+  --chip: #f0f2f6;
+  --ink: #0d1321;
+  --body: #2a3142;
+  --muted: #4a5468;
+  --line: #dadfe7;
+  --line-soft: #e6e9ef;
+  --line-strong: #c5ccd8;
+  --accent: #2f55f4;
+  --accent-solid: #2f55f4;
+  --accent-hover: #1f3fc4;
+  --accent-soft: #e8edff;
+  --accent-on-soft: #1f3fc4;
+  --inverse: #0d1321;
+  --on-inverse: #ffffff;
+  --band: #0d1321;
+  --band-line: #232c3d;
+  --band-muted: #c3cad8;
+  --band-accent: #9db2ff;
+  --live: #1e9e5a;
 }
 
 .dark {
-  --background: #050816;
-  --foreground: #e2e8f0;
+  --ground: #0b0f17;
+  --card: #121826;
+  --sunken: #0f1420;
+  --chip: #1b2232;
+  --ink: #e8ebf1;
+  --body: #c9cfdb;
+  --muted: #a4adbe;
+  --line: #242d3e;
+  --line-soft: #1e2636;
+  --line-strong: #344057;
+  --accent: #8ea6ff;
+  --accent-solid: #3f63f5;
+  --accent-hover: #5677f7;
+  --accent-soft: #1a2240;
+  --accent-on-soft: #b4c3ff;
+  --inverse: #e8ebf1;
+  --on-inverse: #0b0f17;
+  --band: #121826;
+  --band-line: #242d3e;
+  --band-muted: #a4adbe;
+  --band-accent: #8ea6ff;
+  --live: #34c178;
 }
 
-body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: var(--font-geist-sans), Arial, Helvetica, sans-serif;
+@theme inline {
+  --color-ground: var(--ground);
+  --color-card: var(--card);
+  --color-sunken: var(--sunken);
+  --color-chip: var(--chip);
+  --color-ink: var(--ink);
+  --color-body: var(--body);
+  --color-muted: var(--muted);
+  --color-line: var(--line);
+  --color-line-soft: var(--line-soft);
+  --color-line-strong: var(--line-strong);
+  --color-accent: var(--accent);
+  --color-accent-solid: var(--accent-solid);
+  --color-accent-hover: var(--accent-hover);
+  --color-accent-soft: var(--accent-soft);
+  --color-accent-on-soft: var(--accent-on-soft);
+  --color-inverse: var(--inverse);
+  --color-on-inverse: var(--on-inverse);
+  --color-band: var(--band);
+  --color-band-line: var(--band-line);
+  --color-band-muted: var(--band-muted);
+  --color-band-accent: var(--band-accent);
+  --color-live: var(--live);
+  --font-sans: var(--font-inter), system-ui, sans-serif;
+  --font-display: var(--font-space-grotesk), var(--font-inter), sans-serif;
+  --font-mono: var(--font-jetbrains-mono), ui-monospace, monospace;
 }
 
-html,
-body {
+html {
   scroll-behavior: smooth;
+  scroll-padding-top: 80px;
 }
 
 ::selection {
-  background: #0ea5e9;
+  background: var(--accent-solid);
   color: #ffffff;
+}
+
+/* Entrance animations are pure CSS so content never depends on JavaScript to become visible
+   (e.g. after a back/forward navigation or if hydration is slow). */
+@keyframes reveal-up {
+  from {
+    opacity: 0;
+    transform: translateY(var(--reveal-y, 20px)) scale(var(--reveal-scale, 1));
+  }
+}
+
+.reveal-load {
+  animation: reveal-up 0.6s cubic-bezier(0.2, 0.7, 0.2, 1) both;
+}
+
+@supports (animation-timeline: view()) {
+  .reveal {
+    animation: reveal-up linear both;
+    animation-timeline: view();
+    animation-range: entry 0% entry 60%;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .reveal,
+  .reveal-load {
+    animation: none;
+  }
 }

@@ -1,0 +1,517 @@
+<!doctype html>
+<html lang="en-US">
+
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>Respawnify &ndash; Careers (UI demo)</title>
+<meta name="robots" content="noindex, nofollow" />
+<link rel="stylesheet" href="style.css" />
+<link rel="stylesheet" href="assets/css/cf7.css" />
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+<style>body{padding-bottom:56px;background:#000}</style>
+</head>
+
+<body class="wp-singular page-template-default page page-id-14 wp-theme-respawnify-theme elementor-default elementor-kit-22">
+	<header class="fixed left-0 top-0 z-20 w-full border-b border-white/10 backdrop-blur-sm"
+		style="background:#000000;">
+		<div
+			style="max-width: 1360px; margin: 0 auto; display: flex; align-items: center; justify-content: space-between; padding: 12px 16px;">
+			<a href="index.html" style="display: block;">
+				<img src="assets/images/logo.png" alt="Respawnify"
+					style="height: 36px; width: auto; display: block;" />
+			</a>
+
+			<nav style="display: none;margin-left:auto;flex:none;margin-right:40px;color:#FFFFFF !important;"
+				class="desktop-nav" aria-label="Main navigation">
+				<ul class="flex items-center gap-6 xl:gap-10 [&amp;&gt;li&gt;a]:text-[15px] [&amp;&gt;li&gt;a]:font-medium [&amp;&gt;li&gt;a]:text-[#ece3d3]/90 hover:[&amp;&gt;li&gt;a]:text-[#ece3d3]"><li><a href="index.html#why-us">Why Us</a></li><li><a href="index.html#services">Services</a></li><li><a href="index.html#our-process">Our Process</a></li><li><a href="index.html#team">Team</a></li><li><a href="careers.html">Join the Party</a></li><li><a href="index.html#about-us">About Us</a></li></ul>			</nav>
+
+			<a class="desktop-cta"
+				style="display: none; background: #BE2200; color: #fff; padding: 12px 24px; border-radius: 6px; font-weight: bold; text-decoration: none;"
+				href="https://calendly.com/ram-respawnify/30min">
+				Book a Strategy Call			</a>
+
+			<button id="mobile-menu-toggle"
+				style="display: none; flex-direction: column; gap: 6px; padding: 8px; background: none; border: none; cursor: pointer;"
+				aria-label="Toggle menu" aria-expanded="false">
+				<span style="height: 2px; width: 24px; background: white;"></span>
+				<span style="height: 2px; width: 24px; background: white;"></span>
+				<span style="height: 2px; width: 24px; background: white;"></span>
+			</button>
+		</div>
+
+		<div id="mobile-menu"
+			style="position: fixed; inset: 0; z-index: 9999; background-color: #000000 !important; display: none;">
+			<div
+				style="display: flex; background:black;height:auto !important;flex-direction: column; height: 100%; padding: 24px; padding-top: 80px;">
+				<a href="index.html"
+					style="display: block;position: absolute; left: 16px; top: 12px;">
+					<img src="assets/images/logo.png" alt="Respawnify"
+						style="height: 36px; width: auto; display: block;" />
+				</a>
+
+
+				<button id="mobile-menu-close"
+					style="position: absolute; right: 16px; top: 12px; padding: 8px; background: none; border: none; cursor: pointer;"
+					aria-label="Close menu">
+					<svg style="width: 32px; height: 32px; color: white;" fill="none" stroke="currentColor"
+						viewBox="0 0 24 24">
+						<path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+							d="M6 18L18 6M6 6l12 12" />
+					</svg>
+				</button>
+				<nav style="display: flex; flex-direction: column; gap: 24px; text-align: center;">
+					<a href="index.html#why-us" style="font-size: 20px; font-weight: 500; color: #ece3d3;">Why Us</a>
+					<a href="index.html#services" style="font-size: 20px; font-weight: 500; color: #ece3d3;">Services</a>
+					<a href="index.html#our-process" style="font-size: 20px; font-weight: 500; color: #ece3d3;">Our Process</a>
+					<a href="index.html#services" style="font-size: 20px; font-weight: 500; color: #ece3d3;">Services</a>
+					<a href="careers.html" style="font-size: 20px; font-weight: 500; color: #ece3d3;">Careers</a>
+					<a href="index.html#about-us" style="font-size: 20px; font-weight: 500; color: #ece3d3;">About Us</a>
+				</nav>
+				<div style="margin-top: 32px;">
+					<a style="display: block; width: 100%; background: #BE2200; color: #fff; padding: 16px; text-align: center; font-weight: bold; border-radius: 6px;"
+						href="https://calendly.com/ram-respawnify/30min">
+						Book a Strategy Call					</a>
+				</div>
+			</div>
+		</div>
+	</header>
+	
+<main class="min-h-screen bg-[#050507]">
+	<header class="fixed left-0 top-0 z-20 w-full border-b border-white/10 backdrop-blur-sm"
+		style="background:#000000;">
+		<div
+			style="max-width: 1360px; margin: 0 auto; display: flex; align-items: center; justify-content: space-between; padding: 12px 16px;">
+			<a href="index.html" style="display: block;">
+				<img src="assets/images/logo.png" alt="Respawnify"
+					style="height: 36px; width: auto; display: block;" />
+			</a>
+
+			<nav style="display: none;margin-left:auto;flex:none;margin-right:40px;color:#FFFFFF !important;"
+				class="desktop-nav" aria-label="Main navigation">
+				<ul class="flex items-center gap-6 xl:gap-10 [&amp;&gt;li&gt;a]:text-[15px] [&amp;&gt;li&gt;a]:font-medium [&amp;&gt;li&gt;a]:text-[#ece3d3]/90 hover:[&amp;&gt;li&gt;a]:text-[#ece3d3]"><li><a href="index.html#why-us">Why Us</a></li><li><a href="index.html#services">Services</a></li><li><a href="index.html#our-process">Our Process</a></li><li><a href="index.html#team">Team</a></li><li><a href="careers.html">Join the Party</a></li><li><a href="index.html#about-us">About Us</a></li></ul>			</nav>
+
+			<a class="desktop-cta"
+				style="display: none; background: #BE2200; color: #fff; padding: 12px 24px; border-radius: 6px; font-weight: bold; text-decoration: none;"
+				href="https://calendly.com/ram-respawnify/30min">
+				Book a Strategy Call			</a>
+
+			<button id="mobile-menu-toggle"
+				style="display: none; flex-direction: column; gap: 6px; padding: 8px; background: none; border: none; cursor: pointer;"
+				aria-label="Toggle menu" aria-expanded="false">
+				<span style="height: 2px; width: 24px; background: white;"></span>
+				<span style="height: 2px; width: 24px; background: white;"></span>
+				<span style="height: 2px; width: 24px; background: white;"></span>
+			</button>
+		</div>
+
+		<div id="mobile-menu"
+			style="position: fixed; inset: 0; z-index: 9999; background-color: #000000 !important; display: none;">
+			<div
+				style="display: flex; background:black;height:auto !important;flex-direction: column; height: 100%; padding: 24px; padding-top: 80px;">
+				<a href="index.html"
+					style="display: block;position: absolute; left: 16px; top: 12px;">
+					<img src="assets/images/logo.png" alt="Respawnify"
+						style="height: 36px; width: auto; display: block;" />
+				</a>
+
+
+				<button id="mobile-menu-close"
+					style="position: absolute; right: 16px; top: 12px; padding: 8px; background: none; border: none; cursor: pointer;"
+					aria-label="Close menu">
+					<svg style="width: 32px; height: 32px; color: white;" fill="none" stroke="currentColor"
+						viewBox="0 0 24 24">
+						<path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+							d="M6 18L18 6M6 6l12 12" />
+					</svg>
+				</button>
+				<nav style="display: flex; flex-direction: column; gap: 24px; text-align: center;">
+					<a href="index.html#why-us" style="font-size: 20px; font-weight: 500; color: #ece3d3;">Why Us</a>
+					<a href="index.html#services" style="font-size: 20px; font-weight: 500; color: #ece3d3;">Services</a>
+					<a href="index.html#our-process" style="font-size: 20px; font-weight: 500; color: #ece3d3;">Our Process</a>
+					<a href="index.html#services" style="font-size: 20px; font-weight: 500; color: #ece3d3;">Services</a>
+					<a href="careers.html" style="font-size: 20px; font-weight: 500; color: #ece3d3;">Join the Party</a>
+					<a href="index.html#about-us" style="font-size: 20px; font-weight: 500; color: #ece3d3;">About Us</a>
+				</nav>
+				<div style="margin-top: 32px;">
+					<a style="display: block; width: 100%; background: #BE2200; color: #fff; padding: 16px; text-align: center; font-weight: bold; border-radius: 6px;"
+						href="https://calendly.com/ram-respawnify/30min">
+						Book a Strategy Call					</a>
+				</div>
+			</div>
+		</div>
+	</header>
+
+
+	<section class="relative px-6 md:px-8  pt-4 md:pt-[120px] flex items-center"
+		style="padding-left:1.5rem !important;padding-right:1.5rem !important;">
+		<div class="mx-auto grid max-w-[1240px]  lg:grid-cols-[0.95fr_1.05fr] lg:items-start">
+
+			<div class="flex flex-col justify-center" style="padding-top: 40px;padding-bottom:40px;">
+				<p class="text-sm font-bold tracking-[0.18em] text-[#cf8f3f]" style="font-size:20px;">
+									</p>
+				<h2 class="mt-5 text-6xl font-heading leading-[1.5] text-[#EBCBA6] md:text-4xl lg:text-5xl">
+					<span>Join</span>
+					<span class="gradient-text-1">Our Party!</span>
+				</h2>
+				<p class="mt-6 text-[18px] leading-[1.45] text-white md:text-[20px]">
+					Help us grow the next generation of game communities and brands.
+				</p>
+				<p class="mt-6 text-[18px] leading-[1.45] text-[#B7AA7F] md:text-[20px]">
+					At Respawnify, we help game studios grow their communities, launch marketing campaigns, and turn
+					great games into lasting brands.
+
+				</p>
+				<p class="mt-6 text-[18px] leading-[1.45] text-[#B7AA7F] md:text-[20px]">
+					Whether you're looking to build a long-term career with us or
+					collaborate on exciting projects as a freelancer, there’s a place for you in our party.
+				</p>
+				<div>
+					<a class="mt-8 inline-block w-auto text-center rounded-md bg-[#BE2200] px-8 py-4 text-base font-bold text-[#fff5ec] transition hover:bg-[#ff6228] md:text-lg"
+						href="">
+						Choose Your Path
+					</a>
+				</div>
+
+			</div>
+			<img class="relative z-0 h-full w-full object-cover pl-[50px]" src="assets/images/career-header.webp"
+				alt="Ready background" />
+
+		</div>
+	</section>
+
+
+
+	<section class="bg-[#020202] py-20 pt-50">
+		<div class="mx-auto  max-w-[1240px] bg-[#0E0E0E] p-15" x-data="{tab:'careers'}">
+
+			<!-- Tabs -->
+			<div class="grid grid-cols-2 gap-6 mb-12">
+
+				<button @click="tab='careers'"
+					:class="tab==='careers' ? 'bg-[#c92a06] text-white' : 'bg-transparent text-[#d6c09f]'"
+					class="flex items-center justify-center gap-2 rounded-sm py-4 font-semibold  transition cursor-pointer">
+
+					<svg width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+						<mask id="mask0_217_201" style="mask-type:alpha" maskUnits="userSpaceOnUse" x="0" y="0"
+							width="32" height="32">
+							<rect width="32" height="32" fill="#D9D9D9" />
+						</mask>
+						<g mask="url(#mask0_217_201)">
+							<path
+								d="M6.30039 26.6667C4.96706 26.6667 3.82817 26.1889 2.88372 25.2334C1.93928 24.2778 1.44484 23.1223 1.40039 21.7667C1.40039 21.5667 1.4115 21.3667 1.43372 21.1667C1.45595 20.9667 1.48928 20.7667 1.53372 20.5667L4.33372 9.36671C4.64484 8.16671 5.27817 7.19449 6.23372 6.45004C7.18928 5.7056 8.27817 5.33337 9.50039 5.33337H22.5004C23.7226 5.33337 24.8115 5.7056 25.7671 6.45004C26.7226 7.19449 27.356 8.16671 27.6671 9.36671L30.4671 20.5667C30.5115 20.7667 30.5504 20.9723 30.5837 21.1834C30.6171 21.3945 30.6337 21.6 30.6337 21.8C30.6337 23.1556 30.1504 24.3056 29.1837 25.25C28.2171 26.1945 27.056 26.6667 25.7004 26.6667C24.7671 26.6667 23.9004 26.4223 23.1004 25.9334C22.3004 25.4445 21.7004 24.7778 21.3004 23.9334L20.3671 22C20.2559 21.7778 20.0893 21.6112 19.8671 21.5C19.6448 21.3889 19.4115 21.3334 19.1671 21.3334H12.8337C12.5893 21.3334 12.3559 21.3889 12.1337 21.5C11.9115 21.6112 11.7448 21.7778 11.6337 22L10.7004 23.9334C10.3004 24.7778 9.70039 25.4445 8.90039 25.9334C8.10039 26.4223 7.23372 26.6667 6.30039 26.6667ZM6.38906 24.6667C6.92995 24.6667 7.43006 24.5226 7.88939 24.2344C8.3485 23.9459 8.69661 23.5567 8.93372 23.0667L9.86706 21.1667C10.1559 20.5889 10.5615 20.1389 11.0837 19.8167C11.6059 19.4945 12.1893 19.3334 12.8337 19.3334H19.1671C19.8115 19.3334 20.3948 19.5 20.9171 19.8334C21.4393 20.1667 21.8559 20.6112 22.1671 21.1667L23.1004 23.0667C23.3375 23.5567 23.6856 23.9459 24.1447 24.2344C24.6041 24.5226 25.1033 24.6667 25.6424 24.6667C26.4366 24.6667 27.1226 24.3945 27.7004 23.85C28.2782 23.3056 28.5782 22.6334 28.6004 21.8334C28.6004 21.7445 28.5671 21.4778 28.5004 21.0334L25.7004 9.86671C25.5226 9.13337 25.1404 8.52782 24.5537 8.05004C23.9671 7.57226 23.2826 7.33337 22.5004 7.33337H9.50039C8.72928 7.33337 8.04761 7.56671 7.45539 8.03337C6.86317 8.50004 6.47817 9.11115 6.30039 9.86671L3.50039 21.0334C3.47817 21.1223 3.44484 21.3778 3.40039 21.8C3.40039 22.6107 3.69217 23.2912 4.27572 23.8414C4.85928 24.3916 5.56372 24.6667 6.38906 24.6667ZM18.7171 14.044C18.9059 13.8514 19.0004 13.6125 19.0004 13.3274C19.0004 13.0425 18.9039 12.8056 18.7111 12.6167C18.5184 12.4278 18.2795 12.3334 17.9944 12.3334C17.7095 12.3334 17.4726 12.4298 17.2837 12.6227C17.0948 12.8154 17.0004 13.0543 17.0004 13.3394C17.0004 13.6243 17.0968 13.8612 17.2897 14.05C17.4824 14.2389 17.7213 14.3334 18.0064 14.3334C18.2913 14.3334 18.5282 14.2369 18.7171 14.044ZM21.3837 11.3774C21.5726 11.1847 21.6671 10.9458 21.6671 10.6607C21.6671 10.3758 21.5706 10.1389 21.3777 9.95004C21.1851 9.76115 20.9462 9.66671 20.6611 9.66671C20.3762 9.66671 20.1393 9.76315 19.9504 9.95604C19.7615 10.1487 19.6671 10.3876 19.6671 10.6727C19.6671 10.9576 19.7635 11.1945 19.9564 11.3834C20.1491 11.5723 20.3879 11.6667 20.6731 11.6667C20.9579 11.6667 21.1948 11.5703 21.3837 11.3774ZM21.3837 16.7107C21.5726 16.518 21.6671 16.2792 21.6671 15.994C21.6671 15.7092 21.5706 15.4723 21.3777 15.2834C21.1851 15.0945 20.9462 15 20.6611 15C20.3762 15 20.1393 15.0965 19.9504 15.2894C19.7615 15.482 19.6671 15.7209 19.6671 16.006C19.6671 16.2909 19.7635 16.5278 19.9564 16.7167C20.1491 16.9056 20.3879 17 20.6731 17C20.9579 17 21.1948 16.9036 21.3837 16.7107ZM24.0504 14.044C24.2393 13.8514 24.3337 13.6125 24.3337 13.3274C24.3337 13.0425 24.2373 12.8056 24.0444 12.6167C23.8517 12.4278 23.6128 12.3334 23.3277 12.3334C23.0428 12.3334 22.8059 12.4298 22.6171 12.6227C22.4282 12.8154 22.3337 13.0543 22.3337 13.3394C22.3337 13.6243 22.4302 13.8612 22.6231 14.05C22.8157 14.2389 23.0546 14.3334 23.3397 14.3334C23.6246 14.3334 23.8615 14.2369 24.0504 14.044ZM11.9337 16.264C12.0893 16.1065 12.1671 15.9074 12.1671 15.6667V14.1667H13.6671C13.9077 14.1667 14.1068 14.0876 14.2644 13.9294C14.4217 13.7714 14.5004 13.5714 14.5004 13.3294C14.5004 13.0876 14.4217 12.8889 14.2644 12.7334C14.1068 12.5778 13.9077 12.5 13.6671 12.5H12.1671V11C12.1671 10.7594 12.0879 10.5603 11.9297 10.4027C11.7717 10.2454 11.5717 10.1667 11.3297 10.1667C11.0879 10.1667 10.8893 10.2454 10.7337 10.4027C10.5782 10.5603 10.5004 10.7594 10.5004 11V12.5H9.00039C8.75972 12.5 8.56061 12.5792 8.40306 12.7374C8.24572 12.8954 8.16706 13.0954 8.16706 13.3374C8.16706 13.5792 8.24572 13.7778 8.40306 13.9334C8.56061 14.0889 8.75972 14.1667 9.00039 14.1667H10.5004V15.6667C10.5004 15.9074 10.5795 16.1065 10.7377 16.264C10.8957 16.4214 11.0957 16.5 11.3377 16.5C11.5795 16.5 11.7782 16.4214 11.9337 16.264Z"
+								fill="#EBCBA6" />
+						</g>
+					</svg>
+					Careers
+				</button>
+
+				<button @click="tab='freelance'"
+					:class="tab==='freelance' ? 'bg-[#c92a06] text-white' : 'bg-transparent text-[#d6c09f]'"
+					class="flex items-center justify-center gap-2 rounded-sm py-4 font-semibold transition  cursor-pointer">
+
+					<svg width="27" height="27" viewBox="0 0 27 27" fill="none" xmlns="http://www.w3.org/2000/svg">
+						<path
+							d="M23.1333 26.5333L19 22.4L16.0667 25.3333L14.6333 23.9C14.2556 23.5222 14.0667 23.0556 14.0667 22.5C14.0667 21.9444 14.2556 21.4778 14.6333 21.1L21.2667 14.4667C21.6444 14.0889 22.1111 13.9 22.6667 13.9C23.2222 13.9 23.6889 14.0889 24.0667 14.4667L25.5 15.9L22.5667 18.8333L26.6667 22.9667C26.8667 23.1667 26.9667 23.4 26.9667 23.6667C26.9667 23.9333 26.8667 24.1667 26.6667 24.3667L24.5333 26.5333C24.3333 26.7333 24.1 26.8333 23.8333 26.8333C23.5667 26.8333 23.3333 26.7333 23.1333 26.5333ZM26.8333 5.33333L11.7333 20.4333L12.3667 21.1C12.7444 21.4778 12.9333 21.9444 12.9333 22.5C12.9333 23.0556 12.7444 23.5222 12.3667 23.9L10.9333 25.3333L8 22.4L3.86667 26.5333C3.66667 26.7333 3.43333 26.8333 3.16667 26.8333C2.9 26.8333 2.66667 26.7333 2.46667 26.5333L0.3 24.3667C0.1 24.1667 0 23.9333 0 23.6667C0 23.4 0.1 23.1667 0.3 22.9667L4.43333 18.8333L1.5 15.9L2.93333 14.4667C3.31111 14.0889 3.77778 13.9 4.33333 13.9C4.88889 13.9 5.35556 14.0889 5.73333 14.4667L6.4 15.1L21.5 0H26.8333V5.33333ZM6.76667 11.9333L0.166667 5.33333V0H5.5L12.1 6.6L10.7 8L4.66667 2H2.16667V4.5L8.16667 10.5333L6.76667 11.9333ZM10.2667 19L24.8333 4.5V2H22.3333L7.76667 16.5L10.2667 19Z"
+							fill="#EBCBA6" />
+					</svg>
+					Freelance Pool
+				</button>
+
+			</div>
+
+
+
+
+			<div x-show="tab==='careers'">
+
+				<h2 class="text-4xl font-bold text-[#EBCBA6] mb-3">
+					Join the core Respawnify team
+				</h2>
+
+				<p class="text-[#EBCBA6] max-w-full mb-12">
+					Join the core Respawnify team and help game studios grow communities, launch campaigns, and build
+					game brands.
+				</p>
+
+				<div class="grid lg:grid-cols-2 gap-14">
+
+					<!-- LEFT -->
+					<div class="space-y-10">
+
+						<article class="rounded-sm border border-[#7f6a40] bg-[#040404] p-8">
+							<h3 class="text-lg font-bold text-[#EBCBA6]">Marketing Manager</h3>
+							<p class="mt-3 text-[#B7AA7F]">
+								Lead strategic marketing campaigns for game studios, manage launch plans, and coordinate
+								influencer and media activations.
+							</p>
+						</article>
+
+						<article class="rounded-sm border border-[#7f6a40] bg-[#040404] p-8">
+							<h3 class="text-lg font-bold text-[#EBCBA6]">Community Manager</h3>
+							<p class="mt-3 text-[#B7AA7F]">
+								Build and nurture player communities across Discord, Steam, Reddit, and other platforms.
+							</p>
+						</article>
+
+						<article class="rounded-sm border border-[#7f6a40] bg-[#040404] p-8">
+							<h3 class="text-lg font-bold text-[#EBCBA6]">Social Media Manager</h3>
+							<p class="mt-3 text-[#B7AA7F]">
+								Plan and execute social content calendars and run campaigns that amplify game
+								visibility.
+							</p>
+						</article>
+
+						<article class="rounded-sm border border-[#7f6a40] bg-[#040404] p-8">
+							<h3 class="text-lg font-bold text-[#EBCBA6]">Creative Artist</h3>
+							<p class="mt-3 text-[#B7AA7F]">
+								Design marketing visuals, social assets, and merchandise graphics.
+							</p>
+						</article>
+
+					</div>
+
+					<!-- FORM -->
+					<div class="rounded-sm bg-[#040404] p-10">
+						
+<div class="wpcf7 no-js" id="wpcf7-f16-o1" lang="en-US" dir="ltr" data-wpcf7-id="16">
+<div class="screen-reader-response"><p role="status" aria-live="polite" aria-atomic="true"></p> <ul></ul></div>
+<form action="#" method="post" class="wpcf7-form init" aria-label="Contact form" novalidate="novalidate" data-status="init">
+
+<div class="grid grid-cols-2 gap-6">
+	<div class="respawnify-field">
+		<p><span class="wpcf7-form-control-wrap" data-name="first-name"><input size="40" maxlength="400" class="wpcf7-form-control wpcf7-text wpcf7-validates-as-required" aria-required="true" aria-invalid="false" placeholder="First Name" value="" type="text" name="first-name" /></span>
+		</p>
+	</div>
+	<div class="respawnify-field">
+		<p><span class="wpcf7-form-control-wrap" data-name="last-name"><input size="40" maxlength="400" class="wpcf7-form-control wpcf7-text wpcf7-validates-as-required" aria-required="true" aria-invalid="false" placeholder="Last Name" value="" type="text" name="last-name" /></span>
+		</p>
+	</div>
+</div>
+<div class="respawnify-field">
+	<p><span class="wpcf7-form-control-wrap" data-name="email"><input size="40" maxlength="400" class="wpcf7-form-control wpcf7-email wpcf7-validates-as-required wpcf7-text wpcf7-validates-as-email" aria-required="true" aria-invalid="false" placeholder="Email" value="" type="email" name="email" /></span>
+	</p>
+</div>
+<div class="respawnify-field">
+	<p><label>Choose your role</label><br />
+<span class="wpcf7-form-control-wrap" data-name="role"><select class="wpcf7-form-control wpcf7-select" aria-invalid="false" name="role"><option value="">Choose your role</option><option value="Marketing Manager">Marketing Manager</option><option value="Community Manager">Community Manager</option><option value="Social Media Manager">Social Media Manager</option><option value="Creative Artist">Creative Artist</option></select></span>
+	</p>
+</div>
+<div class="respawnify-field">
+	<p><label>Resume Link</label><br />
+<span class="wpcf7-form-control-wrap" data-name="resume"><input size="40" maxlength="400" class="wpcf7-form-control wpcf7-url wpcf7-text wpcf7-validates-as-url" aria-invalid="false" placeholder="https://" value="" type="url" name="resume" /></span>
+	</p>
+</div>
+<div class="respawnify-field">
+	<p><label>Portfolio Link</label><br />
+<span class="wpcf7-form-control-wrap" data-name="portfolio"><input size="40" maxlength="400" class="wpcf7-form-control wpcf7-url wpcf7-text wpcf7-validates-as-url" aria-invalid="false" placeholder="https://" value="" type="url" name="portfolio" /></span>
+	</p>
+</div>
+<div class="respawnify-field">
+	<p><label>Message</label><br />
+<span class="wpcf7-form-control-wrap" data-name="message"><textarea cols="40" rows="4" maxlength="2000" class="wpcf7-form-control wpcf7-textarea" aria-invalid="false" placeholder="Tell us more about yourself, your favorite game and why you think you are the next strategic fit to our party. Feel free to link more of your works as you go." name="message"></textarea></span>
+	</p>
+</div>
+<div class="respawnify-submit">
+	<p><input class="wpcf7-form-control wpcf7-submit has-spinner" type="submit" value="Join The Party" />
+	</p>
+</div><div class="wpcf7-response-output" aria-hidden="true"></div>
+</form>
+</div>
+
+					</div>
+
+				</div>
+			</div>
+
+
+
+			<div x-show="tab==='freelance'">
+
+				<h2 class="text-4xl font-bold text-[#EBCBA6] mb-3">
+					Party up with us on projects
+				</h2>
+
+				<p class="text-[#b7aa7f] max-w-full mb-12">
+					Build and nurture player communities across Discord, Steam, Reddit, and other platforms while
+					maintaining healthy and engaged spaces.
+				</p>
+
+				<div class="grid lg:grid-cols-2 gap-14">
+
+					<!-- LEFT -->
+					<div class="space-y-10">
+
+						<article class="rounded-sm border border-[#7f6a40] bg-[#040404] p-8">
+							<h3 class="text-lg font-bold text-[#EBCBA6]">Marketing Strategists</h3>
+							<p class="mt-3 text-[#B7AA7F]">
+								Support campaign planning, launch strategies, and growth initiatives.
+							</p>
+						</article>
+
+						<article class="rounded-sm border border-[#7f6a40] bg-[#040404] p-8">
+							<h3 class="text-lg font-bold text-[#EBCBA6]">Community Managers</h3>
+							<p class="mt-3 text-[#B7AA7F]">
+								Assist with moderation, community engagement, and event coordination.
+							</p>
+						</article>
+
+						<article class="rounded-sm border border-[#7f6a40] bg-[#040404] p-8">
+							<h3 class="text-lg font-bold text-[#EBCBA6]">Social Media Specialists</h3>
+							<p class="mt-3 text-[#B7AA7F]">
+								Help execute content calendars, run campaigns, and manage platform interactions.
+							</p>
+						</article>
+
+						<article class="rounded-sm border border-[#7f6a40] bg-[#040404] p-8">
+							<h3 class="text-lg font-bold text-[#EBCBA6]">Creative Artists</h3>
+							<p class="mt-3 text-[#B7AA7F]">
+								Produce graphics, marketing materials, and merchandise designs.
+							</p>
+						</article>
+
+					</div>
+
+					<!-- FORM -->
+					<div class="rounded-sm bg-[#040404] p-8">
+						
+<div class="wpcf7 no-js" id="wpcf7-f17-o2" lang="en-US" dir="ltr" data-wpcf7-id="17">
+<div class="screen-reader-response"><p role="status" aria-live="polite" aria-atomic="true"></p> <ul></ul></div>
+<form action="#" method="post" class="wpcf7-form init" aria-label="Contact form" novalidate="novalidate" data-status="init">
+
+<div class="grid grid-cols-2 gap-6">
+	<div class="respawnify-field">
+		<p><span class="wpcf7-form-control-wrap" data-name="first-name"><input size="40" maxlength="400" class="wpcf7-form-control wpcf7-text wpcf7-validates-as-required" aria-required="true" aria-invalid="false" placeholder="First Name" value="" type="text" name="first-name" /></span>
+		</p>
+	</div>
+	<div class="respawnify-field">
+		<p><span class="wpcf7-form-control-wrap" data-name="last-name"><input size="40" maxlength="400" class="wpcf7-form-control wpcf7-text wpcf7-validates-as-required" aria-required="true" aria-invalid="false" placeholder="Last Name" value="" type="text" name="last-name" /></span>
+		</p>
+	</div>
+</div>
+<div class="respawnify-field">
+	<p><span class="wpcf7-form-control-wrap" data-name="email"><input size="40" maxlength="400" class="wpcf7-form-control wpcf7-email wpcf7-validates-as-required wpcf7-text wpcf7-validates-as-email" aria-required="true" aria-invalid="false" placeholder="Email" value="" type="email" name="email" /></span>
+	</p>
+</div>
+<div class="respawnify-field">
+	<p><label>Choose your role</label><br />
+<span class="wpcf7-form-control-wrap" data-name="role"><select class="wpcf7-form-control wpcf7-select" aria-invalid="false" name="role"><option value="">Choose your role</option><option value="Marketing Strategist">Marketing Strategist</option><option value="Community Manager">Community Manager</option><option value="Social Media Specialist">Social Media Specialist</option><option value="Creative Artist">Creative Artist</option></select></span>
+	</p>
+</div>
+<div class="respawnify-field">
+	<p><label>Resume Link</label><br />
+<span class="wpcf7-form-control-wrap" data-name="resume"><input size="40" maxlength="400" class="wpcf7-form-control wpcf7-url wpcf7-text wpcf7-validates-as-url" aria-invalid="false" placeholder="https://" value="" type="url" name="resume" /></span>
+	</p>
+</div>
+<div class="respawnify-field">
+	<p><label>Portfolio Link</label><br />
+<span class="wpcf7-form-control-wrap" data-name="portfolio"><input size="40" maxlength="400" class="wpcf7-form-control wpcf7-url wpcf7-text wpcf7-validates-as-url" aria-invalid="false" placeholder="https://" value="" type="url" name="portfolio" /></span>
+	</p>
+</div>
+<div class="respawnify-field">
+	<p><label>Message</label><br />
+<span class="wpcf7-form-control-wrap" data-name="message"><textarea cols="40" rows="4" maxlength="2000" class="wpcf7-form-control wpcf7-textarea" aria-invalid="false" placeholder="Tell us more about yourself, your favorite game and why you think you are the next strategic fit to our party. Feel free to link more of your works as you go." name="message"></textarea></span>
+	</p>
+</div>
+<div class="respawnify-submit">
+	<p><input class="wpcf7-form-control wpcf7-submit has-spinner" type="submit" value="Join The Party" />
+	</p>
+</div><div class="wpcf7-response-output" aria-hidden="true"></div>
+</form>
+</div>
+					</div>
+
+				</div>
+
+			</div>
+
+		</div>
+	</section>
+	
+</main>
+<script defer src="https://unpkg.com/alpinejs@3.x.x/dist/cdn.min.js"></script>
+
+<footer id="contact" class="bg-[#000000] px-6 py-24 md:px-8">
+	<div class="mx-auto grid max-w-[1240px] gap-20 lg:grid-cols-2">
+		<!-- Column 1 -->
+		<div class="flex flex-col">
+			<div class="mb-10">
+				<a href="index.html">
+					<img class="block h-[110px] w-auto md:h-[110px]" src="assets/images/logo-footer.png"
+						alt="Respawnify" />
+				</a>
+			</div>
+			<p class="text-[19px] leading-[1.5] text-[#FAFAFA] md:text-[19px]">
+				Respawnify combines community-driven marketing with real-world brand experiences.
+			</p>
+
+			<div class="mt-auto pt-24">
+				<p class="text-[16px] text-[#B7AA7F]">
+					&copy;
+					2026 Respawnify. All rights reserved.
+				</p>
+			</div>
+		</div>
+
+		<!-- Column 2 (Contact Form) -->
+		<div>
+			<h2 class="mb-12 text-[32px] font-bold leading-[1.2] text-[#FAFAFA] md:text-[42px]">
+				Share a bit about your team and we'll get back to you.
+			</h2>
+
+			<div class="respawnify-contact-form text-[#CACACA]">
+				
+<div class="wpcf7 no-js" id="wpcf7-f10-o3" lang="en-US" dir="ltr" data-wpcf7-id="10">
+<div class="screen-reader-response"><p role="status" aria-live="polite" aria-atomic="true"></p> <ul></ul></div>
+<form action="#" method="post" class="wpcf7-form init" aria-label="Contact form" novalidate="novalidate" data-status="init">
+
+<div class="respawnify-field">
+	<p><label>Name</label><br />
+<span class="wpcf7-form-control-wrap" data-name="your-name"><input size="40" maxlength="400" class="wpcf7-form-control wpcf7-text wpcf7-validates-as-required" aria-required="true" aria-invalid="false" value="" type="text" name="your-name" /></span>
+	</p>
+</div>
+<div class="respawnify-field">
+	<p><label>Email</label><br />
+<span class="wpcf7-form-control-wrap" data-name="your-email"><input size="40" maxlength="400" class="wpcf7-form-control wpcf7-email wpcf7-validates-as-required wpcf7-text wpcf7-validates-as-email" aria-required="true" aria-invalid="false" value="" type="email" name="your-email" /></span>
+	</p>
+</div>
+<div class="respawnify-field">
+	<p><label>Mobile Number (Optional)</label><br />
+<span class="wpcf7-form-control-wrap" data-name="your-phone"><input size="40" maxlength="400" class="wpcf7-form-control wpcf7-tel wpcf7-text wpcf7-validates-as-tel" aria-invalid="false" value="" type="tel" name="your-phone" /></span>
+	</p>
+</div>
+<div class="respawnify-field">
+	<p><label>Tell us about your team</label><br />
+<span class="wpcf7-form-control-wrap" data-name="your-message"><textarea cols="40" rows="3" maxlength="2000" class="wpcf7-form-control wpcf7-textarea" aria-invalid="false" name="your-message"></textarea></span>
+	</p>
+</div>
+<p><input class="wpcf7-form-control wpcf7-submit has-spinner" type="submit" value="SEND" />
+</p><div class="wpcf7-response-output" aria-hidden="true"></div>
+</form>
+</div>
+			</div>
+		</div>
+	</div>
+</footer>
+<script defer src="https://unpkg.com/alpinejs@3.x.x/dist/cdn.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+<script src="assets/js/main.js"></script>
+<script>
+/* Static UI demo: forms are shown but never submitted. */
+document.querySelectorAll('form.wpcf7-form').forEach(function (form) {
+  form.addEventListener('submit', function (e) {
+    e.preventDefault();
+    var out = form.querySelector('.wpcf7-response-output');
+    if (out) {
+      out.textContent = 'This is a static UI demo. Form submissions are disabled.';
+      out.removeAttribute('aria-hidden');
+      out.style.display = 'block';
+    }
+  });
+});
+</script>
+<a id="demo-badge" href="/#work" style="position:fixed;left:16px;bottom:16px;z-index:9999;padding:8px 14px;border-radius:9999px;background:rgba(5,5,7,.85);border:1px solid rgba(236,227,211,.25);color:#ece3d3;font:500 13px/1.2 system-ui,sans-serif;text-decoration:none;backdrop-filter:blur(6px)">UI demo &middot; Back to portfolio</a>
+<script>if (window.self !== window.top || new URLSearchParams(location.search).has('embed')) document.getElementById('demo-badge').remove();</script>
+</body>
+
+</html>
