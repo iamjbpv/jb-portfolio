@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 57.436 45.479">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: #2093d1;
+      }
+
+      .cls-2, .cls-3 {
+        fill: none;
+      }
+
+      .cls-2 {
+        stroke: #2093d1;
+      }
+
+      .cls-2, .cls-3, .cls-4 {
+        stroke-linecap: round;
+        stroke-linejoin: round;
+        stroke-miterlimit: 10;
+        stroke-width: 0.75px;
+      }
+
+      .cls-3, .cls-4 {
+        stroke: #424243;
+      }
+
+      .cls-4 {
+        fill: #fff;
+      }
+    </style>
+  </defs>
+  <g id="Group_84" data-name="Group 84" transform="translate(0.38 0.375)">
+    <g id="Group_80" data-name="Group 80" transform="translate(12.504 20.874)">
+      <path id="Path_128" data-name="Path 128" class="cls-1" d="M21.83,130.9H11.493c-5.169,0-3.578,7.753-3.578,7.753H25.409S27,130.9,21.83,130.9Z" transform="translate(-7.684 -121.755)"/>
+      <circle id="Ellipse_31" data-name="Ellipse 31" class="cls-1" cx="3.976" cy="3.976" r="3.976" transform="translate(5.002)"/>
+    </g>
+    <g id="Group_82" data-name="Group 82" transform="translate(0 8.548)">
+      <g id="Group_81" data-name="Group 81">
+        <path id="Path_129" data-name="Path 129" class="cls-2" d="M25.024,135v2.187a.855.855,0,0,1-.8.8H13.3a.855.855,0,0,1-.8-.8V135" transform="translate(9.578 -105.38)"/>
+        <path id="Path_130" data-name="Path 130" class="cls-3" d="M15.6,134.7" transform="translate(12.641 -105.676)"/>
+        <path id="Path_131" data-name="Path 131" class="cls-3" d="M29.635,141.857H52.5a5.319,5.319,0,0,0,5.566-4.771c.2-2.187-2.187-2.386-2.187-2.386H3.593s-2.386.4-2.187,2.386a5.319,5.319,0,0,0,5.566,4.771Z" transform="translate(-1.394 -105.676)"/>
+        <path id="Path_132" data-name="Path 132" class="cls-3" d="M48.93,149.124V123.48a3.351,3.351,0,0,0-3.38-3.38H7.78a3.351,3.351,0,0,0-3.38,3.38v25.645" transform="translate(1.576 -120.1)"/>
+      </g>
+    </g>
+    <g id="Group_83" data-name="Group 83" transform="translate(27.843)">
+      <path id="Path_133" data-name="Path 133" class="cls-4" d="M15.4,116.993V131.7a.939.939,0,0,0,.994.994h3.578a.939.939,0,0,1,.994.994v2.982a1.071,1.071,0,0,0,1.789.8l4.572-4.572a1.033,1.033,0,0,1,.8-.4H39.852a.939.939,0,0,0,.994-.994V116.794a.939.939,0,0,0-.994-.994H16.593A1.283,1.283,0,0,0,15.4,116.993Z" transform="translate(-15.4 -115.8)"/>
+      <line id="Line_34" data-name="Line 34" class="cls-2" x2="3.976" transform="translate(5.367 6.361)"/>
+      <line id="Line_35" data-name="Line 35" class="cls-2" x2="8.349" transform="translate(12.723 6.361)"/>
+      <line id="Line_36" data-name="Line 36" class="cls-2" x1="4.175" transform="translate(16.898 10.536)"/>
+      <line id="Line_37" data-name="Line 37" class="cls-2" x1="8.349" transform="translate(5.367 10.536)"/>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 52.039 44.29">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: #2093d1;
+      }
+
+      .cls-2, .cls-3 {
+        fill: none;
+        stroke-linecap: round;
+        stroke-linejoin: round;
+        stroke-miterlimit: 10;
+        stroke-width: 0.75px;
+      }
+
+      .cls-2 {
+        stroke: #2093d1;
+      }
+
+      .cls-3 {
+        stroke: #424243;
+      }
+    </style>
+  </defs>
+  <g id="Group_72" data-name="Group 72" transform="translate(0.375 0.378)">
+    <path id="Path_110" data-name="Path 110" class="cls-1" d="M14.306,52.8H8.74c-2.783,0-1.988,4.175-1.988,4.175H16.1C16.294,56.776,17.09,52.8,14.306,52.8Z" transform="translate(2.591 -23.178)"/>
+    <circle id="Ellipse_19" data-name="Ellipse 19" class="cls-1" cx="2.187" cy="2.187" r="2.187" transform="translate(11.928 24.652)"/>
+    <line id="Line_25" data-name="Line 25" class="cls-2" x2="16.301" transform="translate(28.428 21.869)"/>
+    <line id="Line_26" data-name="Line 26" class="cls-2" x2="16.301" transform="translate(28.428 28.827)"/>
+    <line id="Line_27" data-name="Line 27" class="cls-2" x2="16.301" transform="translate(28.428 35.784)"/>
+    <rect id="Rectangle_1" data-name="Rectangle 1" class="cls-3" width="14.313" height="14.313" transform="translate(6.958 21.869)"/>
+    <path id="Path_111" data-name="Path 111" class="cls-3" d="M15.717,41.9H3.193A1.283,1.283,0,0,0,2,43.093v33.2a1.283,1.283,0,0,0,1.193,1.193H27.645" transform="translate(-2 -33.947)"/>
+    <path id="Path_112" data-name="Path 112" class="cls-3" d="M19.148,40.1H27.3a.855.855,0,0,1,.8.8V50.04a.939.939,0,0,1-.994.994H25.907a.939.939,0,0,1-.994-.994,5.159,5.159,0,0,0-5.566-4.771,5.159,5.159,0,0,0-5.566,4.771.939.939,0,0,1-.994.994H11.594a.939.939,0,0,1-.994-.994V40.9a.855.855,0,0,1,.8-.8Z" transform="translate(6.496 -35.725)"/>
+    <path id="Path_113" data-name="Path 113" class="cls-3" d="M21.447,42.274A4.126,4.126,0,0,0,17.073,37.9,4.126,4.126,0,0,0,12.7,42.274" transform="translate(8.571 -37.899)"/>
+    <path id="Path_114" data-name="Path 114" class="cls-3" d="M26.828,41.9H39.352a1.283,1.283,0,0,1,1.193,1.193v33.2a1.283,1.283,0,0,1-1.193,1.193H14.9" transform="translate(10.745 -33.947)"/>
+  </g>
+</svg>

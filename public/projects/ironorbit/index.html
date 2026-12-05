@@ -1,0 +1,869 @@
+<!doctype html>
+<html lang="en">
+  <head>
+<script src="demo-shim.js"></script>
+    <!-- Required meta tags -->
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+    <link rel="apple-touch-icon" sizes="57x57" href="./favicon/apple-icon-57x57.png">
+    <link rel="apple-touch-icon" sizes="60x60" href="./favicon/apple-icon-60x60.png">
+    <link rel="apple-touch-icon" sizes="72x72" href="./favicon/apple-icon-72x72.png">
+    <link rel="apple-touch-icon" sizes="76x76" href="./favicon/apple-icon-76x76.png">
+    <link rel="apple-touch-icon" sizes="114x114" href="./favicon/apple-icon-114x114.png">
+    <link rel="apple-touch-icon" sizes="120x120" href="./favicon/apple-icon-120x120.png">
+    <link rel="apple-touch-icon" sizes="144x144" href="./favicon/apple-icon-144x144.png">
+    <link rel="apple-touch-icon" sizes="152x152" href="./favicon/apple-icon-152x152.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="./favicon/apple-icon-180x180.png">
+    <link rel="icon" type="image/png" sizes="192x192"  href="./favicon/android-icon-192x192.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="./favicon/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="96x96" href="./favicon/favicon-96x96.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="./favicon/favicon-16x16.png">
+    <link rel="manifest" href="./favicon/manifest.json">
+    <meta name="msapplication-TileColor" content="#ffffff">
+    <meta name="msapplication-TileImage" content="./favicon/ms-icon-144x144.png">
+    <meta name="theme-color" content="#ffffff">
+
+    <!-- Style CSS -->
+    <link rel="stylesheet" href="./css/style.min.css">
+    <link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.3.1/css/all.css" integrity="sha384-mzrmE5qonljUremFsqc01SB46JvROS7bZs3IO2EmfFsd15uHvIt+Y8vEf7N7fWAU" crossorigin="anonymous">
+    <title>IronOrbit</title>
+    <style>
+        .grecaptcha-badge {
+            width: 70px !important;
+            overflow: hidden !important;
+            transition: all 0.3s ease !important;
+            left: 4px !important;
+            display:none;
+        }
+
+        .grecaptcha-badge:hover {
+            width: 256px !important;
+        }
+    </style>
+
+    
+    
+    
+  </head>
+  <body>
+
+    <section>
+        <div class="container-fluid nav-extra">
+            <div class="container">
+                <div class="d-flex justify-content-end">
+                    <div class="nav-item-extra">
+                        <p>CALL US: 888-753-5060</p>
+                    </div>
+                    <div class="nav-item-extra">
+                        <a href="https://my.onthenetoffice.com/">LOG IN </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <nav class="navbar fixed-top-extra navbar-expand-lg bg-responsive navbar-black">
+            <div id='captcha'></div>
+            <div class="container">
+                    <!-- large screen -->
+                    <a class="navbar-brand d-none d-lg-block" href="#">
+                        <img class="navbar-image" src="./images/navbar/io-header-logo-white.svg">
+                    </a>
+                    <!-- small screen -->
+                    <button class="d-lg-none mobile-logo nav-sm-info">
+                        <span class="custom-menu" data-toggle="collapse" data-target="#navbarMenu"><img src="./images/headerbanner/io-custom-menu.svg" /> </span>
+                        <!-- <div class="custom-dropdown collapse hide" id="navbarMenu">
+                            <ul class="navbar-nav custom-dropdown-content text-left">
+                                <li class="custom-nav-item">
+                                    <img class="link-icons" src="./images/navbar/io-about-meno.svg" /><a href="#" class="custom-link">ABOUT
+                                    </a>
+                                </li>
+                                <li class="custom-nav-item">
+                                    <img class="link-icons" src="./images/navbar/io-solution-menu.svg" /><a href="#" class="custom-link">SOLUTIONS
+                                    </a>
+                                </li>
+                                <li class="custom-nav-item">
+                                    <img class="link-icons" src="./images/navbar/io-hosted-desktop-menu.svg" /><a href="#" class="custom-link">HOSTED DESKTOP</a>
+                                </li>
+                                <li class="custom-nav-item">
+                                    <img class="link-icons" src="./images/navbar/io-support-menu.svg" /><a href="#" class="custom-link">SUPPORT</a>
+                                </li>
+                                <li class="custom-nav-item">
+                                    <img class="link-icons" src="./images/navbar/io-contact-use-menu.svg" /><a href="#" class="custom-link">CONTACT US</a>
+                                </li>
+                            </ul>
+                        </div> -->
+                    </button>
+                    
+                    <a class="navbar-brand d-lg-none mobile-nav-brand nav-sm-info" href="#">
+                        <img class="navbar-image" src="./images/navbar/io-header-logo-white.svg">
+                    </a>
+
+                    <div class="collapse navbar-collapse justify-content-end" id="navbarMenu">
+                        <ul class="navbar-nav nav-sm-info-links">
+                            <li class="nav-item dropdown">
+                                <a class="navbar-nav nav-link d-none d-lg-block" href="#" id="navbarDropdown" role="button" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+                                    ABOUT
+                                </a>
+                                <div class="nav-link custom-nav-item d-lg-none" id="navbarDropdown" role="button" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+                                    <img class="link-icons" src="./images/navbar/io-about-meno.svg" /><a href="#" class="custom-link">ABOUT
+                                    </a>
+                                </div>
+                                <div class="dropdown-menu" aria-labelledby="navbarDropdown">
+                                    <div style="width:100%;"><div class="angleup"></div></div>
+                                    <ul class="" role="menu">
+                                        <li><a href="./about_us.html">Why Iron Orbit</a></li>
+                                        <li><a href="http://ironorbit.com/blog">Learning Center</a></li>
+                                        <li><a href="./global_datacenters.html">Our Data Centers</a></li>
+                                        <li><a href="./iron_orbit_technology.html">Technology Partners</a></li>
+                                        <li><a href="./iron_orbit_reviews.html">Customer Stories</a></li>
+                                        <li><a href="./iron_standard.html">Corporate Values</a></li>
+                                        <li><a href="./orbital_approach.html">Our Approach</a></li>
+                                    </ul>
+                                </div>
+                            </li>
+                            <li class="nav-item dropdown">
+                                <a class="navbar-nav nav-link d-none d-lg-block" href="#" id="navbarDropdown" role="button" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+                                    SOLUTIONS
+                                </a>
+                                <div class="nav-link custom-nav-item d-lg-none" id="navbarDropdown" role="button" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+                                    <img class="link-icons" src="./images/navbar/io-solution-menu.svg" /><a href="#" class="custom-link">SOLUTIONS
+                                    </a>
+                                </div>
+                                <div class="dropdown-menu" aria-labelledby="navbarDropdown">
+                                    <div style="width:100%;"><div class="angleup"></div></div>
+                                    <div class="angleup"></div>
+                                    <ul class="" role="menu">
+                                        <li><a href="./orbital_atomics.html">3-D Modeling &amp; GPU</a></li>
+                                        <li><a href="./regulatory_compliance.html">PCI &amp; HIPAA Compliance</a></li>
+                                        <!-- <li><a href="./orbital_atomics.html">2-Factor Authentication</a></li>                                 -->
+                                        <li><a href="./application_hosting.html">Application Hosting </a></li>
+                                        <li><a href="./desktop_as_a_service-daas.html">Desktop as a Service (DaaS)</a></li>
+                                        <li><a href="./managed_server_iaas.html">Managed &amp; Dedicated Hosting </a></li>
+                                        <!-- <li><a href="./outsourced_IT_services.html">Outsourced IT</a></li> -->
+                                        <li><a href="./microsoft-office-365.html">Microsoft Office 365</a></li>
+                                    </ul>
+                                </div>
+                            </li>
+                            <li class="nav-item dropdown">
+                                <a class="navbar-nav nav-link d-none d-lg-block" href="#" id="navbarDropdown" role="button" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+                                    HOSTED DESKTOP
+                                </a>
+                                <div class="nav-link custom-nav-item d-lg-none" id="navbarDropdown" role="button" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+                                    <img class="link-icons" src="./images/navbar/io-hosted-desktop-menu.svg" /><a href="#" class="custom-link">HOSTED DESKTOP
+                                    </a>
+                                </div>
+                                <div class="dropdown-menu" aria-labelledby="navbarDropdown">
+                                    <div style="width:100%;"><div class="angleup"></div></div>
+                                    <div class="angleup"></div>
+                                    <ul class="" role="menu">                             
+                                        <li><a href="./hosted_desktop.html">Hosted Desktop</a></li>
+                                        <li><a href="./orbital_atomics.html">Performance</a></li>
+                                        <li><a href="./iron_orbit_security.html">Multi-Layer Security</a></li>
+                                        <li><a href="./backup_disaster_recovery.html">Disaster Recovery</a></li>    
+                                        <li><a href="./orbital_portal.html">Self-Service Portal</a></li>
+                                    </ul>
+                                </div>
+                            </li>
+                            <li class="nav-item dropdown">
+                                <a class="navbar-nav nav-link d-none d-lg-block" href="#" id="navbarDropdown" role="button" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+                                    SUPPORT
+                                </a>
+                                <div class="nav-link custom-nav-item d-lg-none" id="navbarDropdown" role="button" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+                                    <img class="link-icons" src="./images/navbar/io-support-menu.svg" /><a href="#" class="custom-link">SUPPORT
+                                    </a>
+                                </div>
+                                <div class="dropdown-menu" aria-labelledby="navbarDropdown">
+                                    <div style="width:100%;"><div class="angleup"></div></div>
+                                    <div class="angleup"></div>
+                                    <ul class="" role="menu">                 
+                                        <li><a href="./on_demand_support.html">24/7 Helpdesk</a></li>
+                                        <li><a href="./migration_support.html">Cloud Migration</a></li>
+                                        <li><a href="./on_premise_support.html">On Premise Support</a></li>
+                                    </ul>
+                                </div>
+                            </li>
+                            <li class="nav-item dropdown">
+                                <a class="navbar-nav nav-link d-none d-lg-block" href="#" id="navbarDropdown" role="button" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+                                    CONTACT US
+                                </a>
+                                <div class="nav-link custom-nav-item d-lg-none" id="navbarDropdown" role="button" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+                                    <img class="link-icons" src="./images/navbar/io-contact-use-menu.svg" /><a href="#" class="custom-link">CONTACT US
+                                    </a>
+                                </div>
+                                <div class="dropdown-menu" aria-labelledby="navbarDropdown">
+                                    <div style="width:100%;"><div class="angleup"></div></div>
+                                    <div class="angleup"></div>
+                                    <ul class="" role="menu">                 
+                                        <li><a href="./contact_us.html">Contact Us</a></li>
+                                        <li><a href="./partner_opportunities.html">Partners</a></li>
+                                        <li><a href="./career_opportunities.html">Careers</a></li>       
+                                    </ul>
+                                </div>
+                            </li>
+                        </ul>
+                    </div>
+            </div>
+        </nav>
+    </section>
+
+    <section class="banner-header">
+        <div class="block-padding-banner">
+            <div class="container">
+                <div class="row">
+                    <div class="rocket"></div>
+                    <div class="col-sm-12 col-md-7 col-lg-7">
+                        <p class="text-head mb-2">READY TO<br> SKYROCKET<br>YOUR BUSINESS?</p>
+                        <p class="text-desc">Your solution rests beyond the cloud. Take your business into the next evolution of cloud computing. Launch your IT into orbit.</p>
+                    </div>
+                    <div class="col-md-6 col-lg-3 offset-lg-2 d-none d-lg-block">
+                        <p class="text-desc-2">Grab your FREE GUIDE: <br><span>15-Step Security Audit Kit</span> Secure your business in 2019!</p>
+                        <form class="form-copy subscription pt-2">
+                            <p class="text-left"><span></span></p>
+                            <input type="text" name="email_address" class="form-control" placeholder="Email Address"/> 
+                            <button type="submit" class="btn btn-cyan-1 w-100 mt-4 text-left">I want my copy!</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="large-cloud"></div>
+    </section>
+    
+    <section class="content-one">
+        <div class="block-padding">
+            <div class="container">
+                <div class="row mt-4">
+                    <div class="col-sm-12 col-md-8 col-lg-6 offset-md-2 offset-lg-3">
+                        <p class="text-title text-center">Our Technology Partners</p>
+                    </div>
+                    <div class="col-sm-12 col-md-12 col-lg-12">
+                        <div class="foot-trademark text-center">
+                            <img class="trademark-logo" src="./images/contentone/io-cox-logo.svg" />
+                            <img class="trademark-logo" src="./images/contentone/io-apple-logo.svg" />
+                            <img class="trademark-logo" src="./images/contentone/io-cisco-logo.svg" />
+                            <img class="trademark-logo" src="./images/contentone/io-vmware-logo.svg" />
+                            <img class="trademark-logo" src="./images/contentone/io-microsoft-logo.svg" />
+                            <img class="trademark-logo" src="./images/contentone/io-citrix-logo.svg" />
+                            <img class="trademark-logo" src="./images/contentone/io-at&t-logo.svg" />
+                            <img class="trademark-logo" src="./images/contentone/io-comcast-logo.svg" />
+                            <img class="trademark-logo" src="./images/contentone/io-ibm.svg" />
+                        </div>
+                    </div>
+                </div>
+                <div class="row grab-content text-center justify-content-md-center d-lg-none">
+                    <img class="free-guide" src="./images/contentone/io-free-guide.svg" />
+                    <p class="text-title-2">
+                        <b>Grab your</b> FREE GUIDE <b>15-Step Security Audit Kit Secure your business in 2019!</b>
+                    </p>
+                    <form class="form-copy-2 subscription2">
+                        <p id="email_message" class="text-center" style="display:none;"></p>
+                        <input type="text" name="email_address" class="form-control" placeholder="Email Address"/> 
+                        <button type="submit" class="btn btn-cyan-1 w-100 mt-4 text-left">I want my copy!</button>
+                    </form>
+                </div>
+                <div class="row deploy-content">
+                    <div class="col-sm-12 col-md-12 col-lg-6 offset-lg-1">
+                        <div class="row">
+                            <div class="col-sm-12 col-md-8 col-lg-8">
+                                <p class="text-head">
+                                    DEPLOY AND SCALE EFFORTLESSLY
+                                </p>
+                            </div>
+                            <div class="col-lg-12">
+                                <p class="text-desc">
+                                    You've got more important items to worry about. We will migrate your current IT to a faster and more secure cloud infrastructure with zero downtime. You won't even know we're there.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-12 col-lg-4 text-center">
+                        <img class="deploy-box" src="./images/contentone/io-deploy-img.svg" />
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="content-two">
+        <div class="block-padding">
+            <div class="container">
+                <div class="text-center">
+                    <div class="d-flex justify-content-center">
+                        <!-- <img class="checklist-img d-none d-lg-block" src="./images/contenttwo/io-checklist.svg" /> -->
+                    </div>
+                    
+                    <!-- <img class="checklist-img-mobile d-lg-none" src="./images/contenttwo/io-checklist.svg" /> -->
+                    <div class="row ">
+                        <div class="col-lg-10 offset-lg-1 d-none d-lg-block">
+                            <p class="text-head">
+                                YOUR FULL END-TO-END IT SOLUTION FOR ONE LOW MONTHLY FEE
+                            </p>
+                        </div>
+                        <div class="col-md-12 d-lg-none">
+                            <p class="text-head">
+                                YOUR FULL END-TO-END<br> IT SOLUTION<br> FOR ONE LOW<br> MONTHLY FEE
+                            </p>
+                        </div>
+                    </div>
+                    <div class="row align-items-center mt-5">
+                        <div class="col-lg-3 d-none d-lg-block features-trigger" id="backup">
+                            <img class="features-buttons" src="./images/contenttwo/io-backup.svg" />
+                            <p class="features-desc">
+                                Worry-Proof<br> Backups
+                            </p>
+                        </div>
+                        <div class="col-lg-3 d-none d-lg-block features-trigger" id="scale">
+                            <img class="features-buttons" src="./images/contenttwo/io-scale.svg" />
+                            <p class="features-desc">
+                                Easily Scale<br> with Clarity
+                            </p>
+                        </div>
+                        <div class="col-lg-3 d-none d-lg-block features-trigger" id="support">
+                            <img class="features-buttons" src="./images/contenttwo/io-support.svg" />
+                            <p class="features-desc">
+                                Your Best Support<br> Friends
+                            </p>
+                        </div>
+                        <div class="col-lg-3 d-none d-lg-block features-trigger" id="security">
+                            <img class="features-buttons" src="./images/contenttwo/io-security.svg" />
+                            <p class="features-desc">
+                                We Fight<br> Back
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="features-container">
+                        <div class="features-detail" id="event-backup" style="display:;">
+                            <div class="row align-items-center text-center">
+                                <div class="col-lg-12">
+                                    <div class="features-image-backup"></div>
+                                </div>
+                            </div>
+                            <div class="row align-items-center mt-2 text-center">
+                                <div class="col-lg-4 offset-lg-4">
+                                    <p class="text-desc mt-3">
+                                        Whether you're hit with a hurricane or simply spilled coffee on your laptop, your data is always protected.
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="features-detail" id="event-scale" style="display:none;">
+                            <div class="row align-items-center text-center">
+                                <div class="col-lg-12">
+                                    <div class="features-image-scale"></div>
+                                </div>
+                            </div>
+                            <div class="row align-items-center mt-2 text-center">
+                                <div class="col-lg-4 offset-lg-4">
+                                    <p class="text-desc mt-3">
+                                        You're crushing your business and need to grow fast. We help you scale and keep the pricing upfront and clear so you're not worrying about it. We'll support you all the way.
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="features-detail" id="event-support" style="display:none;">
+                            <div class="row align-items-center text-center">
+                                <div class="col-lg-12">
+                                    <div class="features-image-support"></div>
+                                </div>
+                            </div>
+                            <div class="row align-items-center mt-2 text-center">
+                                <div class="col-lg-4 offset-lg-4">
+                                    <p class="text-desc mt-3">
+                                        When you're in need,we are always available. Call us 24/7 and we'll get it resolved. Forget your flowers for your anniversary? We'll solve that too. No question is off-limits.
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="features-detail" id="event-security" style="display:none;">
+                            <div class="row align-items-center text-center">
+                                <div class="col-lg-12">
+                                    <div class="features-image-security"></div>
+                                </div>
+                            </div>
+                            <div class="row align-items-center mt-2 text-center">
+                                <div class="col-lg-4 offset-lg-4">
+                                    <p class="text-desc mt-3">
+                                        If hackers try to steal your data, rest assured that we're one step ahead of them protecting you from harm.
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="mobile-layout d-lg-none">
+            <div class="block-padding-sides">
+                <div class="container">
+                    <div class="mobile-feature-detail-backup">
+                        <p class="floating-button-desc-left">
+                            Worry-Proof<br> Backups
+                        </p>
+                        <p class="text-left floating-desc-left">
+                            Whether you're hit with a hurricane or simply spilled coffee on your laptop, your data is always protected.
+                        </p>
+                    </div>
+                </div>
+            </div>
+            <div class="brokenline"></div>
+            <div class="block-padding-sides">
+                <div class="container">
+                    <div class="mobile-feature-detail-scale">
+                        <p class="floating-button-desc-right text-right">
+                            Easily Scale<br> with Clarity
+                        </p>
+                        <p class="text-right floating-desc-right">
+                            You're crushing your business and need to grow fast. We help you scale and keep the pricing upfront and clear so you're not worrying about it. We'll support you all the way.
+                        </p>
+                    </div>
+                </div>
+            </div>
+            <div class="brokenline"></div>
+            <div class="block-padding-sides">
+                <div class="container">
+                    <div class="mobile-feature-detail-support">
+                        <p class="floating-button-desc-left">
+                            Your Best <br>Support Friends
+                        </p>
+                        <p class="text-left floating-desc-left">
+                            When you're in need,we are always available. Call us 24/7 and we'll get it resolved. Forget your flowers for your anniversary? We'll solve that too. No question is off-limits.
+                        </p>
+                    </div>
+                </div>
+            </div>
+            <div class="brokenline"></div>
+            <div class="block-padding-sides">
+                <div class="container">
+                    <div class="text-center">
+                        <div class="mobile-feature-detail-security">
+                            <p class="floating-button-desc-right text-right">
+                                We Fight<br> Back
+                            </p>
+                            <p class="text-right floating-desc-right">
+                                If hackers try to steal your data, rest assured that we're one step ahead of them protecting you from harm.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="content-three">
+        <div class="block-padding">
+            <div class="container">
+                <div class="row align-items-center">
+                    <div class="col-sm-12 col-md-10 offset-md-1 col-lg-10 offset-lg-1">
+                        <p class="text-head text-center">
+                            WE COMPLETE AWS AND AZURE
+                        </p>
+                    </div>
+                    <div class="col-sm-12 col-md-10 offset-md-1 col-lg-8 offset-lg-2">
+                        <p class="text-desc text-center">
+                            Already decided to host with AWS or Azure?
+                            We can help you avoid thousands of hours of migration and management headaches.
+                        </p>
+                    </div>
+                    <div class="col-sm-12 col-md-10 offset-md-1 col-lg-6 offset-lg-3 mt-4">
+                        <p class="text-desc text-center">
+                        <img src="./images/contentthree/io-aws-azure.svg" />
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="content-four">
+        <div class="block-padding">
+            <div class="container">
+                <div class="row align-items-center">
+                    <div class="col-sm-12 col-md-8 offset-md-2 col-lg-10 offset-lg-1">
+                        <p class="text-head text-center">
+                            WANT TO SEE IT IN ACTION?
+                        </p>
+                    </div>
+                    <div class="col-sm-12 col-md-10 offset-md-1 col-lg-8 offset-lg-2">
+                        <p class="text-desc text-center">
+                            Enter your email below to start your <br>
+                            <b>30 DAY FREE TRIAL</b>
+                        </p>
+                    </div>
+                    <div class="col-md-6 offset-md-0 col-lg-3 offset-lg-3 d-none d-md-block d-lg-block">
+                        <img class="trial text-center" style="padding-left: 40px" src="./images/contentfour/io-trial.svg" />
+                    </div>
+                </div>
+                <div class="row align-items-center">
+                    <div class="col-sm-12 col-md-6 offset-md-3 col-lg-4 offset-lg-4">
+                        <form class="form-copy subscription3">
+                            <p id="email_message" class="text-center" style="display:none;"></p>
+                            <input type="text" name="email_address" class="form-control" placeholder="Email Address"/> 
+                            <button type="submit" class="btn btn-cyan-1 w-100 mt-4 text-center">Let's Get Started</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="content-five">
+        <div class="block-padding">
+            <div class="container">
+                <p class="text-head text-center">
+                    Here's what our happy clients are saying
+                </p>
+                <div class="row">
+                    <div class="col-sm-10 col-md-10 offset-md-1 offset-sm-1 col-lg-6 offset-lg-3">
+                        <p class="quote text-center">
+                            &rdquo;
+                        </p>
+                        <div class="regular slider mx-auto text-center">
+                            <div class="slick-card">
+                                <div class="card-mobile">
+                                    <img class="company-logo" src="./images/contentfive/io-special-olympics-hawaii.svg" />
+                                    
+                                    <div class="mobile-sentence">
+                                        <div class="text-desc">
+                                            
+                                            <span>"Our organization took a huge leap of faith,
+                                                moving to the cloud. IronOrbit came highly
+                                                recommended, and has never let us down.
+                                                Moving to the cloud has made our organization
+                                                a lot more productive, and the staff has the
+                                                flexibility to work remotely when needed."
+                                            </span>
+                                            
+                                        </div>
+                                    </div>
+                                    <div class="text-name mt-3">
+                                        Nancy Bottelo
+                                    </div>
+                                    <div class="text-name-desc">
+                                        President & CEO - Special Olympics Hawaii
+                                    </div>
+                                    
+                                </div>
+                            </div>
+                            
+                            <div class="slick-card">
+                                <div class="card-mobile">
+                                    <img class="company-logo" src="./images/contentfive/io-direct-travel.svg" />
+                                    <div class="mobile-sentence">
+                                        <div class="text-desc">
+                                            <span>"Even as we've grown from 200 users to
+                                                    over 2,000, IronOrbit's platform
+                                                    has been able to support us every step of
+                                                    the way. The customizability & scalability of
+                                                    the platform have made it easy for us to add
+                                                    employees & expand."
+                                            </span>
+                                        </div>
+                                    </div>
+                                    <div class="text-name mt-3">
+                                        Christopher DeSimone
+                                    </div>
+                                    <div class="text-name-desc">
+                                        Director of IT Operations - Direct Travel
+                                    </div>
+                                </div>
+                            </div>
+    
+                            <div class="slick-card">
+                                <div class="card-mobile">
+                                    <img class="company-logo" src="./images/contentfive/io-morgan-samuels.svg" />
+                                    <div class="mobile-sentence">
+                                        <div class="text-desc">
+                                            <span>"As an IT director, I love the fact that IronOrbit allows me to focus on the big picture, on strategy & initiatives that can help us grow as a company, while they take care of day-to-day IT operations & maintenance."
+                                            </span>
+                                        </div>
+                                    </div>
+                                    <div class="text-name mt-3">
+                                        T.J Zientek
+                                    </div>
+                                    <div class="text-name-desc">
+                                        Director of IT - Morgan Samuels
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="slick-card">
+                                <div class="card-mobile">
+                                    <img class="company-logo" src="./images/contentfive/io-.pursue-health.svg" />
+                                    <div class="mobile-sentence">
+                                        <div class="text-desc">
+                                            <span>"IronOrbit has been more than just a cloud provider to us - they've been a crucial business partner & a key role-player in our success. They've gone beyond other cloud providers & provided in-depth consulting, services, and support that've helped us take our IT to the next level."
+                                            </span>
+                                        </div>
+                                    </div>
+                                    <div class="text-name mt-3">
+                                        Colin Hart
+                                    </div>
+                                    <div class="text-name-desc">
+                                        Vice President of IT & CIO - Pursue Health
+                                    </div>
+                                </div>
+                            </div>
+
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="large-cloud-1"></div>
+    </section>
+
+    <section class="footer block-padding-footer">
+        <div class="container">
+            <div class="row mt-4 mb-5">
+                <div class="col-sm-12 col-md-8 col-lg-6 offset-md-2 offset-lg-3">
+                    <p class="text-head text-center">Leading Businesses Trust IronOrbit</p>
+                </div>
+                <div class="col-sm-12 col-md-10 offset-md-1 col-lg-12  offset-lg-0">
+                    <div class="foot-trademark text-center">
+                        <img class="trademark-logo" src="./images/footer/io-nu-logo.svg" />
+                        <img class="trademark-logo" src="./images/footer/io-pm-logo.svg" />
+                        <img class="trademark-logo" src="./images/footer/io-ms-logo.svg" />
+                        <img class="trademark-logo" src="./images/footer/io-ucla-logo.svg" />
+                        <img class="trademark-logo" src="./images/footer/io-so-logo.svg" />
+                        <img class="trademark-logo" src="./images/footer/io-ad-logo.svg" />
+                    </div>
+                </div>
+            </div>
+            <div class="row extramargin mb-3">
+                <!-- large screen -->
+                <div class="col-sm-12 col-md-6 col-lg-3 offset-md-4 offset-lg-1 d-none d-lg-block">
+                    <div class="foot-content col-lg-12">
+                        <img class="footer-image" src="./images/footer/io-header-logo-black.svg">
+                        <p class="text-desc">
+                            The world's fastest hosted desktops, servers, applications, and managed IT.
+                        </p>
+                    </div>
+                </div>
+                <!-- end large screen -->
+                <div class="col-sm-12 col-md-6 col-lg-3 offset-md-3 offset-lg-0">
+                    <div class="foot-content">
+                        <p class="list-head">
+                            SERVICES
+                        </p>
+                        <ul>
+                            <li><a href="./hosted_desktop.html">Hosted Desktops</a></li>
+                            <li><a href="./managed_server_iaas.html">Hosted Servers</a></li>
+                            <li><a href="./application_hosting.html">Hosted Applications</a></li>
+                            <li><a href="./backup_disaster_recovery.html">Disaster Recovery</a></li>
+                            <li><a href="./iron_orbit_security.html">Security & Compliance</a></li>
+                            <li><a href="./outsourced_IT_services.html">Managed Services</a></li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="col-sm-12 col-md-6 col-lg-2 offset-md-3 offset-lg-0 col-md-">
+                    <div class="foot-content">
+                        <p class="list-head">
+                            ABOUT US
+                        </p>
+                        <ul>
+                            <li><a href="./about_us.html">Our Company</a></li>
+                            <li><a href="./career_opportunities.html">Careers</a></li>
+                            <li><a href="./blog">Blog</a></li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="col-sm-12 col-md-6 col-lg-2 offset-md-3 offset-lg-0">
+                    <div class="foot-content">
+                        <p class="list-head">
+                            CONTACT
+                        </p>
+                        <p>
+                            5101 E. La Palma Ave.<br>
+                            Suite 200<br>
+                            Anaheim Hills, CA<br>
+                            92807<br>
+                            &nbsp<br>
+                            888-753-5060<br>
+                            info@IronOrbit.com<br>
+                        </p>
+                    </div>
+                </div>
+                <!-- small screen -->
+                <div class="col-sm-12 col-md-6 col-lg-3 offset-md-3 offset-lg-0 d-lg-none">
+                    <div class="foot-content">
+                        <img class="footer-image" src="./images/footer/io-header-logo-black.svg">
+                        <p class="text-desc">
+                            The world's fastest hosted desktops, servers, applications, and managed IT.
+                        </p>
+                    </div>
+                </div>
+                <!-- end small screen -->
+            </div>
+            <div class="brokenline extramargin"></div>
+            <div class="row mt-4">
+                <div class="col-sm-12 col-md-8 col-lg-6 offset-md-3 offset-lg-0">
+                    <p class="text-foot">Copyright © 2018 IronOrbit. All rights reserved.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Modal -->
+    <!-- <div class="modal fade" id="modal-msg" tabindex="-1" role="dialog" aria-labelledby="exampleModalLabel" aria-hidden="true">
+        <div class="modal-dialog modal-lg" role="document">
+        <div class="modal-content">
+            <div class="modal-body">
+                <div class="row">
+                    <div class="col-sm-12 col-md-5 col-lg-5 left-modal-content">
+                        <div class="d-flex justify-content-center">
+                            <div class="left-content">
+                                <img width="200" src="./images/modal/io-header-logo-white.svg">
+                                <p class="text-head">
+                                    Try it out!
+                                </p>
+                                <p class="text-desc">
+                                    We'll be contacting you shortly with details on how to access your free IronOrbit demo deployment!
+                                </p>
+                            </div>
+                            
+                        </div>
+                        
+                    </div>
+                    <div class="col-sm-12 col-md-7 col-lg-7 right-modal-content">
+                        <div class="d-flex justify-content-center">
+                            <div class="right-content text-center">
+                                <span id="ajax-msg"></span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        </div>
+    </div> -->
+
+    <!-- Optional JavaScript -->
+
+
+    <script src="./js/main.min.js"></script>
+    
+    <script>
+
+        
+        //derclare which form is submitted
+        var form_class;
+        var onloadCallback = function() {
+
+            grecaptcha.render('captcha', {
+            'sitekey' : '6LdQcHUUAAAAAM18f6Ovw3E0Gq1iwtXv074JmW8r',
+            'callback' : onSubmit,
+            'size' : 'invisible'
+            });
+
+        };
+
+        function onSubmit(token) {
+            // console.log(token);
+            var form = $('.'+form_class);
+            var post_data = form.serialize();
+            if(form_class=="subscription"){
+                SubmitForm(form_class,post_data,"customMsg1");
+            }
+            else{
+                SubmitForm(form_class,post_data);
+            }
+            
+            grecaptcha.reset();
+            
+        }
+
+        $('.subscription').on('submit', function(e) {
+            e.preventDefault(); //Prevents default submit
+            var form = $(this);
+            form_class = "subscription";
+            if( !validateForm( $(form).find('input').val() ) ){
+                $(form).find('p').find('span').hide().html('Please provide your email address to get a copy').fadeIn();
+                return;
+            }
+
+            grecaptcha.execute(); 
+            
+        });
+
+        $('.subscription2').on('submit', function(e) {
+            e.preventDefault(); //Prevents default submit
+            var form = $(this); 
+            form_class = "subscription2";
+            var post_data = form.serialize();
+            if( !validateForm( $(form).find('input').val() ) ){
+                $(form).find('p').text('Please provide your email to get started').fadeIn().delay(5000).fadeOut();
+                return;
+            }
+
+            grecaptcha.execute(); 
+            
+        });
+
+        $('.subscription3').on('submit', function(e) {
+            e.preventDefault(); //Prevents default submit
+            var form = $(this); 
+            form_class = "subscription3";
+            var post_data = form.serialize();
+            if( !validateForm( $(form).find('input').val() ) ){
+                $(form).find('p').text('Please provide your email to get started').fadeIn().delay(5000).fadeOut();
+                return;
+            }
+
+            grecaptcha.execute();
+
+        });
+
+        var SubmitForm = function(_form_class,post_data,msgtype){
+            
+            var page_title = document.getElementsByTagName("title")[0].innerHTML;
+            $.ajax({
+                type: 'POST',
+                url: 'email.php', // Your form script
+                data: post_data + "&page_title="+page_title,
+                success: function(msg) {
+                    
+                    if(msgtype == "customMsg1"){
+                        $('.'+_form_class).find('p').find('span').hide().html("<br>"+"Thank you!").fadeIn(500).delay(5000).fadeOut();
+                    }
+                    else{
+                        $('.'+_form_class).find('p').text(msg).fadeIn(500).delay(5000).fadeOut();
+                    }
+
+                    download_file("./files/IO_SecurityAudit-final.pdf", "IO_SecurityAudit.pdf"); //call function
+                }
+            });
+        }
+        
+        // $(document).ready(function(){
+            
+        //     $('.subscription').on('submit', function(e) {
+        //         e.preventDefault(); //Prevents default submit
+                
+        //         var form = $(this); 
+        //         var post_data = form.serialize();
+                
+        //         $.ajax({
+        //             type: 'POST',
+        //             url: 'email.php', 
+        //             data: post_data,
+        //             success: function(msg) {
+        //                 $('#ajax-msg').html(msg);
+        //                 $('#modal-msg').modal('show')
+        //             }
+        //         });
+        //     });
+
+        // });
+
+        
+        
+    </script>
+    
+    
+    
+  
+<a id="static-demo-pill" href="/#projects" style="position:fixed;left:16px;bottom:16px;z-index:99999;padding:8px 14px;border-radius:9999px;background:rgba(20,20,20,.88);border:1px solid rgba(255,255,255,.25);color:#fff;font:500 13px/1.2 system-ui,sans-serif;text-decoration:none;backdrop-filter:blur(6px)">Static demo &middot; Back to portfolio</a>
+<script>if (/[?&]capture/.test(location.search)) document.getElementById('static-demo-pill').remove();</script>
+</body>
+</html>

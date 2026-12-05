@@ -1,0 +1,20 @@
+<svg id="Group_16" data-name="Group 16" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 51.523 51.523">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: #2093d1;
+      }
+
+      .cls-2 {
+        fill: #fff;
+      }
+    </style>
+  </defs>
+  <ellipse id="Ellipse_13" data-name="Ellipse 13" class="cls-1" cx="25.762" cy="25.762" rx="25.762" ry="25.762"/>
+  <g id="Group_15" data-name="Group 15" transform="translate(8.743 13.739)">
+    <path id="Path_27" data-name="Path 27" class="cls-2" d="M18.128,395.3a4.528,4.528,0,1,0,4.528,4.528A4.531,4.531,0,0,0,18.128,395.3Zm0,6.87a2.342,2.342,0,1,1,2.342-2.342A2.21,2.21,0,0,1,18.128,402.17Z" transform="translate(-1.11 -380.624)"/>
+    <path id="Path_28" data-name="Path 28" class="cls-2" d="M38.856,385.9H6.537a1.007,1.007,0,0,0-.937.937v7.182a1.007,1.007,0,0,0,.937.937H38.7a1.007,1.007,0,0,0,.937-.937v-7.182A.782.782,0,0,0,38.856,385.9Z" transform="translate(-5.6 -385.9)"/>
+    <ellipse id="Ellipse_14" data-name="Ellipse 14" class="cls-2" cx="1.093" cy="1.093" rx="1.093" ry="1.093" transform="translate(15.925 18.111)"/>
+    <path id="Path_29" data-name="Path 29" class="cls-2" d="M21.4,392.4H7.821S6.1,409.418,21.4,409.418,34.987,392.4,34.987,392.4Zm0,14.832a5.777,5.777,0,0,1,0-11.554,5.667,5.667,0,0,1,5.777,5.777A5.763,5.763,0,0,1,21.4,407.232Z" transform="translate(-4.386 -382.251)"/>
+  </g>
+</svg>

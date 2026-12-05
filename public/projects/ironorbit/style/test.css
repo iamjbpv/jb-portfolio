@@ -1,0 +1,41 @@
+.sku-card{position:relative;font-family:'Roboto',sans-serif;text-align:center;margin-bottom:30px;padding-bottom:65px;border-radius:5px 5px 5px 5px;-moz-border-radius:5px 5px 5px 5px;-webkit-border-radius:5px 5px 5px 5px;-webkit-box-shadow:0 0 20px 0 rgba(189,189,189,.78);-moz-box-shadow:0 0 20px 0 rgba(189,189,189,.78);box-shadow:0 0 20px 0 rgba(189,189,189,.78)}
+.sku-card .header-text{background:#777b7d url('/Images/essentials.png') repeat;color:#fff;padding:30px;border-radius:4px 4px 0 0;-moz-border-radius:4px 4px 0 0;-webkit-border-radius:4px 4px 0 0}
+.sku-card .header-text.color-two{background:#00b1f2 url('/Images/business.png') repeat}
+.sku-card .header-text.color-three{background:#003045 url('/Images/business-premium.png') repeat}
+.sku-card .header-text h3{margin:0;font-weight:400;font-size:24px}
+.sku-card p.pricing{font-size:50px;color:#40404c;margin-bottom:0;line-height:1.2}
+.sku-card p.per{margin-bottom:30px;color:#c5c4c4;font-size:16px;line-height:24px;font-weight:400}
+.sku-card a.cta{display:block;background-color:#abe83a;color:#fff;padding:20px;font-size:18px;font-weight:200;border-radius:0 0 5px 5px;-moz-border-radius:0 0 5px 5px;-webkit-border-radius:0 0 5px 5px;-webkit-transition:background .3s ease;-moz-transition:background .3s ease;-ms-transition:background .3s ease;-o-transition:background .3s ease;transition:background .3s ease;position:absolute;bottom:0;left:0;width:100%;height:65px}
+.sku-card a.cta:hover{background-color:#92c732;text-decoration:none}
+.sku-card .card-content{background-color:#fff;padding:35px 25px 25px 25px}
+.sku-card .card-content ul{list-style-type:none;padding-left:0}
+.sku-card .card-content ul li{margin-bottom:20px;border-bottom:1px solid #e9eaec;padding:5px 0;font-size:16px!important;line-height:24px!important;font-weight:400;color:#373a3c;list-style-type:none}
+.sku-card .card-content ul li:nth-child(1){margin-bottom:10px}
+.sku-card .card-content ul li:nth-last-child(1){border-bottom:none}
+th.io-logo{width:20%}
+th.io-logo img{width:100%}
+tr.header-color{background-color:#ff9800!important;color:#fff;font-size:20px;text-align:center}
+tr.header-color.extend2{background-color:#9c27b0!important}
+tr.header-color.extend3{background-color:#009688!important}
+.table>thead>tr>th{color:#fff;font-size:20px;font-weight:400;text-align:center;vertical-align:middle}
+.table>tbody>tr>td{text-align:center;vertical-align:middle}
+.table>tbody>tr>td.left-centered{text-align:left;vertical-align:top}
+.table>tbody>tr>td,.table>tbody>tr>th,.table>tfoot>tr>td,.table>tfoot>tr>th,.table>thead>tr>td,.table>thead>tr>th{padding:15px}
+.table>tbody>tr>th{font-weight:500}
+.apptix .table>thead>tr>th:nth-child(2){background-color:#00bcd4}
+.apptix .table>thead>tr>th:nth-child(3){background-color:#03a9f4}
+.apptix .table>thead>tr>th:nth-child(4){background-color:#00a63f}
+.hex .table>thead>tr>th:nth-child(2){background-color:#41a74b}
+.hex .table>thead>tr>th:nth-child(3){background-color:#5ab963}
+.hex .table>thead>tr>th:nth-child(4){background-color:#69cc72}
+.hex .table>thead>tr>th:nth-child(5){background-color:#b5b2b7}
+.migration .table>thead>tr>th:nth-child(2){background-color:#f44336}
+.migration .table>thead>tr>th:nth-child(3){background-color:#f55d51}
+.migration .table>thead>tr>th:nth-child(4){background-color:#f97b72}
+.o356 .table>thead>tr>th:nth-child(2),.o356 .table>thead>tr>th:nth-child(3),.o356 .table>thead>tr>th:nth-child(4){background-color:#abe83a}
+.o356 .table>thead>tr>th:nth-child(5), .o356 .table>thead>tr>th:nth-child(6),.o356 .table>thead>tr>th:nth-child(7),.o356 .table>thead>tr>th:nth-child(8),.o356 .table>thead>tr>th:nth-child(9){background-color:#64cefb}
+.o356 .table>tbody>tr>td:nth-child(2),.o356 .table>tbody>tr>td:nth-child(3),.o356 .table>tbody>tr>td:nth-child(4){background-color:#EDFFC9}
+.o356 .table>tbody>tr>td:nth-child(5),.o356 .table>tbody>tr>td:nth-child(6),.o356 .table>tbody>tr>td:nth-child(7),.o356 .table>tbody>tr>td:nth-child(8),.o356 .table>tbody>tr>td:nth-child(9){background-color:#e8f8ff}
+.partners .table>thead>tr>th:nth-child(2),.partners .table>thead>tr>th:nth-child(3),.partners .table>thead>tr>th:nth-child(4){background-color:#9c27b0}
+.partners .table>thead>tr>th:nth-child(3){background-color:#b854ca}
+.partners .table>thead>tr>th:nth-child(4){background-color:#ce6fde}

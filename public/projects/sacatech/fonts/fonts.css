@@ -1,0 +1,82 @@
+@font-face {
+        font-family: "Proxima Nova Alt Rg";
+        src: url('36315918-Mark-Simonson---Proxima-Nova-Alt-Regular.eot');
+        src: url('36315918-Mark-Simonson---Proxima-Nova-Alt-Regular.eot?#iefix') format('embedded-opentype'),
+        url('36315918-Mark-Simonson---Proxima-Nova-Alt-Regular.svg#Proxima Nova Alt Rg') format('svg'),
+        url('36315918-Mark-Simonson---Proxima-Nova-Alt-Regular.woff') format('woff'),
+        url('36315918-Mark-Simonson---Proxima-Nova-Alt-Regular.ttf') format('truetype');
+        font-weight: normal;
+        font-style: normal;
+    }
+	
+@font-face {
+        font-family: "Proxima Nova Bold";
+        src: url('609710694-Mark-Simonson---Proxima-Nova-Bold.eot');
+        src: url('609710694-Mark-Simonson---Proxima-Nova-Bold.eot?#iefix') format('embedded-opentype'),
+        url('609710694-Mark-Simonson---Proxima-Nova-Bold.svg#Proxima Nova Rg') format('svg'),
+        url('609710694-Mark-Simonson---Proxima-Nova-Bold.woff') format('woff'),
+        url('609710694-Mark-Simonson---Proxima-Nova-Bold.ttf') format('truetype');
+        font-weight: normal;
+        font-style: normal;
+    }
+	
+	
+@font-face {
+        font-family: "Proxima Nova Semibold";
+        src: url('927398682-Mark-Simonson---Proxima-Nova-Alt-Semibold.eot');
+        src: url('927398682-Mark-Simonson---Proxima-Nova-Alt-Semibold.eot?#iefix') format('embedded-opentype'),
+        url('927398682-Mark-Simonson---Proxima-Nova-Alt-Semibold.svg#Proxima Nova Alt Lt') format('svg'),
+        url('927398682-Mark-Simonson---Proxima-Nova-Alt-Semibold.woff') format('woff'),
+        url('927398682-Mark-Simonson---Proxima-Nova-Alt-Semibold.ttf') format('truetype');
+        font-weight: normal;
+        font-style: normal;
+    }
+
+@font-face {
+        font-family: "Proxima Nova Italic";
+        src: url('139129639-Mark-Simonson---Proxima-Nova-Alt-Regular-Italic.eot');
+        src: url('139129639-Mark-Simonson---Proxima-Nova-Alt-Regular-Italic.eot?#iefix') format('embedded-opentype'),
+        url('139129639-Mark-Simonson---Proxima-Nova-Alt-Regular-Italic.svg#Proxima Nova Alt Rg') format('svg'),
+        url('139129639-Mark-Simonson---Proxima-Nova-Alt-Regular-Italic.woff') format('woff'),
+        url('139129639-Mark-Simonson---Proxima-Nova-Alt-Regular-Italic.ttf') format('truetype');
+        font-weight: normal;
+        font-style: normal;
+    }	
+	
+	
+@font-face {
+        font-family: "Proxima Nova Semibold-Italic";
+        src: url('873809815-Mark-Simonson---Proxima-Nova-Alt-Semibold-Italic.eot');
+        src: url('873809815-Mark-Simonson---Proxima-Nova-Alt-Semibold-Italic.eot?#iefix') format('embedded-opentype'),
+        url('873809815-Mark-Simonson---Proxima-Nova-Alt-Semibold-Italic.svg#Proxima Nova Alt Lt') format('svg'),
+        url('873809815-Mark-Simonson---Proxima-Nova-Alt-Semibold-Italic.woff') format('woff'),
+        url('873809815-Mark-Simonson---Proxima-Nova-Alt-Semibold-Italic.ttf') format('truetype');
+        font-weight: normal;
+        font-style: normal;
+    }
+			
+	
+	
+@font-face {
+        font-family: "Gotham Medium";
+        src: url('252410889-Gotham-Medium.eot');
+        src: url('252410889-Gotham-Medium.eot?#iefix') format('embedded-opentype'),
+        url('252410889-Gotham-Medium.svg#Gotham Medium') format('svg'),
+        url('252410889-Gotham-Medium.woff') format('woff'),
+        url('252410889-Gotham-Medium.ttf') format('truetype');
+        font-weight: normal;
+        font-style: normal;
+    }
+	
+	
+@font-face {
+    font-family: 'gotham_boldregular';
+    src: url('ufonts.com_gotham-bold-webfont.eot');
+    src: url('ufonts.com_gotham-bold-webfont.eot?#iefix') format('embedded-opentype'),
+         url('ufonts.com_gotham-bold-webfont.woff') format('woff'),
+         url('ufonts.com_gotham-bold-webfont.ttf') format('truetype'),
+         url('ufonts.com_gotham-bold-webfont.svg#gotham_boldregular') format('svg');
+    font-weight: normal;
+    font-style: normal;
+
+}			

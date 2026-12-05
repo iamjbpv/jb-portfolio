@@ -1,0 +1,872 @@
+<!DOCTYPE HTML>
+
+<html>
+
+<head>
+<script src="demo-shim.js"></script>
+
+<meta charset="utf-8">
+
+<meta http-equiv="X-UA-Compatible" content="IE=edge">
+
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
+
+
+
+<title>Application, CSHV, VDI, Server Virtualization Services</title>
+
+<meta name="description" content="SACA offers server and client side hypervisor virtualization services. We can leverage application virtualization technologies from Citrix and VMware." />
+
+<meta name="keywords" content="SACA, virtualization services, server virtualization services, client side hypervisor virtualization services, application virtualization, citrix, vmware" />
+
+
+
+<link href="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/css/bootstrap.min.css" rel="stylesheet" />
+
+<script src="https://code.jquery.com/jquery-3.2.1.min.js"></script>
+
+
+
+
+   <script>
+
+      $(document).ready(function () {         
+
+         $("#hereBtn").click(function (e) {
+
+            $("#alertModal").modal('show');
+
+         });
+
+      });
+
+   </script>
+
+
+
+<link rel="stylesheet" href="fonts/fonts.css">
+
+<link rel="stylesheet" href="style/font-awesome.css">
+
+<link rel="stylesheet" href="style/bootstrap.css">
+
+<link rel="stylesheet" href="style/style.css">
+
+<link rel="stylesheet" href="style/custom.css">
+
+<link rel="stylesheet" href="style/responsive.css">
+
+<script type="text/javascript" src="js/main.js"></script>
+
+<script type="text/javascript" src="js/functions.js"></script>
+
+
+
+<!-- HTML5 shim and Respond.js for IE8 support of HTML5 elements and media queries -->
+
+<!-- WARNING: Respond.js doesn't work if you view the page via file:// -->
+
+<!--[if lt IE 9]>
+
+  <script src="https://oss.maxcdn.com/html5shiv/3.7.2/html5shiv.min.js"></script>
+
+  <script src="https://oss.maxcdn.com/respond/1.4.2/respond.min.js"></script>
+
+<![endif]-->
+
+
+
+
+
+
+
+
+
+
+
+</head>
+
+
+
+<body>
+
+	<div id="topbar">	
+
+    	<div class="container">
+
+        	<div class="social">
+
+            	<ul>
+
+                	<li><a href="https://www.facebook.com/SACATech"><span class="fa fa-facebook"></span>FACEBOOK</a></li>
+
+                    <li><a href="https://twitter.com/SACATech"><span class="fa fa-twitter"></span>TWITTER</a></li>
+
+                    <li><a href="https://www.linkedin.com/company/906596"><span class="fa fa-linkedin"></span>LINKEDIN</a></li>
+
+                    <li><a href="blog.html"><span class="fa fa-rss"></span>BLOG</a></li>
+
+                </ul>
+
+            </div>
+
+            <p><strong>CALL US ANYTIME 24/7/365 AT: </strong>(888) 603-9030</p>
+
+        </div>
+
+    </div>
+
+    <div id="header">
+
+    	<div class="container">
+
+        	<div class="logo"><a href="index.html"><img src="images/logo.png" alt="sacatech-logo"></a></div>
+
+            <div id="nav" class="navbar navbar-default" role="navigation">
+
+            	<button type="button" class="navbar-toggle collapsed" data-toggle="collapse" data-target="#bs-example-navbar-collapse-1">
+
+                	<span class="sr-only">Toggle navigation</span>
+
+                	<span class="icon-bar"></span>
+
+                	<span class="icon-bar"></span>
+
+                	<span class="icon-bar"></span>
+
+                </button>
+
+                <div class="collapse navbar-collapse" id="bs-example-navbar-collapse-1">
+
+                    <ul class="nav navbar-nav">
+
+                        <li><a href="#" class="dropdown-toggle" data-toggle="dropdown">OUR SERVICES</a>
+
+                        	<ul class="dropdown-menu" role="menu">
+
+                                <li><a href="Managed-IT-Services.html">MANAGED IT</a></li>
+
+                                <li><a href="IT-support-services.html">IT SUPPORT</a></li>
+
+                                <li><a href="compliance.html">COMPLIANCE</a></li>
+
+                                <li><a href="cloudification-services.html">Cloud Hosting</a></li>
+
+                                <li><a href="virtualization-services.html">VIRTUALIZATION</a></li>
+
+                            </ul>
+
+                        </li>
+
+                      <li><a href="#" class="dropdown-toggle" data-toggle="dropdown">ABOUT US</a>
+
+                        	<ul class="dropdown-menu" role="menu">
+
+								<li><a href="your-IT-allies.html">Your IT Partner</a></li>
+
+                                <li><a href="datacenters.html">Our Datacenters</a></li>
+
+                                <li><a href="recruitment.html">Careers</a></li>
+<li><a href="active-job-openings.html">Job Opportunities</a></li>
+
+								<li><a href="blog.html">Blog</a></li>
+
+                            </ul>
+
+                        </li>
+
+                        
+
+                      <li><a href="#" class="dropdown-toggle" data-toggle="dropdown">Why SACA?</a>
+
+                        	<ul class="dropdown-menu" role="menu">
+
+                                <li><a href="SACA-standard.html">The SACA Standard</a></li>
+
+                                <li><a href="SACA-approach.html">The SACA Approach</a></li>
+
+                                <li><a href="testimonials.html">Testimonials</a></li>
+
+                            </ul>
+
+                        </li>
+
+                        
+
+                        <li><a href="contact.html">Contact Us</a></li>
+
+                        
+
+                      <li><a href="https://clients.sacatech.com">Client Login</a></li>
+
+                	</ul>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <div class="banner banner_8">
+
+    	<div class="container">    
+
+        	<h1><span>VIRTUALIZATION</span></h1>
+
+        </div>
+
+    </div>
+
+    <div id="content">
+
+    	<div class="services">
+
+        	<div class="ser_nav">
+
+            	<div class="container">
+
+                    <ul>
+
+                        <li><a href="Managed-IT-Services.html">Managed IT</a></li>
+
+                        <li><a href="IT-support-services.html">IT Support</a></li>
+
+                  <li><a href="cloudification-services.html">Cloud Hosting</a></li>
+
+                        <li class="active"><a href="#">Virtualization</a></li>
+
+                    </ul>
+
+                </div>    
+
+            </div>
+
+            <div class="ser_row_1">
+
+            	<div class="container">	
+
+                	<div class="title_1">VIRTUALIZATION</div>
+
+                    <p>Virtualization is the process of modernizing your legacy systems through a virtual machine. Outdated applications are re-written, updated, modernized and made hardware-independent, resulting in more flexible systems that are immune to hardware disasters.</p>
+
+                    <p>Technology is ever changing. With new innovations in software and hardware come challenges&mdash;and opportunities&mdash;for business. One consequence of tech evolution is that systems eventually become outdated or obsolete. In working with thousands of clients over the years, we have found that outdated systems pose a significant drain on resources, impeding productivity and imposing unnecessary costs.</p>
+
+                    <p>SACA virtualization services are designed to thoroughly virtualize and modernize legacy systems for superior performance, reliability and disaster recovery. Our virtualized systems are built on industry-leading technologies, including Citrix and VMWare. Virtualization comes with a number of benefits, including:</p>
+
+                    <ul class="virtualiz-ul">
+
+                        <li>Decentralization. Virtual systems can be accessed from more devices, resulting in a more quick and agile workflow&mdash;especially in collaborative settings.</li>
+
+                        <li>Increased uptime. Being less dependent on one particular piece of hardware, virtualized systems enjoy superior uptime and all-around performance.</li>
+
+                        <li>Disaster recovery. Virtual systems “get up and running” faster than older, outdated system, thanks to their being less “tied down” to physical hardware.</li>
+
+                    </ul>
+
+                    <p>At SACA, we offer a full range of virtualization services, for applications as well as desktops. The end goal of virtualization is to improve and upgrade your systems for better efficiency, uptime and disaster recovery capacity.</p>
+
+                    <div class="row ser_row_1_inn">
+
+                    	
+
+                    	<div class="col-lg-6 col-md-6 col-sm-6 col-xs-12 virt">
+
+                            <h3>Application Virtualization</h3>
+
+                        	<p>Application Virtualization is the process of encapsulating applications so they become hardware-independent. Virtualized applications are not installed in the traditional sense, but run on a “virtual machine,” allowing greater flexibility in hardware choices. </p>
+
+                        </div>
+
+                        <div class="col-lg-6 col-md-6 col-sm-6 col-xs-12 virt">
+
+                            <h3>Desktop Virtualization</h3>
+
+                        	<p>SACA has built custom virtual desktop platforms for the US federal government, prestigious international academic institutions and major financial organizations. We specialize in VDI, DaaS and RDS and love nothing more than building non-persistent VDI platforms.</p>
+
+                            
+
+							<p>If you are planning on virtualizing your systems, or just want to learn more about the virtualization process, feel free to get in touch. We are standing by to answer any questions you may have.</p>
+
+                        </div>
+
+                        <div class="icon"><img src="images/icon_29.png" alt="virtualization services icon"></div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            
+
+            <div class="ser_form">
+
+                <div class="container">
+
+                    <div class="title_1">INTERESTED IN VIRTUALIZATION SERVICES?</div>
+
+                    <div class="row">                        
+
+                        <form action="mail.php" method="post" onsubmit="return verify()" id="form">
+
+                            <div class="col-lg-6 col-md-6 col-sm-6 col-xs-12">
+
+                                <input type="text" class="txtbox" name="name" placeholder="Full Name" required>
+
+                                <div class="row"> 
+
+                                    <div class="col-lg-6 col-md-6 col-sm-6 col-xs-12">
+
+                                        <input type="text" class="txtbox" name="phone" placeholder="Telephone" required>
+
+                                    </div>    
+
+                                    <div class="col-lg-6 col-md-6 col-sm-6 col-xs-12">    
+
+                                        <input type="email" class="txtbox" name="email" placeholder="Email Address" required>
+
+                                    </div>    
+
+                                </div>
+
+                                <div class="row"> 
+
+                                    <div class="col-lg-6 col-md-6 col-sm-6 col-xs-12">
+
+                                        <input type="text" class="txtbox" name="company" placeholder="Company Name">
+
+                                    </div>    
+
+                                    <div class="col-lg-6 col-md-6 col-sm-6 col-xs-12">    
+
+                                        <input type="text" class="txtbox" name="website" placeholder="Company Website">
+
+                                    </div>    
+
+                                </div>
+
+                            </div>
+
+                            <div class="col-lg-6 col-md-6 col-sm-6 col-xs-12">
+
+                                <textarea cols="" rows="" name="comment" placeholder="Comments"></textarea>
+
+                                <div class="captcha_box"> 
+
+                                <div class="g-recaptcha" data-theme="dark" data-sitekey="6LfYlFoUAAAAAP_Kz3ITpNb0J2bpaSIvMQz07EcU"></div>
+
+                        
+                                    <span class="cap_error">Please enter Correct Captcha Code</span>                                    
+
+                                </div>
+
+                                 <input type="hidden" name="page_name" value="VIRTUALIZATION SERVICES">
+
+                                <input type="hidden" name="page_link" value="https://www.sacatech.com/virtualization-services.php">
+
+
+
+                                <input type="submit" name="submit" class="submit_btn" value="SUBMIT" onClick="ga('send', 'event', { eventCategory: 'Contact Form Submission', eventAction: 'Submit', eventLabel: 'Virtualization', eventValue: 0});">
+
+                            </div>
+
+                        </form>                        
+
+                        <div id="thanks_msz" class="thnx_msz">
+
+                            <span class="msz_icon"><i class="fa fa-envelope"></i></span>
+
+                            <div class="succ_txt"><span class="icon"><i class="fa fa-check"></i></span>M<span>ESSAGE SUCCESSFULLY SENT</span></div>
+
+                            <p>Thank you for sending an inquiry.<br/>We'll get back to you shortly.</p>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+
+
+
+            <div class="ser_row_3">
+
+            	<div class="container">
+
+                	<div class="title_1">Virtualization Services</div>
+
+                	<div class="top_desc">
+
+                    	<p>We offer exceptional support 24/7 in English and Spanish and we tailor our services to meet your needs. Without going into too much detail, we have experience dealing with everything from:</p>
+
+                    </div>
+
+                    <div class="ser_list_1">
+
+                        <div class="row">
+
+                            <div class="col-lg-6 col-md-6 col-sm-6 col-xs-12">
+
+                                <div class="block clearfix">
+
+                                    <div class="ico"><img src="images/icon_43.png" alt="VDI icon"></div>
+
+                                    <div class="desc">
+
+                                        <h2>VDI</h2>
+
+                                        <p>Our technical team is qualified to work with Citrix and VMware VDI technologies.</p>
+
+                                    </div>    
+
+                                </div>
+
+                                <div class="block clearfix">
+
+                                    <div class="ico"><img src="images/icon_44.png" alt="Client Side Hypervisors icon"></div>
+
+                                    <div class="desc">
+
+                                        <h2>Client Side Hypervisors</h2>
+
+                                        <p>We have built high-security environments using client side hypervisors (CSHV). </p>
+
+                                    </div>    
+
+                                </div>
+
+                            </div>
+
+                            <div class="col-lg-6 col-md-6 col-sm-6 col-xs-12">
+
+                                <div class="block clearfix">
+
+                                    <div class="ico"><img src="images/icon_28.png" alt="Applications icon"></div>
+
+                                    <div class="desc">
+
+                                        <h2>Applications</h2>
+
+                                        <p>We can virtualize almost any application and we love a challenge.</p>
+
+                                    </div>    
+
+                                </div>
+
+                                <div class="block clearfix">
+
+                                    <div class="ico"><img src="images/icon_20.png" alt="Servers icon"></div>
+
+                                    <div class="desc">
+
+                                        <h2>Servers</h2>
+
+                                        <p>Our two decades of virtualizing servers speaks for itself.</p>
+
+                                    </div>    
+
+                                </div>
+
+                            </div>
+
+                        </div>
+
+                           <div class="down_c">
+
+                                    <p class="pdf">Download our Virutalization Factsheet in PDF format.</p>
+
+                                    <div class="down_btn"><a class="btn " data-toggle="modal" data-target="#myModal" id="hereBtn">DOWNLOAD FACT SHEET<span class="fa fa-arrow-circle-o-down"></span></a></div>
+
+                                </div>
+
+                    </div>    
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+
+    <!-- Modal -->
+
+    <div id="alertModal" class="modal fade" role="dialog" data-keyboard="true" tabindex="-1">
+
+    <div class="modal-dialog">
+
+    
+
+      <!-- Modal content-->
+
+      <div class="modal-content">
+
+        
+
+        <div class="modal-header">
+
+          <button type="button" class="close" data-dismiss="modal">&times;</button>
+
+          <h4 class="modal-title"></h4>
+
+        </div>
+
+        <div class="modal-body">
+
+          
+
+                 <div class="ser_form">
+
+                <div class="containers">
+
+                    <div class="title_1">Coming Right Up!</div>
+
+                    <h5 style="margin: -25px 0px 13px 0px; color: #fff; text-align: center;">
+
+                    Thanks for your interest! Please enter the information below to start your download.</h5>
+
+                    <div class="row">                                                                        
+
+                        <form name="contactus" method="post" id="contactus">
+
+                            <div style="margin:auto; float:none;" class="col-lg-11 col-md-11 col-sm-11 col-xs-12">
+
+                               
+
+                                <div class="row"> 
+
+                                    <div class="col-lg-6 col-md-6 col-sm-6 col-xs-12">
+
+                                        <input type="text" class="txtbox" name="first_name" placeholder="First Name" required>
+
+                                    </div>    
+
+                                    <div class="col-lg-6 col-md-6 col-sm-6 col-xs-12">    
+
+                                        <input type="text" class="txtbox" name="last_name" placeholder="Last Name" required>
+
+                                    </div>    
+
+                                </div>
+
+                                <div class="row"> 
+
+                                    <div class="col-lg-6 col-md-6 col-sm-6 col-xs-12">
+
+                                        <input type="email" class="txtbox" name="email" placeholder="Email">
+
+                                    </div>    
+
+                                    <div class="col-lg-6 col-md-6 col-sm-6 col-xs-12">    
+
+                                        <input type="text" class="txtbox" name="company_name" placeholder="Company Name">
+
+                                    </div>    
+
+                                </div>                                
+
+                            </div>
+
+                            
+                            <div class="captcha_box"> 
+
+                                <div id='html_element' style="margin:0px 0px 0px 11px; transform:scale(0.80);"></div>
+                                                              
+                                <span class="cap_error">Please enter Correct Captcha Code</span>
+
+                            </div>
+
+
+                            <div style="margin:auto; float:none;" class="col-lg-11 col-md-11 col-sm-11 col-xs-12">
+
+                               
+
+
+                                 <input type="submit" id="submitModalForm" name="download-submit" class="submit_btn" value="SUBMIT">
+
+                            </div>
+
+                        </form>                        
+
+                   
+
+                    </div>
+                </div>
+
+            </div>
+
+
+
+
+
+             
+  
+
+        </div>
+
+        <!--
+
+        <div class="modal-footer">
+
+          <button type="button" class="btn btn-default" data-dismiss="modal">Close</button>
+
+        </div>-->
+
+      </div>
+
+      
+
+    </div>
+
+  </div>
+
+
+
+   <style>
+
+    .modal{top:150px;}
+
+    #content .modal-body .ser_form{padding:50px 0;}
+
+    #content .modal-body .ser_form .txtbox{margin: 0 0 11px 0;  font-size: 14px;}
+
+    #content .modal-body .ser_form textarea{font-size: 14px;     height: 114px;}
+
+    #content .modal-body .ser_form .submit_btn{font-size: 14px;}
+
+  </style>
+
+
+
+        <div class="more_info_c">
+
+            <div class="container">
+
+                <p>Learn About The SACA APPROACH To Managing Your IT!</p>
+
+                <a href="SACA-approach.html" class="more_info_btn">LEARN MORE<span class="icon"></span></a>
+
+            </div>
+
+        </div>
+
+        <div class="h_row_5">
+
+        	<div class="container">
+
+            	<div class="title_1">CONTACT SACA</div>
+
+                <p><span>ADDRESS </span>5101 East La Palma Avenue</p>
+
+                <p><span> </span>Anaheim Hills, California, 92807</p>
+
+                <p><span>PHONE </span>888 603 9030</p>
+
+                <p><span>EMAIL </span><a href="mailto:info@sacatech.com">info@sacatech.com</a></p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+   <div id="footer">
+
+    	<div class="container">
+
+        	<div class="row">
+
+                <div class="col-lg-9 col-md-9 col-sm-9 col-xs-12">
+
+                	<div class="row">
+
+                    	<div class="col-lg-3 col-md-3 col-sm-3 col-xs-12">
+
+                            <div class="block">
+
+                                <h4>Core Competencies</h4>
+
+                                <ul>
+
+                                    <li><a href="cloudification-services.html">DaaS (Desktops-as-a-Service)</a></li>
+
+                                    <li><a href="cloudification-services.html">VDI Solutions</a></li>
+
+                                    <li><a href="cloudification-services.html">Hosted Virtual Desktop</a></li>
+
+                                    <li><a href="cloudification-services.html">Application Hosting</a></li>
+
+                                </ul>
+
+                            </div>
+
+                		</div>
+
+                        <div class="col-lg-3 col-md-3 col-sm-3 col-xs-12">
+
+                            <div class="block">
+
+                                <h4>Service Offerings</h4>
+
+                                <ul>
+
+                                    <li><a href="Managed-IT-Services.html">Managed IT Services</a></li>
+
+                                    <li><a href="IT-support-services.html">IT Support</a></li>
+
+                                    <li><a href="cloudification-services.html">Cloud Hosting</a></li>
+
+                                    <li><a href="virtualization-services.html">Virtualization</a></li>
+
+                                </ul>
+
+                            </div>
+
+                        </div>
+
+                        <div class="col-lg-3 col-md-3 col-sm-3 col-xs-12">
+
+                            <div class="block">
+
+                                <h4>Reasons To Use Us</h4>
+
+                                <ul>
+
+                                    <li><a href="SACA-standard.html">The SACA Standard</a></li>
+
+                                    <li><a href="SACA-approach.html">The SACA Approach</a></li>
+
+                                    <li><a href="your-IT-allies.html">Your IT Allies</a></li>
+
+                                    <li><a href="testimonials.html">Our Customers</a></li>
+
+                                </ul>
+
+                            </div>
+
+                        </div>
+
+                        <div class="col-lg-3 col-md-3 col-sm-3 col-xs-12">
+
+                            <div class="block">
+
+                                <h4>QUICK LINKS</h4>
+
+                                <ul> <li><a href="mailto:support@sacatech.com">Email Our Support Team</a></li>
+
+                                    <li><a href="http://www.123saca.com">Instant Remote Support</a></li>
+
+                                    <li><a href="https://clients.sacatech.com">Online Client Portal</a></li>
+
+                                    <li><a href="https://www.facebook.com/SACATech/app_192229990808929">Service Area Coverage Map</a></li>
+
+                                </ul>
+
+                            </div>
+
+                        </div>
+
+                    </div>        
+
+                </div>
+
+                <div class="col-lg-3 col-md-3 col-sm-3 col-xs-12 f_right">
+
+                	<div class="f_logo"><a href="index.html"><img src="images/f_logo.png" alt="sacatech-icon"></a></div>
+
+                    <p>Copyright © 2018 SACA Technologies, Inc.<br/>All Rights Reserved.</p>
+
+                    <div class="social">
+
+                        <ul>
+
+                            <li><a href="https://www.facebook.com/SACATech"><span class="fa fa-facebook"></span></a></li>
+
+                            <li><a href="https://twitter.com/SACATech"><span class="fa fa-twitter"></span></a></li>
+
+                            <li><a href="https://www.linkedin.com/company/906596"><span class="fa fa-linkedin"></span></a></li>
+
+                            <li><a href="blog.html"><span class="fa fa-rss"></span></a></li>
+
+                        </ul>
+
+                    </div>
+
+                </div>    
+
+            </div>    
+
+        </div>
+
+    </div>
+
+
+
+<script type="text/javascript">
+
+        function downloadFileAfterSubmit(){
+
+            //$('#thanks_msz').fadeIn('slow');
+
+            setTimeout(function() {
+
+                 downloadFile('SACA_Virtualization.pdf');
+
+                //popupwindow=window.open("handbook.pdf",'WinName','width=900,height=500,left=200,top=200');
+
+            }, 2000);
+
+            //window.location.href="#";
+
+        }
+
+        function downloadFile(filePath){
+
+            var link=document.createElement('a');
+            link.href="#";
+            link.download = filePath.substr(filePath.lastIndexOf('/') + 1);
+            link.click();
+
+        }
+
+        var onloadCallback = function() {
+            grecaptcha.render('html_element', {
+              'sitekey' : '6LfYlFoUAAAAAP_Kz3ITpNb0J2bpaSIvMQz07EcU',
+              'theme' : 'dark',
+            });
+          };
+          onloadCallback();
+        $('#contactus').on('submit', function(e) {
+          if(grecaptcha.getResponse() == "") {
+            e.preventDefault();
+            alert("You can't proceed!");
+          } else {
+            alert("Thank you");
+          }
+        });
+
+
+    </script>
+
+
+
+       
+
+
+
+
+
+
+
+    
+
+<a id="static-demo-pill" href="/#projects" target="_top" style="position:fixed;left:16px;bottom:16px;z-index:99999;padding:8px 14px;border-radius:9999px;background:rgba(20,20,20,.88);border:1px solid rgba(255,255,255,.25);color:#fff;font:500 13px/1.2 system-ui,sans-serif;text-decoration:none;backdrop-filter:blur(6px)">Static demo &middot; Back to portfolio</a>
+<script>if (/[?&]capture/.test(location.search)) document.getElementById('static-demo-pill').remove();</script>
+</body>
+
+</html>

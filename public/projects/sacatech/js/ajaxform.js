@@ -1,0 +1,1 @@
+function verify(){var serializedValues=jQuery("#form").serialize();jQuery.ajax({type:'POST',url:"mail.php",data:serializedValues,success:function(result){if(result){jQuery('#form').trigger("reset");jQuery('#form').hide();$('#thanks_msz').show();return true;}else{$('.cap_error').show();}}});return false;}

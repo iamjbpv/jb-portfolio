@@ -1,0 +1,610 @@
+
+@charset "utf-8";
+/* CSS Document */
+
+
+@media (max-width: 1200px) {
+
+/* Header CSS Start */
+#nav .navbar-collapse > ul > li { margin-left:10px; }
+#nav .navbar-collapse > ul > li > a { padding-right:20px; }
+/* Header CSS End */
+
+/* Slider CSS Start */
+#slider .bxslider li .caption h1 { font-size:60px; line-height:70px; }
+#slider .bxslider li .caption { margin-top:-100px; }
+#slider .bx-controls-direction a.bx-prev { left:10px; }
+#slider .bx-controls-direction a.bx-prev { right:10px; }
+/* Slider CSS End */
+
+/* Home Page CSS Start */
+#content .h_row_2 .opt .opt_1 { margin-right:10px; }
+#content .h_row_2 .opt .lbltxt { font-size:14px; }
+
+#content .testimonials .bx-controls-direction a.bx-prev { left:10px; }
+#content .testimonials .bx-controls-direction a.bx-prev { right:10px; }
+/* Home Page CSS End */
+
+/* Footer CSS Start */ 
+#footer .block h4 { padding-bottom:20px; height:50px; }
+/* Footer CSS End */
+
+/* Single Post Page CSS Start */
+#content .leftbar h2 { font-size:28px; }
+#content .more_info_c p { font-size:24px; padding: 19px 20px 0 0; }
+#content .more_info_c .more_info_btn { font-size:20px; width:300px; }
+#content .righbar .tech_list ul li .ico { margin-right:20px; }
+#content .righbar .tech_list ul li span { font-size:20px; }
+#content .righbar .post_list ul li .post_desc h4 { font-size:16px; line-height:22px; }
+
+#content .righbar .post_list ul li .img { width:80px; height:56px; margin-right:15px; }
+#content .righbar .post_list ul { padding-right:0; }
+/* Single Post Page CSS End */
+
+/* Blog Page CSS Start */
+#content .blog_c .block h3 { font-size:23px; }
+/* Blog Page CSS End */
+
+/* Contact Page CSS Start */
+#content .contact_c .con_right .location p { font-size:14px; }
+/* Contact Page CSS End */
+
+/* Landing Page CSS Start */
+#content .que_form .opt .opt_1 { margin-right:10px; }
+#content .que_form .opt .lbltxt { font-size:14px; }
+
+.topbanner .cap_txt { top:25px; }
+.topbanner .cap_txt p { padding:15px 0; line-height:24px; }
+.topbanner .cap_txt .more_info_btn { margin-top:20px; }
+
+.comp_logos ul li { padding:0 22px; }
+.comp_logos ul li:first-child { padding-left:15px; } 
+.comp_logos ul li:last-child { padding-right:15px; } 
+/* Landing Page CSS End */
+
+/* Recruitment Page CSS Start */
+#content .recruitment .rec_row_1 .txt_1 { min-height:200px; }
+#content .recruitment .rec_row_3 .block h2 { font-size:23px; }
+/* Recruitment Page CSS End */
+
+/* Services Page CSS Start */
+#content .services .ser_nav ul li { padding:0 24px; }
+#content .services .ser_nav ul li a { padding-left:75px; }
+#content .services .ser_nav ul li:first-child { padding-left:20px; }
+#content .services .ser_nav ul li:last-child { padding-left:20px; }
+#content .ser_form .upload { font-size:16px; }
+#content .ser_form .txtbox { font-size:16px; }
+#content .ser_form .upload .upload_btn { left:127px; }
+#content .ser_form .upload .upload_btn .filebox { font-size:16px; width:60%; }
+#content .ser_form textarea { font-size:16px; }
+
+#content .services .ser_row_3 .ser_list_1 .block { padding-right:0; }
+/* Services Page CSS End */
+
+/* Team Page CSS Start */
+#content .team_c .team_row_1 .block .name { font-size:24px; }
+/* Team Page CSS End */
+
+/* Testimonials Page CSS Start */
+#content .testi_c .test_row_1 .client_logo ul li { padding:0 18px; }
+/* Testimonials Page CSS End */
+
+/* Approch Page CSS Start */
+#content .approch_c .app_row_1 .block h2 { font-size:21px; }
+#content .approch_c .app_row_1 .block p { min-height:250px; }
+
+#content .approch_c .app_nav ul li { padding:0 10px; }
+#content .approch_c .app_nav ul li a { padding-left:75px; font-size:16px; }
+#content .approch_c .app_nav ul li:first-child { padding-left:0px; }
+#content .approch_c .app_nav ul li:last-child { padding-left:0px; }
+/* Approch Page CSS End */
+
+/* Standard Page CSS Start */
+#content .standard_c .standard_row_3 .block h2 { font-size:21px; }
+/* Standard Page CSS End */
+
+}
+
+
+@media (max-width: 992px) {
+
+
+/* Topbar CSS Start */
+#topbar .social ul li { padding-right:15px; }
+/* Topbar CSS End */
+
+/* Header CSS Start */
+#nav .navbar-collapse > ul > li { margin-left:8px; }
+#nav .navbar-collapse > ul > li > a { font-size:9px; }
+/* Header CSS End */
+
+/* Slider CSS Start */
+#slider .bxslider li .caption { margin-top:-80px; }
+#slider .bxslider li .caption h1 { font-size:40px; line-height:50px; margin-left:40px; margin-right:40px; }
+#slider .bxslider li .caption p { font-size:24px; line-height:normal; margin-left:40px; margin-right:40px; }
+
+#slider .bx-controls-direction a { width:40px; height:40px; background-size:100% 100% !important; }
+#content .testimonials .bx-controls-direction a { width:40px; height:40px; background-size:100% 100% !important; }
+/* Slider CSS End */
+
+/* Home Page CSS Start */
+#content .title_1 { font-size:24px; line-height:normal; }
+#content p { font-size:16px; line-height:22px; }
+#content .h_row_1 .block h2 { font-size:20px; }
+
+#content .h_row_2 .opt .opt_1 { width:50%; margin-right:0; padding:0; }
+#content .h_row_2 .txtbox { font-size:15px; }
+
+#content .h_row_3 .block .desc h2 { font-size:22px; line-height:normal; }
+#content .h_row_4 h2 { font-size:22px; line-height:normal; }
+
+#content .testimonials p { font-size:17px; }
+/* Home Page CSS End */
+
+/* Footer CSS Start */
+#footer .block h4 { font-size:11px; }
+#footer .block ul li a { font-size:12px; }
+#footer .f_right .social ul li { margin-left:8px; }
+/* Footer CSS End */
+
+/* Single Post Page CSS Start */
+#content .leftbar h2 { font-size:24px; }
+#content .more_info_c p { font-size:18px; padding: 19px 10px 0 0; }
+#content .more_info_c .more_info_btn {  font-size:16px; width:245px; }
+
+#content .righbar h3 { font-size:18px; }
+#content .righbar .post_list ul li .img { margin-right:10px;  }
+#content .righbar .post_list ul li .post_desc h4 { font-size:14px; }
+
+#content .righbar .tech_list ul li .ico { width:40px; margin-right:15px; }
+#content .righbar .tech_list ul li span { font-size:17px; line-height:40px; }
+/* Single Post Page CSS End */
+
+/* All pages Banner CSS Start */
+.banner { padding: 100px 0; }
+.banner_2, .banner_9, .banner_11, .banner_12 { padding:70px 0; }
+.banner h1 { font-size:60px; line-height:70px;  }
+/* All pages Banner CSS End */
+
+/* Blog Page CSS Start */
+#content .blog_c .block h3 { font-size:17px; margin:15px 0; }
+/* Blog Page CSS End */
+
+/* Datacenter Page CSS Start */
+#content .datacenter .block .icon { margin:0 20px 0 0; }
+#content .datacenter .block .desc h2 { font-size:22px; }
+/* Datacenter Page CSS End */
+
+/* Landing Page CSS Start */
+#content .que_form .opt .opt_1 { width:50%; margin-right:0; padding:0; }
+#content .que_form .txtbox { font-size:15px; }
+.topbanner .cap_txt { top:30px; }
+.topbanner .cap_txt p { padding:15px 0; line-height:24px; }
+.topbanner .cap_txt .more_info_btn { margin-top:20px; line-height:50px; width:280px; }
+.topbanner .cap_txt .more_info_btn span{ width:50px; height:50px; }
+.topbanner .cap_txt .more_info_btn .fa { line-height:50px; }
+.topbanner .cap_txt h2 { font-size:30px; line-height:32px; }
+.topbanner .cap_txt p { font-size:18px; line-height:22px; }
+.topbanner .cap_txt ul li { font-size:18px; line-height:22px; }
+
+.comp_logos ul li { padding:0 10px; width:20%; text-align:center; }
+.comp_logos ul li:first-child { padding-left:0; } 
+.comp_logos ul li:last-child { padding-right:0; }
+/* Landing Page CSS End */
+
+/* Recruitment Page CSS Start */
+#content .recruitment .rec_row_1 .img { padding-top:0; }
+#content .recruitment .rec_row_1 p { font-size:16px; }
+#content .recruitment .rec_row_1 .txt_1 { min-height:205px; }
+#content .recruitment .rec_row_1 h3 { font-size:17px; }
+#content .recruitment .rec_row_1 h4 { font-size:16px; }
+#content .recruitment .rec_row_2 h2 { font-size:30px; }
+#content .recruitment .rec_row_3 .block h2 { font-size:17px; }
+
+#content .more_info_c .more_info_btn {  line-height:50px; width:245px; }
+#content .more_info_c .more_info_btn span { height:50px; }
+#content .more_info_c p { padding:10px 10px 0 0; }
+/*#content .more_info_c .more_info_btn span{ width:50px; height:50px; }
+#content .more_info_c .more_info_btn .fa { line-height:50px; }*/
+/* Recruitment Page CSS End */
+
+/* Services Page CSS Start */
+#content .ser_form .txtbox,#content .ser_form textarea { font-size:13px; }
+#content .ser_form .upload { font-size:13px; }
+#content .ser_form .upload a { width:80px; }
+
+#content .ser_form .upload .upload_btn { left:105px; }
+#content .ser_form .upload .upload_btn .filebox { font-size:12px; }
+#content .ser_form .upload .upload_btn .NFI-button { width:80px; font-size:11px; }
+
+#content .services .ser_nav ul li { padding:0 10px; }
+#content .services .ser_nav ul li a { font-size:16px; padding-left:60px; background-size:50px 50px !important; }
+#content .services .ser_nav ul li:first-child { padding-left:0px; }
+#content .services .ser_nav ul li:last-child { padding-left:0px; }
+/* Services Page CSS End */
+
+/* Team Page CSS Start */	
+#content .team_c .team_row_1 .block .name { font-size:22px; }
+#content .team_c .team_row_1 .block { margin-bottom:30px; }
+/* Team Page CSS End */
+
+/* Testimonials Page CSS Start */
+#content .testi_c .test_row_1 .client_logo ul li { padding:0 10px; width:25%; }
+#content .testi_c .test_row_3 .block h3 { font-size:16px; }
+/* Testimonials Page CSS End */
+
+/* Approch Page CSS Start */
+#content .approch_c .app_row_1 .block h2 { margin:20px 0; font-size:16px; }
+#content .approch_c .app_row_1 .block .icon { width:90px; margin:0 auto; }
+#content .approch_c .app_row_1 .block ul li { font-size:16px; }
+
+#content .approch_c .app_nav ul li { padding:0 10px; }
+#content .approch_c .app_nav ul li a { font-size:12px; padding-left:60px; background-size:50px 50px !important; }
+/* Approch Page CSS End */
+
+/* Standard Page CSS Start */
+#content .standard_c .standard_row_3 .block .desc { padding-top:32px; }
+/* Standard Page CSS End */
+
+/* Allies Page CSS Start */
+#content .allies_c .allies_row_3 h2 { font-size:22px; }
+/* Allies Page CSS End */
+
+/* 404 Page CSS Start */ 
+.page_not_found .nav_2 ul li a { font-size:16px; }
+.page_not_found h1 { font-size:80px; line-height:normal; }
+/* 404 Page CSS End */ 
+
+}
+
+@media (min-width: 767px) {
+#nav > ul.done { display:inline-block !important; }	
+#nav .navbar-collapse > ul > li:hover ul { display:block; }
+#nav .navbar-collapse > ul > li:hover > a { background:url(../image/minus.png) no-repeat right center; }
+
+}
+
+@media (max-width: 767px) {
+
+#content .ser_form .captcha_box{background-color:#222322; width: 100%;}
+
+.g-recaptcha{
+   margin: 15px auto !important;
+  /*
+   width: auto !important;
+   height: auto !important;
+   */
+   text-align: -webkit-center;
+   text-align: -moz-center;
+   text-align: -o-center;
+   text-align: -ms-center;
+}
+
+
+
+/* Topbar CSS Start */
+#topbar { text-align:center; }
+#topbar p,#topbar .social { width:100%; float:none; }
+#topbar .social ul li { display:inline-block; vertical-align:top; float:none; padding:0 7px; }
+/* Topbar CSS End */
+
+/* Header CSS Start */
+#header { height:auto; }
+#header .container { position:relative; } 
+#header .logo { float:none; position:absolute; left:15px; top:0; z-index: 9999999999; }
+
+#nav { float:none;  padding:0;  }
+
+#nav .navbar-toggle { margin:15px 0; border-color:#ff8c19; }
+#nav .navbar-toggle .icon-bar { background:#ff8c19; }
+#nav .navbar-toggle:hover, #nav .navbar-toggle:focus { background:#ff8c19;  }
+#nav .navbar-toggle:hover .icon-bar, #nav .navbar-toggle:focus .icon-bar { background:#fff; }
+
+#nav .navbar-collapse { clear:both; }
+#nav .navbar-collapse > ul { width:100%;}
+
+#nav .navbar-collapse > ul li { float:none; margin:0; padding:0; }
+#nav .navbar-collapse > ul li a { margin:0; padding:0 10px; font-size:14px; line-height:40px; color:#b2b2b2;  }
+#nav .navbar-collapse > ul li.active > a,#nav ul li:hover > a {  }
+#nav .navbar-collapse > ul > li ul { margin-top:0; min-width:10px; width:100%; }
+.navbar-nav .open .dropdown-menu { position:relative; }
+/* Header CSS End */
+
+/* Slider CSS Start */
+#slider .bxslider li .caption h1 { font-size:25px; line-height:40px; }
+#slider .bxslider li .caption p { font-size:18px; }
+/* Slider CSS End */
+
+/* Home Page CSS Start */
+#content .h_row_1 { padding:50px 0; }
+#content .title_1 { font-size:20px; }
+#content .h_row_1 .block { margin-bottom:30px; }
+#content .h_row_2 .opt .opt_1 { padding-bottom:5px; }
+
+#content .h_row_2 { padding:50px 0; }
+#content .h_row_3 { padding:70px 0 50px 0; }
+#content .h_row_3 .block { padding:15px 0; }
+
+#content .h_row_4 { padding:70px 0 50px 0; }
+
+#content .testimonials .bxslider li { padding:0 50px; }
+#content .testimonials p { font-size:16px; }
+#content .testimonials h3 { font-size:18px; }
+
+#content .h_row_5 p { font-size:14px; max-width:360px; }
+#content .h_row_5 p span { width:100px; }
+/* Home Page CSS End */
+
+/* Footer CSS Start */
+#footer .block { text-align:center; padding-bottom:20px; }
+#footer .block h4 { height:auto; padding-bottom:10px; }
+#footer .f_right { text-align:center; }
+#footer .f_right .social { margin:20px 0 0 0; }
+#footer .f_right .social ul { float:none; display:inline-block; vertical-align:top; }
+#footer .f_right .social ul li { margin:0 4px; }
+#footer { padding:50px 0; }
+/* Footer CSS End */
+
+/* Single Post Page CSS Start */
+#content .righbar .post_list ul li .post_desc h4 { font-size:16px; }
+#content .righbar .tech_list ul li .ico { width:65px; }
+#content .righbar .tech_list ul li span { line-height:65px; }
+#content .more_info_c  { text-align:center; }
+#content .more_info_c p { padding:0; float:none; }
+#content .more_info_c .more_info_btn { float:none; display:inline-block; vertical-align:top; margin:20px 0 0 0; width:270px; }
+
+.banner h1 { font-size:40px; line-height:50px; } 
+#content .leftbar h2 { font-size:22px; }
+#content .leftbar .comt_form .txtbox,#content .leftbar .comt_form textarea { font-size:16px; } 
+/* Single Post Page CSS End */
+
+/* Contact Page CSS Start */
+#content .contact_c .con_right { padding:30px 0 0 0; }
+#content .contact_c .con_right .location p { font-size:16px; }
+
+#content .supported { padding:70px 0; }
+#content .supported p { font-size:27px; }
+#content .contact_c .con_left .txtbox,#content .contact_c .con_left textarea { font-size:16px; }
+
+#content.inner { padding-top:50px; }
+#content .contact_c { padding:0 0 50px 0; }
+/* Contact Page CSS End */
+
+/* Blog Page CSS Start */
+#content .blog_c  { padding-bottom:0; }
+/* Blog Page CSS End */
+
+/* Datacenter Page CSS Start */
+#content .datacenter_map .point_1 { left:0; }
+#content .datacenter_map .point_1 .icon { margin: 0 49px 0 0; }
+#content .datacenter_map .point_1 .point_name:after { right:49px; }
+#content .datacenter_map .point_2 { left:0; }
+#content .datacenter_map .point_2 { width:160px; }
+#content .datacenter_map .point_2 .point_name { width:126px; }
+#content .datacenter_map .point .point_name { font-size:11px; }
+#content .datacenter_map .point_4 { right:0; }
+#content .datacenter_map .point_4 .icon { margin-right: 62px; float:right; }
+#content .datacenter_map .point_4 .point_name:after { left:auto; right:62px; }
+
+#content .datacenter_map .point_1 { top:30px; }
+#content .datacenter_map .point_2 { top:100px; }
+#content .datacenter_map .point_3 { top:140px;  }
+#content .datacenter_map .point_4 { top:110px; }
+/* Datacenter Page CSS End */
+
+/* Landing Page CSS Start */
+#content .que_form { padding:50px 0; }
+#content .que_form .opt .opt_1 { padding-bottom:5px; }
+.topbanner .cap_txt p { display:none; }
+.topbanner .cap_txt ul { display:none; } 
+.topbanner .cap_txt .cap_txt_inn { width:85%; }
+.topbanner .cap_txt { top:40px; }
+
+.comp_logos ul li { width:100%; text-align:center; padding:0 10px 10px 0 !important; }
+/* Landing Page CSS End */
+
+/* Recruitment Page CSS Start */
+#content .recruitment .rec_row_1 .txt_1 { min-height:10px; }
+#content .recruitment .rec_row_1 h4 { padding-bottom:40px; }
+#content .recruitment .rec_row_1 { padding:0; }
+#content .recruitment .rec_row_2 { padding:100px 0; }
+#content .recruitment .rec_row_3 { padding:50px 0 25px 0; }
+/* Recruitment Page CSS End */
+
+/* Services Page CSS Start */
+#content .services .ser_nav ul li { width:50%; padding:0 10px !important; text-align:center; }
+#content .services .ser_nav ul li a { display:inline-block; vertical-align:top; min-width:170px; }
+
+#content .services .ser_row_3 .down_c { margin:0 auto; }
+
+#content .team_c .team_row_1 { padding-bottom:40px; }
+#content .ser_form {  padding:70px 0; }
+#content .ser_form .submit_btn { float:none; margin:0 auto; width:100%;}
+#content .h_row_2 .submit_btn{width: 100%;}
+#content .h_row_2 .captcha_box{background: #222222; width:100%;}
+#content .contact_c .con_left .captcha_box{background: #222222; width:100%;}
+#content .contact_c .con_left .submit_btn{width: 100%;}
+#content .team_c .team_row_2 { padding:50px 0; }
+#content .services .ser_row_1 { padding:50px 0 30px 0; }
+#content .services .ser_row_2 { padding:50px 0; }
+#content .services .ser_row_3 { padding:50px 0; }
+/* Services Page CSS End */
+
+/* Testimonials Page CSS Start */
+#content .testi_c .test_row_1 .client_logo ul li { width:100%; padding:0 10px 20px 10px; text-align:center; }
+#content .testi_c .test_row_1 { padding-bottom:30px; }
+#content .testi_c .test_row_2 h2 { font-size:30px; }
+#content .testi_c .test_row_2 { padding:100px 0; }
+/* Testimonials Page CSS End */
+
+/* Approch Page CSS Start */
+#content .approch_c .app_row_1 { padding-bottom:40px; }
+#content .approch_c .app_row_1 .block p { min-height:10px; }
+#content .approch_c .app_row_1 .block { padding-bottom:30px; }
+#content .approch_c .app_row_1 .block .icon { width:128px; }
+#content .approch_c .app_row_1 .block h2 { font-size:26px; }
+#content .approch_c .app_nav ul li { width:50%; padding:0 10px !important; text-align:center; }
+#content .approch_c .app_nav ul li a { display:inline-block; vertical-align:top; min-width:218px; font-size:16px; }
+#content .approch_c .app_row_2 { padding:50px 0; }
+/* Approch Page CSS End */
+
+/* Standard Page CSS Start */
+#content .standard_c .standard_row_3 .block .icon { width:100px; margin:0 15px 0 0; }
+#content .standard_c .standard_row_3 .block .desc { padding-top:10px; }
+#content .standard_c .standard_row_3 .block h2 { font-size:18px; }
+
+#content .standard_c .standard_row_2 { padding:70px 0; }
+#content .standard_c .standard_row_2 h2 { font-size:30px; }
+
+#content .standard_c .standard_row_1 { padding-bottom:50px; }
+#content .standard_c .standard_row_3 { padding:50px 0; }
+/* Standard Page CSS End */
+
+/* Allies Page CSS Start */
+#content .allies_c .allies_row_1 .icon_c .icon h2{ margin-top:10px; font-size:20px; }
+#content .allies_c .allies_row_1 .icon_c .icon img { max-width:80px; }
+#content .allies_c .allies_row_1 .icon_c .plus_icon { top:25px; } 
+
+#content .allies_c .allies_row_1 { padding:0 0 50px 0; }
+
+#content .allies_c .allies_row_2 { padding:70px 0;  }
+#content .allies_c .allies_row_2 h2 { font-size:30px; }
+/* Allies Page CSS End */
+
+/* 404 Page CSS Start */
+.page_not_found .nav_2 ul li a { font-size:12px; }
+.page_not_found h1 { font-size:50px; line-height:normal; }
+/* 404 Page CSS End */ 
+
+/* Services Page CSS Start */ 
+#content .ser_form .upload .upload_btn .filebox { font-size:13px; } 
+#content .ser_form .upload .upload_btn .NFI-button { width:120px; font-size:12px; }
+/* Services Page CSS End */ 
+
+
+
+}
+
+@media (max-width: 480px) {
+
+/* Topbar CSS Start */
+#topbar p { font-size:10px; }
+/* Topbar CSS End */
+
+/* Slider CSS Start */
+#slider .bxslider li .caption {  display:none; }
+/* Slider CSS End */
+
+/* Home Page CSS Start */
+#content .title_1 { font-size:17px; }
+#content p { font-size:14px; line-height:20px; }
+
+#content .h_row_3 .block .icon { width:50px; margin-right:10px; }
+#content .h_row_3 .block .desc h2 { margin:12px 0; }
+
+#content .h_row_5 p { font-size:14px; }
+/* Home Page CSS End */
+
+/* Single Post Page CSS Start */
+#content .leftbar .blog_tags ul li { float:none; padding:0 0 10px 0; }
+#content .leftbar .comt_list > ul > li .user_img { margin-right:15px; }
+#content .leftbar .comt_form .txtbox,#content .leftbar .comt_form textarea { font-size:14px; }
+#content .leftbar .comt_form textarea { height:100px; }
+/* Single Post Page CSS End */
+
+/* All pages Banner CSS Start */
+.banner { padding: 80px 0; } 
+.banner h1 { font-size:30px; line-height:40px;  }
+.banner h1 span { padding: 0 10px; }
+/* All pages Banner CSS End */
+
+/* Contact Page CSS Start */
+#content .contact_c .con_right .location h4 { font-size:14px; } 
+#content .contact_c .con_left .txtbox, #content .contact_c .con_left textarea { font-size:14px; }
+#content .contact_c .con_left textarea { height:100px; }
+#content .contact_c h3 { font-size:16px; }
+/* Contact Page CSS End */
+
+/* Datacenter Page CSS Start */
+#content .datacenter .block .icon { width:50px; margin-right:10px; }
+#content .datacenter .block .desc h2 { line-height:50px; font-size:15px; }
+#content .datacenter_map .point_1 { top:0px; }
+#content .datacenter_map .point_2 { top:70px; }
+#content .datacenter_map .point_3 { top:105px; left:0; }
+#content .datacenter_map .point_4 { top:10px; }
+#content .datacenter_map .point .point_name { width:125px; font-size:11px; }
+#content .more_info_c p { font-size:16px; line-height:22px; }
+/* Datacenter Page CSS End */
+
+/* Landing Page CSS Start */
+.topbanner .cap_txt { top:15px; }
+.topbanner .cap_txt .cap_txt_inn { width:100%; }
+.topbanner .cap_txt h2 { font-size:20px; line-height:24px; }
+.topbanner .cap_txt .more_info_btn { font-size:20px; width:240px; margin-top:10px; }
+/* Landing Page CSS End */
+
+/* Recruitment Page CSS Start */
+#content .recruitment .rec_row_1 h4 { font-size:14px; }
+/* Recruitment Page CSS End */
+
+/* Services Page CSS Start */
+#content .services .ser_nav ul li { width:100%; }
+
+#content .services .down_c { max-width:100%; }
+#content .services .down_c .down_btn a { font-size:14px; }
+
+#content .services .ser_row_3 .ser_list_1 .block .ico { width:50px; margin-right:10px; }
+#content .services .ser_row_3 .ser_list_1 .block .desc h2 { font-size:20px; line-height:50px; }
+/* Services Page CSS End */
+
+/* Testimonials Page CSS Start */
+#content .testi_c .test_row_2 h2 { font-size:26px; }
+#content .testi_c .test_row_2 { padding:70px 0; }
+/* Testimonials Page CSS End */
+
+/* Approch Page CSS Start */
+#content .approch_c .app_row_1 .block h2 { font-size:22px; }
+#content .approch_c .app_nav ul li { width:100%; }
+#content .approch_c .app_row_1 .block ul li { font-size:14px; }
+/* Approch Page CSS End */
+
+/* Standard Page CSS Start */
+#content .standard_c .standard_row_2 h2 { font-size:26px; }
+/* Standard Page CSS End */
+
+/* Allies Page CSS Start */
+#content .allies_c .allies_row_3 h2 { font-size:20px; }
+#content .allies_c .allies_row_2 h2 { font-size:26px; }
+/* Allies Page CSS End */
+
+/* 404 Page CSS Start */ 
+.page_not_found .nav_2 { padding:20px 0; }
+.page_not_found .nav_2 ul li { float:none; width:100%; padding:5px 0; }
+/* 404 Page CSS End */ 
+
+/* Services Page CSS Start */ 
+#content .ser_form .upload .upload_btn { position:relative; top:auto; left:auto; right:auto; padding-bottom:35px;  }
+#content .ser_form .upload .upload_btn .filebox { padding-left:0 !important; width:100%; }
+#content .ser_form .upload .upload_btn .NFI-button { position:absolute !important; bottom:0px; left:0; float:none; top:auto; }
+/* Services Page CSS End */ 
+
+#content .thnx_msz { width:250px; }
+#content .thnx_msz .succ_txt { font-size:14px; }
+#content .thnx_msz p { font-size:17px; }
+
+#content .thnx_msz .msz_icon { width:90px; height:90px; }
+#content .thnx_msz .msz_icon .fa { font-size:50px; line-height:80px; }
+
+
+#content .allies_c .allies_row_3 .ico { width:50px; margin-right:10px; }
+
+#content .standard_c .standard_row_3 .block .icon { width:70px; margin:0 10px 0 0; }
+#content .standard_c .standard_row_3 .block h2 { font-size:16px; }
+
+#content .allies_c .allies_row_1 .icon_c .icon img { max-width:50px; }
+#content .allies_c .allies_row_1 .icon_c .plus_icon { top:10px; background-size:20px auto; } 
+#content .allies_c .allies_row_1 .icon_c .icon h2 { font-size:15px; }
+
+.g-recaptcha { transform:scale(0.8); -moz-transform:scale(0.8); -ms-transform:scale(0.8); -o-transform:scale(0.8); -webkit-transform:scale(0.8); margin-bottom:10px; }
+
+}

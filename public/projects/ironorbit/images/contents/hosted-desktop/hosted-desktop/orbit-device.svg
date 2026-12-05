@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 37.726 52.238">
+  <defs>
+    <style>
+      .cls-1, .cls-3, .cls-4 {
+        fill: none;
+        stroke-linecap: round;
+        stroke-linejoin: round;
+        stroke-miterlimit: 10;
+      }
+
+      .cls-1, .cls-3 {
+        stroke: #424243;
+      }
+
+      .cls-1 {
+        stroke-width: 0.75px;
+      }
+
+      .cls-2 {
+        fill: #2093d1;
+      }
+
+      .cls-4 {
+        stroke: #2093d1;
+      }
+    </style>
+  </defs>
+  <g id="Group_87" data-name="Group 87" transform="translate(0.375 0.375)">
+    <path id="Path_134" data-name="Path 134" class="cls-1" d="M40.6,156.9H10.181A3.14,3.14,0,0,0,7,160.081V199.84a3.14,3.14,0,0,0,3.181,3.181H40.6a3.14,3.14,0,0,0,3.181-3.181V160.081A3.14,3.14,0,0,0,40.6,156.9Z" transform="translate(-7 -156.9)"/>
+    <g id="Group_85" data-name="Group 85" transform="translate(2.783 2.386)">
+      <circle id="Ellipse_32" data-name="Ellipse 32" class="cls-2" cx="1.193" cy="1.193" r="1.193"/>
+      <circle id="Ellipse_33" data-name="Ellipse 33" class="cls-2" cx="1.193" cy="1.193" r="1.193" transform="translate(28.825)"/>
+      <circle id="Ellipse_34" data-name="Ellipse 34" class="cls-2" cx="1.193" cy="1.193" r="1.193" transform="translate(0 38.964)"/>
+      <circle id="Ellipse_35" data-name="Ellipse 35" class="cls-2" cx="1.193" cy="1.193" r="1.193" transform="translate(28.825 38.964)"/>
+    </g>
+    <path id="Path_135" data-name="Path 135" class="cls-1" d="M40.6,156.9H10.181A3.14,3.14,0,0,0,7,160.081v45.126a3.14,3.14,0,0,0,3.181,3.181h9.94V206.2a.8.8,0,0,1,1.59,0v2.187H23.5V206.2a.8.8,0,0,1,1.59,0v2.187H26.88V206.2a.8.8,0,0,1,1.59,0v2.187h1.789V206.2a.8.8,0,0,1,1.59,0v2.187H40.8a3.14,3.14,0,0,0,3.181-3.181V160.081A3.449,3.449,0,0,0,40.6,156.9Z" transform="translate(-7 -156.9)"/>
+    <path id="Path_136" data-name="Path 136" class="cls-1" d="M17.7,172.9l7.952,7.753h4.572" transform="translate(3.571 -141.093)"/>
+    <circle id="Ellipse_36" data-name="Ellipse 36" class="cls-2" cx="0.994" cy="0.994" r="0.994" transform="translate(17.693 22.663)"/>
+    <circle id="Ellipse_37" data-name="Ellipse 37" class="cls-3" cx="4.175" cy="4.175" r="4.175" transform="translate(14.512 19.482)"/>
+    <path id="Path_137" data-name="Path 137" class="cls-1" d="M11.4,173.74a9.969,9.969,0,0,1,9.94-9.94" transform="translate(-2.653 -150.083)"/>
+    <g id="Group_86" data-name="Group 86" transform="translate(5.566 10.536)">
+      <path id="Path_138" data-name="Path 138" class="cls-4" d="M9.8,175.321a13.125,13.125,0,0,1,23.855-7.554" transform="translate(-9.8 -162.2)"/>
+      <path id="Path_139" data-name="Path 139" class="cls-4" d="M34.954,168.8a13.108,13.108,0,0,1-13.12,13.12A13.449,13.449,0,0,1,10.9,176.155" transform="translate(-8.713 -155.68)"/>
+      <path id="Path_140" data-name="Path 140" class="cls-4" d="M23.578,162.9v4.175H20" transform="translate(0.277 -161.508)"/>
+      <path id="Path_141" data-name="Path 141" class="cls-4" d="M10.9,176.775V172.6h3.578" transform="translate(-8.713 -151.925)"/>
+    </g>
+  </g>
+</svg>
