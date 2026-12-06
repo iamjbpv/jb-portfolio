@@ -1,5 +1,6 @@
 import { HiArrowDown, HiArrowRight, HiChevronDown } from "react-icons/hi2";
 import { experience, links, projects, stack } from "./data";
+import HeroTags from "./HeroTags";
 import MobileNav from "./MobileNav";
 import ThemeToggle from "./ThemeToggle";
 import WorkSection from "./WorkSection";
@@ -12,6 +13,7 @@ const nav = [
 ];
 
 const shidoHR = projects.find((p) => p.tier === "feature");
+
 
 const stats = [
   { value: "9+", label: "years building for the web" },
@@ -68,14 +70,14 @@ export default function Home() {
             <p className="font-mono text-[13px] uppercase tracking-[0.08em] text-accent">
               Full stack developer · Tarlac, PH · Remote
             </p>
-            <h1 className="font-display text-[clamp(40px,6vw,76px)] font-bold leading-[1.02] tracking-[-0.03em]">
-              I help teams build web apps, customer portals and internal tools.
+            <h1 className="text-balance font-display text-[clamp(40px,6vw,76px)] font-bold leading-[1.02] tracking-[-0.03em]">
+              Got an idea? Let&apos;s build it.
             </h1>
             <p className="max-w-[620px] text-lg leading-relaxed text-muted sm:text-[19px]">
-              9+ years of frontend and full stack work on customer portals, CRM integrations, e-commerce stores and internal
-              systems, mostly as part of product and agency teams. Strongest in React and Next.js, with backend work in PHP,
-              Node and .NET.
+              Whatever the idea, chances are I&apos;ve built something close to it. 9+ years of full stack work with React,
+              Next.js, Laravel, Node and .NET.
             </p>
+            <HeroTags />
             <div className="flex flex-wrap gap-3">
               <a
                 href="#work"

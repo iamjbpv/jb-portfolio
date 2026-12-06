@@ -1,9 +1,9 @@
 "use client";
 
 import { LayoutGroup, motion } from "framer-motion";
-import { useCallback, useState } from "react";
+import { useCallback, useEffect, useState } from "react";
 import { HiArrowRight } from "react-icons/hi2";
-import { categories, projects, type Category, type Project } from "./data";
+import { categories, projects, SHOW_PROJECTS_EVENT, type Category, type Project } from "./data";
 import { PrivateCover, ProjectPreview } from "./ProjectPreview";
 
 type Filter = Category | "all";
@@ -30,6 +30,30 @@ export default function WorkSection() {
   const next = at >= 0 && at < visible.length - 1 ? visible[at + 1] : undefined;
 
   const byTier = (tier: Project["tier"]) => ordered.filter((p) => p.tier === tier);
+
+  // The hero tags ask to see the projects for a field: show All, scroll to the first one and flash them all.
+  useEffect(() => {
+    const onShow = (e: Event) => {
+      const names = (e as CustomEvent<string[]>).detail;
+      setPreview(null);
+      setFilter("all");
+      window.setTimeout(() => {
+        const cards = [...document.querySelectorAll<HTMLElement>("#work [data-project]")].filter((el) =>
+          names.includes(el.dataset.project ?? ""),
+        );
+        if (!cards.length) return;
+        const reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+        cards[0].scrollIntoView({ behavior: reduce ? "auto" : "smooth", block: "center" });
+        cards.forEach((el) => {
+          el.classList.remove("project-flash");
+          void el.offsetWidth; // restart the animation if the same tag is clicked twice
+          el.classList.add("project-flash");
+        });
+      }, 80);
+    };
+    window.addEventListener(SHOW_PROJECTS_EVENT, onShow);
+    return () => window.removeEventListener(SHOW_PROJECTS_EVENT, onShow);
+  }, []);
 
   return (
     <section id="work" className="mx-auto flex max-w-[1200px] flex-col gap-8 px-6 pb-[88px] pt-12">
@@ -149,6 +173,7 @@ function FeatureCard({ project, onOpen }: { project: Project; onOpen: OnOpen }) 
       <motion.button
         type="button"
         layoutId={`card-${project.name}`}
+        data-project={project.name}
         onClick={() => onOpen(project)}
         whileHover={lift}
         className={`${cardBase} flex flex-col rounded-3xl md:flex-row`}
@@ -178,6 +203,7 @@ function HighlightCard({ project, onOpen }: { project: Project; onOpen: OnOpen }
       <motion.button
         type="button"
         layoutId={`card-${project.name}`}
+        data-project={project.name}
         onClick={() => onOpen(project)}
         whileHover={lift}
         className={`${cardBase} flex h-full flex-col rounded-[20px]`}
@@ -217,6 +243,7 @@ function SmallCard({
       <motion.button
         type="button"
         layoutId={`card-${project.name}`}
+        data-project={project.name}
         onClick={() => onOpen(project)}
         whileHover={lift}
         className={`${cardBase} flex h-full flex-col rounded-2xl`}
@@ -240,6 +267,7 @@ function ListRow({ project, onOpen }: { project: Project; onOpen: OnOpen }) {
       <motion.button
         type="button"
         layoutId={`card-${project.name}`}
+        data-project={project.name}
         onClick={() => onOpen(project)}
         className="group flex w-full flex-wrap items-center justify-between gap-x-6 gap-y-1 border-t border-line-soft bg-ground py-4 text-left transition-colors hover:bg-card sm:px-2"
       >

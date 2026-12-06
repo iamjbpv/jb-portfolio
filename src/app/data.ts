@@ -175,10 +175,10 @@ export const projects: Project[] = [
     url: "/projects/mindnation/index.html",
     cta: "Open UI demo",
     images: m("mindnation", 3),
-    blurb: "Agora conferencing, micro-break reminders, dashboards.",
+    blurb: "Mental health app where people book sessions with care providers. Agora video sessions, micro-break reminders, dashboards.",
     summary:
-      "Added features and fixed UI bugs in the MindNation web application, integrated Agora web conferencing for live sessions, built micro-break health reminders, and created dashboard and chart components. The demo is a static copy of the public homepage with the member Microbreaks and video-session booking tools layered on top, running on sample data.",
-    tags: ["Frontend", "Agora", "Dashboards", "Charts"],
+      "MindNation is a mental health app where people book sessions with mental health care providers. I added features and fixed UI bugs in the web application, integrated Agora web conferencing for live sessions, built micro-break health reminders, and created dashboard and chart components. The demo is a static copy of the public homepage with the member Microbreaks and video-session booking tools layered on top, running on sample data.",
+    tags: ["Frontend", "Mental health", "Booking", "Agora", "Dashboards"],
   },
   {
     name: "Coursebank Open edX Theme",
@@ -279,14 +279,15 @@ export const projects: Project[] = [
   {
     name: "Energetic Smile",
     icon: HiOutlineGlobeAlt,
-    eyebrow: "WordPress",
+    eyebrow: "WordPress · Live",
     tier: "card",
     categories: ["cms"],
     url: "https://energeticsmile.com/",
     images: m("energetic-smile", 1),
-    blurb: "Dental practice website.",
-    summary: "Website for a dental practice.",
-    tags: ["WordPress", "Healthcare"],
+    blurb: "Bright, welcoming dental practice site, from the designer's mockups to a live WordPress launch.",
+    summary:
+      "A bright, welcoming website for Energetic Smile, a dental practice. I took the designer's mockups and brought them to life as a responsive, pixel-accurate build, then set it up on WordPress and launched it.",
+    tags: ["UI", "Design to HTML", "WordPress", "Deployment", "Healthcare"],
   },
   {
     name: "IronOrbit Website",
@@ -298,9 +299,9 @@ export const projects: Project[] = [
     url: "/projects/ironorbit/index.html",
     cta: "Open site demo",
     images: m("ironorbit", 5),
-    blurb: "Marketing site for a cloud hosted-desktop provider. I built the UI, converting the designer's Figma and PDF designs into responsive HTML and CSS.",
+    blurb: "Space-themed site for a cloud desktop provider. I hand-coded the designer's Figma and PDF designs into responsive pages.",
     summary:
-      "Marketing website for IronOrbit, a cloud hosted-desktop and application hosting provider (2018 to 2019). My part was the UI: the designer handed me the designs in Figma and PDF, and I converted them into responsive HTML and CSS pages by hand, including the navbar and its breakpoints, the homepage and the Orbital Atomics (GPU desktops for CAD) page, fixes for responsive and browser-zoom layout issues, and invisible reCAPTCHA on the lead and contact forms. I also built the referral program landing page as a WordPress template with ACF and Contact Form 7. The demo is a static copy of the site with tracking removed and the forms answered in the browser; the referral page is rebuilt from its template and design mockup.",
+      "A space-themed marketing site for IronOrbit, a cloud hosted-desktop provider (2018 to 2019). My part was the UI: I hand-coded the designer's Figma and PDF designs into responsive pages, from the rocket-launch homepage to the Orbital Atomics page for GPU-powered CAD desktops, and hunted down layout bugs across every breakpoint and browser zoom level. I also added invisible reCAPTCHA to the lead forms and built the referral program landing page as a WordPress template with ACF and Contact Form 7. The demo is a static copy of the site with tracking removed and the forms answered in the browser; the referral page is rebuilt from its template and design mockup.",
     tags: ["UI", "Figma to HTML", "HTML/CSS", "jQuery", "Responsive", "WordPress"],
   },
   {
@@ -313,38 +314,40 @@ export const projects: Project[] = [
     url: "/projects/sacatech/index.html",
     cta: "Open site demo",
     images: m("sacatech", 5),
-    blurb: "Managed IT company site with a job board and admin panel. I built the UI from the designer's designs.",
+    blurb: "Managed IT company site with a built-in job board. I turned the designer's designs into the site's UI.",
     summary:
-      "Website for SACA Technologies, a managed IT services company and IronOrbit's parent (2019). My part was the UI: converting the designer's designs into responsive HTML and CSS pages. The PHP site includes service and city pages, a blog, contact forms, and a job board: an admin panel where staff sign in and add, edit and remove job postings with a WYSIWYG editor, and careers pages that list the postings and take resume uploads. The demo is a static copy of the site with tracking removed. The job board runs in the browser on fictional postings: type any username and password to open the admin panel, and changes show on the public careers pages.",
+      "The website for SACA Technologies, a managed IT company and IronOrbit's parent (2019). My part was the UI: I turned the designer's designs into responsive pages across the whole site, from the service and city pages to the blog and careers. The site also runs its own job board, where staff sign in, write postings in a WYSIWYG editor, and collect resume uploads from applicants. The demo is a static copy with tracking removed, and the job board runs in your browser on fictional postings: type any username and password to open the admin panel, and your changes show up on the public careers pages.",
     tags: ["UI", "HTML/CSS", "PHP", "MySQL", "jQuery", "Job board"],
   },
   {
     name: "Doventry",
     icon: SiWordpress,
-    eyebrow: "QADWorks",
+    eyebrow: "QADWorks · Live",
     tier: "card",
     categories: ["cms"],
     company: "QADWorks",
     url: "https://doventry.com/",
     embed: false,
     images: m("doventry", 1),
-    blurb: "WordPress site.",
-    summary: "WordPress website development.",
-    tags: ["WordPress"],
+    blurb: "Cinematic author and filmmaker site, from the designer's mockups to a live WordPress launch.",
+    summary:
+      "A moody, cinematic home for Doventry Books, an author and filmmaker's books, films and email list. I turned the designer's dark-and-gold mockups into a responsive build that keeps every detail, set it up on WordPress, and launched it.",
+    tags: ["UI", "Design to HTML", "WordPress", "Deployment"],
   },
   {
     name: "Inevitably Homegrown",
     icon: SiShopify,
-    eyebrow: "QADWorks",
+    eyebrow: "QADWorks · Live",
     tier: "card",
     categories: ["cms"],
     company: "QADWorks",
     url: "https://inevitablyhomegrown.com",
     embed: false,
     images: m("inevitably-homegrown", 1),
-    blurb: "Shopify store development and setup.",
-    summary: "Shopify e-commerce store development and setup.",
-    tags: ["Shopify", "E-commerce"],
+    blurb: "Shopify store from blank slate to open for business: Figma to custom theme, products stocked, launched.",
+    summary:
+      "I took Inevitably Homegrown's Shopify store from blank slate to open for business: turned the Figma designs into a custom theme, stocked the catalog with products, set up the store, and launched it.",
+    tags: ["Shopify", "E-commerce", "Figma to HTML", "Store setup", "Launch"],
   },
 ];
 
@@ -515,3 +518,33 @@ export const links = {
   github: "https://github.com/iamjbpv",
   resume: "/Jan-Brian-Villamayor-Resume-ATS.pdf",
 };
+
+/** Fields and kinds of systems I've worked on, shown as tags in the hero. Each tag lists the projects
+ *  (by `name`) it scrolls to; a tag with no projects here is shown but isn't clickable. */
+export const workedOn: { label: string; projects: string[] }[] = [
+  { label: "Logistics", projects: ["Quantem SOF & Odfjell SOF", "Odfjell Customer Portal"] },
+  { label: "Healthcare", projects: ["Hospital Management System", "Energetic Smile"] },
+  { label: "Mental health", projects: ["MindNation Web App"] },
+  { label: "HR & payroll", projects: ["ShidoHR: HR & Payroll System"] },
+  { label: "Schools", projects: ["Breeze", "Coursebank Open edX Theme"] },
+  { label: "Gaming", projects: ["SelectStart", "Respawnify"] },
+  { label: "E-commerce", projects: ["Inevitably Homegrown"] },
+  { label: "Ticketing", projects: ["Ticketing and Inventory Management System"] },
+  { label: "Booking", projects: ["MindNation Web App", "SelectStart"] },
+  { label: "Inventory", projects: ["Ticketing and Inventory Management System"] },
+  { label: "POS", projects: [] },
+  { label: "Event management", projects: ["Breeze", "SelectStart"] },
+  { label: "IoT", projects: ["Duke Connected Equipment Platform"] },
+  { label: "Mobile chat", projects: ["Banter App"] },
+  {
+    label: "Marketing websites",
+    projects: ["IronOrbit Website", "SACA Technologies Website", "Energetic Smile", "Respawnify", "Doventry", "Monique Ong Website"],
+  },
+  {
+    label: "WordPress",
+    projects: ["Respawnify", "Anti-Human Trafficking Intelligence Initiative", "Energetic Smile", "Monique Ong Website", "Doventry"],
+  },
+];
+
+/** Fired by the hero tags; WorkSection scrolls to and highlights the projects named in `detail`. */
+export const SHOW_PROJECTS_EVENT = "show-projects";
