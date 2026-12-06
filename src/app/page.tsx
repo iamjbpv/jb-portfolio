@@ -1,4 +1,4 @@
-import { HiArrowDown, HiArrowRight, HiChevronDown } from "react-icons/hi2";
+import { HiArrowDown, HiArrowRight, HiCheck, HiChevronDown } from "react-icons/hi2";
 import { experience, links, projects, stack } from "./data";
 import HeroTags from "./HeroTags";
 import MobileNav from "./MobileNav";
@@ -14,12 +14,19 @@ const nav = [
 
 const shidoHR = projects.find((p) => p.tier === "feature");
 
+/** What the hero card says I take on, and the numbers that back it up. */
+const offers = [
+  "Web apps and portals",
+  "Websites and online stores",
+  "Integrations and automations",
+  "Fixing or finishing an app",
+];
 
 const stats = [
-  { value: "9+", label: "years building for the web" },
-  { value: String(projects.length), label: "projects worked on" },
-  { value: String(experience.length), label: "teams and clients" },
-  { value: String(projects.filter((p) => p.url).length), label: "live sites and demos" },
+  { value: String(projects.length), label: "projects shipped" },
+  { value: String(projects.filter((p) => p.url).length), label: "live to click through" },
+  { value: "10+", label: "industries served" },
+  { value: "9+", label: "years on the web" },
 ];
 
 const mainJobs = experience.filter((j) => !j.early);
@@ -65,7 +72,7 @@ export default function Home() {
 
       <main>
         {/* Hero */}
-        <section className="mx-auto flex max-w-[1200px] flex-wrap items-end gap-12 px-6 pb-[72px] pt-16 sm:pt-[88px]">
+        <section className="mx-auto flex max-w-[1200px] flex-wrap items-center gap-12 px-6 pb-[72px] pt-16 sm:pt-[88px]">
           <div className="reveal-load flex min-w-0 flex-[999_1_560px] flex-col gap-6">
             <p className="font-mono text-[13px] uppercase tracking-[0.08em] text-accent">
               Full stack developer · Tarlac, PH · Remote
@@ -95,7 +102,7 @@ export default function Home() {
           </div>
 
           <aside
-            className="reveal-load flex min-w-0 flex-[1_1_300px] flex-col gap-5 rounded-[20px] border border-line bg-card p-6"
+            className="reveal-load flex min-w-0 flex-[1_1_320px] flex-col gap-5 rounded-[20px] border border-line bg-card p-6"
             style={{ animationDelay: "120ms" }}
           >
             <div className="flex items-center gap-2.5 text-sm font-semibold">
@@ -103,13 +110,31 @@ export default function Home() {
                 <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-live opacity-60 motion-reduce:animate-none" />
                 <span className="relative inline-flex h-2.5 w-2.5 rounded-full bg-live" />
               </span>
-              Open to remote / WFH roles
+              Open to working with you
             </div>
-            <dl className="grid grid-cols-2 gap-4">
+            <div>
+              <p className="font-display text-2xl font-bold tracking-[-0.01em]">Need something built?</p>
+              <ul className="mt-3 flex flex-col gap-2 text-[15px]">
+                {offers.map((offer) => (
+                  <li key={offer} className="flex items-start gap-2.5">
+                    <HiCheck className="mt-0.5 shrink-0 text-lg text-accent" />
+                    {offer}
+                  </li>
+                ))}
+              </ul>
+            </div>
+            <a
+              href="#contact"
+              className="group inline-flex min-h-12 items-center justify-center gap-2 rounded-xl bg-accent-solid px-5 text-sm font-semibold text-white transition hover:bg-accent-hover"
+            >
+              Tell me about your idea
+              <HiArrowRight className="transition-transform group-hover:translate-x-1" />
+            </a>
+            <dl className="grid grid-cols-2 gap-x-4 gap-y-3 border-t border-line pt-4">
               {stats.map((s) => (
                 <div key={s.label} className="flex flex-col-reverse">
-                  <dt className="text-[13px] text-muted">{s.label}</dt>
-                  <dd className="font-display text-[40px] font-bold leading-tight">{s.value}</dd>
+                  <dt className="text-xs leading-snug text-muted">{s.label}</dt>
+                  <dd className="font-display text-[28px] font-bold leading-tight">{s.value}</dd>
                 </div>
               ))}
             </dl>
@@ -118,13 +143,13 @@ export default function Home() {
                 href={shidoHR.url}
                 target="_blank"
                 rel="noreferrer"
-                className="group flex items-center justify-between gap-3 rounded-xl bg-accent-soft px-4 py-3.5 text-sm font-semibold text-accent-on-soft"
+                className="group -mt-1 flex items-center justify-between gap-3 rounded-xl bg-accent-soft px-4 py-2.5 text-sm font-semibold text-accent-on-soft"
               >
                 <span>
-                  <span className="block font-mono text-[11px] font-medium uppercase tracking-[0.08em] text-muted">Now building</span>
-                  ShidoHR, HR and payroll SaaS
+                  <span className="font-mono text-[11px] font-medium uppercase tracking-[0.08em] text-muted">Now building </span>
+                  ShidoHR, an HR and payroll SaaS
                 </span>
-                <HiArrowRight className="shrink-0 text-lg transition-transform group-hover:translate-x-1" />
+                <HiArrowRight className="shrink-0 transition-transform group-hover:translate-x-1" />
               </a>
             ) : null}
           </aside>
