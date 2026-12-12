@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { Inter, JetBrains_Mono, Space_Grotesk } from "next/font/google";
+import Analytics from "./Analytics";
 import "./globals.css";
 
 const inter = Inter({ variable: "--font-inter", subsets: ["latin"] });
@@ -29,7 +30,10 @@ export default function RootLayout({
       <head>
         <script dangerouslySetInnerHTML={{ __html: themeScript }} />
       </head>
-      <body className="min-h-full bg-ground font-sans text-ink">{children}</body>
+      <body className="min-h-full bg-ground font-sans text-ink">
+        {children}
+        <Analytics />
+      </body>
     </html>
   );
 }

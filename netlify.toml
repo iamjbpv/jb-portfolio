@@ -3,3 +3,7 @@
 
 [build.environment]
   NODE_VERSION = "22"
+
+# Google Analytics: live site only, so local runs and deploy previews are not counted.
+[context.production.environment]
+  NEXT_PUBLIC_GA_ID = "G-8S8P5QGGWE"
