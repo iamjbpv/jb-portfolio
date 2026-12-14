@@ -11,3 +11,20 @@
   box-shadow: 0 4px 14px rgba(0, 0, 0, 0.25);
 }
 .hms-demo-badge a { color: #7dd3fc; }
+
+/* Patient record buttons, moved from the top bar into the sidebar. */
+.sidebar-menu .hms-records-for {
+  margin: 8px 10px 4px 5px;
+  padding: 8px 10px;
+  border-left: 3px solid #3c8dbc;
+  background: rgba(255, 255, 255, 0.06);
+  color: #b8c7ce;
+  font-size: 12px;
+  line-height: 1.4;
+  white-space: normal;
+}
+.sidebar-menu .hms-records-for strong { display: block; color: #fff; font-size: 14px; }
+.sidebar-menu .hms-records-for strong:empty::before { content: "No patient selected"; font-weight: 400; }
+.sidebar-menu .treeview-menu > li.hms-record > a { padding: 8px 5px 8px 15px; color: #d2dde2; }
+.sidebar-menu .treeview-menu > li.hms-record > a:hover,
+.sidebar-menu .treeview-menu > li.hms-record > a:focus { color: #fff; background: rgba(255, 255, 255, 0.08); }
