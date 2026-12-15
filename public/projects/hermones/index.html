@@ -1,0 +1,1045 @@
+<!doctype html>
+<html class="h-100" lang="en">
+
+    <head>
+    <meta charset="UTF-8">
+    <title>HERmones (UI demo)</title>
+    
+    
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" id="viewport-mobile">
+    <meta http-equiv="x-ua-compatible" content="ie=edge">
+    <link rel="shortcut icon" href="images/favicon.png">
+    <meta name="description" content="The women&#039;s health app for hormone tracking, expert consultations with Hormone Specialists and Lifestyle Coaches that support perimenopause, menopause, and beyond.">
+    <meta name="keywords" content="mental wellness,mental solution,health platform,mindnation llc">
+        
+    
+    <link href="css/frontend.css" rel="stylesheet">
+    <link href="css/frontend-home.css" rel="stylesheet">
+    <link href="css/frontend-custom-2.css" rel="stylesheet">
+    <link href="css/frontend-custom-3.css" rel="stylesheet">
+
+    <link href="https://fonts.googleapis.com/css2?family=Bakbak+One&family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+
+    
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/1.11.3/jquery.min.js"></script>
+    
+    
+    <script src="js/bootstrap.min.js"></script>
+    
+    
+    
+    
+    
+    
+
+    
+    
+<meta name="robots" content="noindex, nofollow">
+</head>
+
+    <body class="home hm-new-page no-padding-bottom h-100">
+      
+                <div class="collapse multi-collapse bg-light " id="loginCollapse">
+          
+        </div>
+        <div class="collapse multi-collapse show " id="mainCollapse">
+
+            <style>
+    nav.navbar .navbar-brand {
+        width: 110px;
+    }
+
+    .btn-pastel-blue {
+        background-color: #98d5d7 !important;
+        color: #444 !important;
+    }
+
+    .btn-pastel-blue:hover {
+        background-color: #9ddadc !important;
+        color: #444 !important;
+    }
+
+    .btn-h-purple {
+        background-color: #5b4c8b !important;
+        color: #fff !important;
+    }
+
+    .btn-h-purple:hover {
+        background-color: #5e4f8e !important;
+        color: #fff !important;
+    }
+
+    .bg-h-purple {
+        background-color: #5b4c8b !important;
+    }
+
+    .text-h-purple {
+        color: #5b4c8b !important;
+    }
+
+    .section-app-intro {
+        background-color: #f2feff !important;
+        color: #444 !important;
+    }
+
+    .bg-h-orange {
+        background-color: #fc804f !important;
+    }
+
+    .bg-h-light-orange {
+        background-color: #fff8f8 !important;
+    }
+
+    .btn-h-orange {
+        background-color: #fc804f !important;
+        color: #fff !important;
+    }
+
+    .btn-h-orange:hover {
+        background-color: #ff8353 !important;
+        color: #fff !important;
+    }
+
+    .text-h-orange {
+        color: #fc804f !important;
+    }
+
+    .btn-rounded {
+        border-radius: 50px !important;
+    }
+
+    .text-h-dark {
+        color: #444 !important;
+    }
+
+    .text-serif {
+        font-family: "Libre Baskerville", serif !important;
+    }
+
+    .text-bold {
+        font-weight: 700 !important;
+    }
+
+    .show-on-mobile {
+        display: none;
+    }
+
+    .hide-on-mobile {
+        display: block;
+    }
+
+    .text-transform-none {
+        text-transform: none;
+    }
+
+    .bg-cloud {
+        display: block;
+        z-index: 1;
+    }
+
+    .footer-illus {
+        height: 300px;
+    }
+
+    .header-mobile-bg {
+        display: none;
+    }
+
+    .benefits-img {
+        width: 100px;
+    }
+
+    .privacy-table td {
+        word-wrap: break-word;
+    }
+
+    @media (max-width: 767.98px) {
+        .show-on-mobile {
+            display: block;
+        }
+
+        .hide-on-mobile {
+            display: none;
+        }
+
+        .footer-illus {
+            height: 200px;
+        }
+
+        .bg-cloud {
+            display: none;
+        }
+
+        .benefits-img {
+            width: 80px;
+        }
+    }
+
+    @media (max-width: 991.98px) {
+        .header-mobile-bg {
+            display: block;
+        }
+    }
+</style>
+<style>
+    .journey-img {
+        height: 400px;
+        margin-right: -100px
+    }
+
+    @media (max-width: 767.98px) {
+        .journey-img {
+            height: auto;
+            width: 100%;
+            margin-right: 0
+        }
+    }
+
+
+    #home-app-pop .modal-body {
+        padding: 0;
+        background: #B3BCC9;
+        border-top-left-radius: 25px;
+        border-top-right-radius: 25px;
+        /* background: transparent !important; */
+    }
+
+    #home-app-pop .modal-dialog {
+        max-width: 600px;
+    }
+
+    #home-app-pop a {
+        background: #564787;
+        font-family: "Scandia";
+        font-weight: 700;
+        font-size: 24px;
+        color: white;
+    }
+
+    #home-app-pop h1 {
+        font-family: "Gibson";
+        font-weight: 700;
+        font-size: 32px;
+        color: #0D1937;
+        text-align: center;
+    }
+
+    #home-app-pop .modal-footer {
+        padding: 0;
+        border-bottom-left-radius: 20px;
+        border-bottom-right-radius: 20px;
+    }
+
+    #home-app-pop .modal-footer a {
+        width: 48%;
+        text-transform: normal;
+    }
+
+    .modal-content {
+        background: transparent;
+    }
+
+    .modal-backdrop {
+        /* background: transparent; */
+        background: black;
+        opacity: 0.1 !important;
+    }
+
+    @media (max-width: 767.98px) {
+        .journey-img {
+            height: auto;
+            width: 100%;
+        }
+
+
+        #home-app-pop .modal-footer a {
+            width: 100%;
+            text-transform: normal;
+            font-size: 21px;
+        }
+    }
+</style>
+<header>
+    
+    <div class="container container-xl-2 mt-5 position-relative">
+        <nav class="navbar navbar-light position-relative">
+            
+            <div class="d-flex w-100 justify-content-between align-items-center px-0 px-lg-4">
+                
+                <button class="navbar-toggler d-lg-none" type="button" onClick="jQuery('.her-collapse').toggle()">
+
+                    <div class="d-flex align-items-center" style="gap:10px">
+                        <div>
+                            <svg width="22" height="20" viewBox="0 0 25 23" fill="none"
+                                xmlns="http://www.w3.org/2000/svg">
+                                <path d="M0 1.5H25M0 11.5H25M0 21.5H25" stroke="#0D1937" stroke-width="3" />
+                            </svg>
+                        </div>
+                        <div class="mt-1 menu-title">
+                            MENU
+                        </div>
+
+                    </div>
+
+                </button>
+                <ul class="navbar-main d-none d-lg-flex">
+                    <li class="nav-item "><a href="wtf-is-inside-hermones.html">WTF IS INSIDE HERMONES?</a></li>
+                    <li class="nav-item "><a href="so-is-this-normal.html">SO... IS THIS NORMAL?</a></li>
+                    <li class="nav-item "><a href="why-its-not-just-you.html">WHY IT’S NOT JUST YOU</a></li>
+                    <li class="nav-item "><a href="herd.html">HERd</a></li>
+                    <li class="nav-item "><a href="founder.html">FOUNDER</a></li>
+                </ul>
+
+                
+                <a class="navbar-brand py-0 m-0 ml-auto" href="index.html">
+                    <img height="80px" width="auto" src="images/hermones/hermones-new.png"
+                        class="logo" alt="Logo">
+                </a>
+            </div>
+
+            
+            <div class="collapse navbar-collapse her-collapse">
+                <ul class="navbar-nav px-4 py-3">
+                    <li class="nav-item ">
+                        <a class="nav-link" href="wtf-is-inside-hermones.html">WTF Is Inside
+                            HERmones?</a>
+                    </li>
+
+                    <li class="nav-item ">
+                        <a class="nav-link" href="so-is-this-normal.html">So... Is This Normal?</a>
+                    </li>
+
+                    <li class="nav-item ">
+                        <a class="nav-link" href="why-its-not-just-you.html">Why It’s Not Just You</a>
+                    </li>
+
+                    <li class="nav-item ">
+                        <a class="nav-link" href="herd.html">HERd</a>
+                    </li>
+                    </li>
+
+                    <li class="nav-item ">
+                        <a class="nav-link" href="founder.html">Founder</a>
+                    </li>
+                </ul>
+            </div>
+        </nav>
+    </div>
+
+
+
+</header>
+
+
+
+
+<script>
+    $(document).ready(function(e) {
+
+        $('.dropdown.custom-dropdown>a,.dropdown.custom-dropdown>button').on('click', function(event) {
+            $(this).parent().toggleClass('show');
+            $(this).parent().find('.dropdown-menu').toggleClass('show');
+        });
+
+        $('body').on('click', function(e) {
+            if (!$('.dropdown.custom-dropdown').is(e.target) &&
+                $('.dropdown.custom-dropdown').has(e.target).length === 0
+            ) {
+                $('.dropdown.custom-dropdown').removeClass('show');
+                $('.dropdown.custom-dropdown .dropdown-menu').removeClass('show');
+            }
+        });
+
+        $("#mobile-menu-toggler").click(function(event) {
+            $(this).parent().collapse('hide');
+        });
+
+        $('#mobile-menu-zone-toggler').click(function(event) {
+            $(this).parent().collapse('hide');
+        });
+
+        $('.openDLAPP').on('click', function() {
+            $('#home-app-pop').modal('show');
+        });
+        $('.btnCloseDLAPP').on('click', function() {
+            $('#home-app-pop').modal('hide');
+        });
+        $('.copy-link').on('click', async function() {
+            const currentURL = window.location.href;
+
+            try {
+                if (navigator.clipboard?.writeText) {
+                    await navigator.clipboard.writeText(currentURL);
+                    alert(`Copied: ${currentURL}`);
+                } else {
+                    const $temp = $('<input>');
+                    $('body').append($temp);
+                    $temp.val(currentURL).select();
+                    document.execCommand('copy');
+                    $temp.remove();
+                    alert(`Link Copied`);
+                }
+            } catch (err) {
+                console.error('Clipboard copy failed:', err);
+            }
+        });
+
+    });
+</script>
+
+            <main class="main">
+                
+    
+
+    
+    
+
+    <div class="container container-xl-2 d-none d-lg-block">
+        <div class="d-flex align-items-center her-hero  my-2">
+            <div class="">
+                <div class="row">
+                    <div class="col-5"></div>
+                    <div class="col-7">
+                        <h1>MENOPAUSE IS A BITCH. SO ARE WE.</h1>
+                        <p class="mb-3">The unapologetic toolkit for your hormones, your chaos, and your glow.</p>
+                        <a class="btn btn-her-1 mb-4 w-100" href="wtf-is-inside-hermones.html#ritual-kits">
+                            Start Your Ritual — Feel Better Today
+                        </a>
+                        <a class="btn btn-her-2 w-100" href="wtf-is-inside-hermones.html#feeling-alien">
+                            Hormonize Your Look
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="container container-xl-2 d-lg-none">
+        <div class="d-flex align-items-center her-hero-mobile  my-2">
+            <div class="d-flex flex-column h-100 justify-content-between container">
+                <div>
+                    <h1 class="text-center">MENOPAUSE IS A BITCH. SO ARE WE.</h1>
+                    <p class="text-center">The unapologetic toolkit for your hormones, your chaos, and your glow.
+                    </p>
+                </div>
+                <div>
+                    
+                          <a class="btn btn-her-1 w-100 mb-3" href="wtf-is-inside-hermones.html#ritual-kits">
+                            Start Your Ritual — Feel Better Today
+                        </a>
+                    
+                        <a class="btn btn-her-2 w-100" href="wtf-is-inside-hermones.html#feeling-alien">
+                            Hormonize Your Look
+                        </a>
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+
+
+
+    <div class="container container-xl-2">
+        <div class="d-flex flex-column flex-lg-row flex-nowrap flex-column-reverse" style="gap:0.5rem">
+            <div class="">
+                <div class="bubble-wdiv p-4 position-relative">
+                    <div class="position-relative p-5  d-none d-lg-block" style="height:336px">
+                        <img src="images/hermones/I-Was-Hormonal-Bubble.png" height="auto" width="100%" />
+
+                    </div>
+                    <div class="bubble-content mx-5 mb-2 mt-4">
+                        <h2>
+                            And no one gave me a manual — so I built <span>HERmones.</span>
+                        </h2>
+                        <p>Welcome to the first app that tracks your glow, supports your journey, and helps you navigate your hormones with clarity and humor.
+                        </p>
+                    </div>
+
+                </div>
+            </div>
+            <div class="position-relative">
+                <div class="d-flex justify-content-center h-100 d-lg-none">
+                    <img class="position-absolute" style="bottom: 20px;"
+                        src="images/hermones/I-was-hormonal-Bubble-mobile.png" height="auto"
+                        width="auto" />
+                </div>
+                <img style="object-fit: cover;" src="images/hermones/whatever.webp" height="100%"
+                    width="100%" />
+            </div>
+        </div>
+    </div>
+
+    <div class="my-2 container container-xl-2">
+        <a class="btn btn-her-3 w-100 mb-3" href="herd.html">
+            Join The Movement
+        </a>
+    </div>
+
+    <div class="container container-xl-2">
+        <div class="chaos d-none d-lg-flex">
+            <div class="chaos-left">
+                <img src="images/hermones/chin-hairs.webp" height="auto" width="100%" />
+
+            </div>
+            <div class="chaos-right pt-5 px-5">
+                <div class="px-4">
+                    <h3 class="mb-4">
+                        Chin Hairs &amp; Chaos Moments
+                    </h3>
+                    <p>This isn’t just a wellness brand. It was born in the middle of hormonal hell — when my moods didn’t make sense, my energy tanked, and I no longer recognized myself in the mirror.</p>
+
+                    <p>I was dismissed by doctors, misunderstood by people I loved, and barely holding it together.</p>
+
+                    <p>Now? I help women feel like themselves again — and love who they’re becoming. This is for every chin hair, every chaos moment, and every woman who’s been told she’s ‘just overreacting.’</p>
+                </div>
+
+            </div>
+        </div>
+        <div class="chaos-mobile d-lg-none">
+            <div class="chaos-top">
+                <img src="images/hermones/chin-hairs-mobile.webp" height="auto" width="100%" />
+            </div>
+            <div class="chaos-bottom">
+                <div class="px-4">
+                    <h3 class="mb-4">
+                        Chin Hairs & Chaos Moments
+                    </h3>
+                    <p>This isn’t just a wellness brand. It was born in the middle of hormonal hell — when my moods didn’t
+                        make
+                        sense, my energy tanked, and I no longer recognized myself in the mirror.</p>
+
+                    <p>I was dismissed by doctors, misunderstood by people I loved, and barely holding it together.</p>
+
+                    <p>Now? I help women feel like themselves again — and love who they’re becoming. This is for every chin
+                        hair, every chaos moment, and every woman who’s been told she’s ‘just overreacting.’</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="container container-xl-2">
+        <div class="wyg-section">
+            <h2 class="mt-4 mt-lg-0">What You Get</h2>
+            <p>HERmones helps you feel better and look better — because how you feel shows up in how you look.</p>
+            <div class="row">
+                <div class="col-12 col-md-6 col-lg-4 mb-4 wyg-item-container">
+                    <div class="d-flex justify-content-center align-items-center flex-column">
+                        <svg class="wyg-icon" width="199" height="208" viewBox="0 0 199 208" fill="#b3bcc9""
+                            xmlns="http://www.w3.org/2000/svg">
+                            <g filter="url(#filter0_d_65_1319)">
+                                <circle cx="99.4932" cy="98.9243" r="93.7178" fill="#FF7F6E" />
+                                <circle cx="99.4932" cy="98.9243" r="96.2178" stroke="#0D1937" stroke-width="5" />
+                            </g>
+                            <path
+                                d="M158.723 97.8243C128.463 97.8243 103.843 73.2043 103.843 42.9443C103.843 41.5643 102.723 40.4443 101.343 40.4443C99.9631 40.4443 98.8431 41.5643 98.8431 42.9443C98.8431 73.2043 74.2231 97.8243 43.9631 97.8243C42.5831 97.8243 41.4631 98.9443 41.4631 100.324C41.4631 101.704 42.5831 102.824 43.9631 102.824C74.2231 102.824 98.8431 127.444 98.8431 157.704C98.8431 159.084 99.9631 160.204 101.343 160.204C102.723 160.204 103.843 159.084 103.843 157.704C103.843 127.444 128.463 102.824 158.723 102.824C160.103 102.824 161.223 101.704 161.223 100.324C161.223 98.9443 160.103 97.8243 158.723 97.8243Z"
+                                fill="#0D1937" />
+                            <path
+                                d="M163.483 52.9545C156.423 52.9545 150.673 47.2045 150.673 40.1445C150.673 38.7645 149.553 37.6445 148.173 37.6445C146.793 37.6445 145.673 38.7645 145.673 40.1445C145.673 47.2045 139.923 52.9545 132.863 52.9545C131.483 52.9545 130.363 54.0745 130.363 55.4545C130.363 56.8345 131.483 57.9545 132.863 57.9545C139.923 57.9545 145.673 63.7045 145.673 70.7645C145.673 72.1445 146.793 73.2645 148.173 73.2645C149.553 73.2645 150.673 72.1445 150.673 70.7645C150.673 63.7045 156.423 57.9545 163.483 57.9545C164.863 57.9545 165.983 56.8345 165.983 55.4545C165.983 54.0745 164.863 52.9545 163.483 52.9545Z"
+                                fill="#0D1937" />
+                            <path
+                                d="M66.1232 139.884C59.0632 139.884 53.3132 134.134 53.3132 127.074C53.3132 125.694 52.1932 124.574 50.8132 124.574C49.4332 124.574 48.3132 125.694 48.3132 127.074C48.3132 134.134 42.5632 139.884 35.5032 139.884C34.1232 139.884 33.0032 141.004 33.0032 142.384C33.0032 143.764 34.1232 144.884 35.5032 144.884C42.5632 144.884 48.3132 150.634 48.3132 157.694C48.3132 159.074 49.4332 160.194 50.8132 160.194C52.1932 160.194 53.3132 159.074 53.3132 157.694C53.3132 150.634 59.0632 144.884 66.1232 144.884C67.5032 144.884 68.6232 143.764 68.6232 142.384C68.6232 141.004 67.5032 139.884 66.1232 139.884Z"
+                                fill="#0D1937" />
+                            <defs>
+                                <filter id="filter0_d_65_1319" x="0.775391" y="0.206543" width="197.436" height="207.436"
+                                    filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+                                    <feFlood flood-opacity="0" result="BackgroundImageFix" />
+                                    <feColorMatrix in="SourceAlpha" type="matrix"
+                                        values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha" />
+                                    <feOffset dy="10" />
+                                    <feComposite in2="hardAlpha" operator="out" />
+                                    <feColorMatrix type="matrix"
+                                        values="0 0 0 0 0.0509804 0 0 0 0 0.0980392 0 0 0 0 0.215686 0 0 0 1 0" />
+                                    <feBlend mode="normal" in2="BackgroundImageFix" result="effect1_dropShadow_65_1319" />
+                                    <feBlend mode="normal" in="SourceGraphic" in2="effect1_dropShadow_65_1319"
+                                        result="shape" />
+                                </filter>
+                            </defs>
+                        </svg>
+                        <div class="wyg-item">
+                            <div class="arrow-up-container">
+                                <div class="arrow-up"></div>
+                            </div>
+
+                            <h5>Glow Score</h5>
+                            <label>Forecast for your mood + your glow.</label>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-12 col-md-6 col-lg-4 mb-4 wyg-item-container">
+                    <div class="d-flex justify-content-center align-items-center flex-column">
+                        <svg class="wyg-icon" width="198" height="208" viewBox="0 0 198 208" fill="none"
+                            xmlns="http://www.w3.org/2000/svg">
+                            <g filter="url(#filter0_d_65_1310)">
+                                <circle cx="99" cy="98.9243" r="93.7178" fill="#B3BCC9" />
+                                <circle cx="99" cy="98.9243" r="96.2178" stroke="#0D1937" stroke-width="5" />
+                            </g>
+                            <path
+                                d="M118.856 99.433C118.856 105.971 113.553 110.272 107.005 110.272C100.458 110.272 95.1648 104.969 95.1648 98.421C95.1648 91.8732 100.468 86.5804 107.005 86.5804C108.716 86.5804 110.345 86.9548 111.812 87.6025C110.861 88.4222 109.88 89.2521 108.868 90.0921C106.752 91.8327 106.439 94.9599 108.139 97.1054C109.9 99.3419 113.148 99.6759 115.344 97.8644C127.691 87.6126 148.063 68.3034 146.11 53.9226C144.389 41.2724 134.421 36.3945 125.728 37.9125C122.064 38.5501 118.623 40.5943 115.203 44.1465C107.623 52.0301 104.708 62.5349 103.595 69.9631L113.604 71.4608C116.286 53.5279 122.307 48.8929 127.458 47.8809C134.188 46.5652 146.768 55.137 117.126 82.8359C110.466 78.4336 102.492 75.8732 93.92 75.8732C70.6335 75.8834 51.7594 94.7575 51.7594 118.044C51.7594 141.33 70.6335 160.205 93.92 160.205C117.207 160.205 136.081 141.33 136.081 118.044C136.081 109.078 132.265 99.7568 127.499 92.9156L118.856 99.433Z"
+                                fill="#0D1937" />
+                            <defs>
+                                <filter id="filter0_d_65_1310" x="0.282227" y="0.206543" width="197.436" height="207.436"
+                                    filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+                                    <feFlood flood-opacity="0" result="BackgroundImageFix" />
+                                    <feColorMatrix in="SourceAlpha" type="matrix"
+                                        values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha" />
+                                    <feOffset dy="10" />
+                                    <feComposite in2="hardAlpha" operator="out" />
+                                    <feColorMatrix type="matrix"
+                                        values="0 0 0 0 0.0509804 0 0 0 0 0.0980392 0 0 0 0 0.215686 0 0 0 1 0" />
+                                    <feBlend mode="normal" in2="BackgroundImageFix"
+                                        result="effect1_dropShadow_65_1310" />
+                                    <feBlend mode="normal" in="SourceGraphic" in2="effect1_dropShadow_65_1310"
+                                        result="shape" />
+                                </filter>
+                            </defs>
+                        </svg>
+
+                        <div class="wyg-item">
+                            <div class="arrow-up-container">
+                                <div class="arrow-up"></div>
+                            </div>
+                            <h5>HERmones-Label™</h5>
+                            <label>Daily drama briefing (emotional weather report).</label>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-12 col-md-6 col-lg-4 mb-4 wyg-item-container">
+                    <div class="d-flex justify-content-center align-items-center flex-column">
+                        <svg class="wyg-icon" width="199" height="208" viewBox="0 0 199 208" fill="none"
+                            xmlns="http://www.w3.org/2000/svg">
+                            <g filter="url(#filter0_d_65_1299)">
+                                <circle cx="99.5066" cy="98.9243" r="93.7178" fill="#B3BCC9" />
+                                <circle cx="99.5066" cy="98.9243" r="96.2178" stroke="#0D1937" stroke-width="5" />
+                            </g>
+                            <path
+                                d="M160.77 130.286L147.23 98.7356L147.45 98.6456L147.52 98.6156L147.58 98.5956L147.68 98.5456C148.67 97.9656 149.1 96.7356 148.64 95.6656L140.7 77.1756C140.46 76.6056 140 76.1856 139.46 75.9656C138.92 75.7456 138.3 75.7356 137.73 75.9856L137.51 76.0756L124.86 46.5956L124.05 44.7156C123.79 44.1056 123.3 43.6256 122.68 43.3756C122.07 43.1356 121.38 43.1456 120.77 43.4056L119.63 43.8956L115.66 34.6456C115.66 34.6456 115.65 34.6256 115.64 34.6156L114.05 30.8956C113.79 30.2856 113.29 29.8056 112.68 29.5556C112.06 29.3156 111.37 29.3256 110.76 29.5856L45.4599 57.6056C43.8799 58.2756 42.4799 59.2456 41.3099 60.4356C40.1499 61.6356 39.2099 63.0556 38.5799 64.6556C37.3099 67.8456 37.3499 71.3456 38.6999 74.4956H38.7099L75.6699 160.666C77.0299 163.826 79.5299 166.266 82.7199 167.536C84.2699 168.156 85.8799 168.466 87.4999 168.466C89.2199 168.466 90.9399 168.116 92.5699 167.416L156.97 139.786C158.75 139.026 160.12 137.616 160.84 135.826C161.55 134.026 161.53 132.066 160.77 130.286ZM112.05 38.9156L115.03 45.8656L111.93 47.1956L108.95 40.2556L112.05 38.9156ZM49.0399 65.9556L104.35 42.2256L104.68 42.9956L49.7699 66.5556L50.2999 67.7856L105.21 44.2256L106.53 47.3056L51.6899 70.8356L52.2199 72.0656L107.06 48.5356L107.33 49.1756L52.0199 72.9056C50.1099 73.7256 47.8799 72.8356 47.0599 70.9256C46.2299 69.0056 47.1199 66.7756 49.0399 65.9556ZM156.19 133.966C155.97 134.526 155.55 134.956 155 135.196L90.5999 162.826C88.6699 163.656 86.5299 163.676 84.5799 162.896C82.6299 162.116 81.0999 160.626 80.2699 158.696L47.3099 81.8756C48.3699 82.1556 49.4499 82.3056 50.5299 82.3056C52.2499 82.3056 53.9699 81.9556 55.5999 81.2556L122.06 52.7456L134.7 82.2156L134.52 82.2956L126.59 85.6956L119.29 68.6856C118.7 67.3156 117.61 66.2456 116.22 65.6856C114.82 65.1356 113.3 65.1556 111.92 65.7456L64.8199 85.9456C61.9799 87.1756 60.6599 90.4756 61.8799 93.3256L85.2299 147.736C85.9499 149.426 87.3899 150.676 89.1699 151.156C89.6499 151.286 90.1599 151.356 90.6699 151.356C91.5099 151.356 92.3499 151.176 93.1499 150.836L140.22 130.636C142.85 129.506 144.07 126.446 142.94 123.816L134.53 104.196L142.54 100.756L142.64 100.716L156.17 132.256C156.41 132.806 156.41 133.416 156.19 133.966ZM120.16 88.4556C115.05 90.6456 112.69 96.5656 114.88 101.676C117.07 106.776 122.99 109.146 128.1 106.956L129.17 106.486L137.34 125.536L90.8599 145.476C90.7699 145.516 90.6999 145.526 90.6999 145.536C90.6199 145.506 90.5899 145.466 90.5799 145.436L67.3199 91.2156L114.02 71.1856L121.24 87.9956L120.16 88.4556ZM126.17 97.1256C127.01 99.0756 126.1 101.336 124.15 102.176C122.2 103.006 119.94 102.106 119.11 100.156C118.27 98.2056 119.17 95.9456 121.12 95.1056C123.07 94.2756 125.33 95.1756 126.17 97.1256Z"
+                                fill="#0D1937" />
+                            <path
+                                d="M112.02 105.105C108.36 105.665 104.7 104.205 102.44 101.275C101.74 100.375 100.52 100.055 99.4798 100.505C98.4298 100.955 97.8198 102.055 97.9898 103.185C98.5498 106.835 97.0798 110.505 94.1598 112.765C93.2598 113.465 92.9398 114.685 93.3898 115.725C93.8398 116.775 94.9298 117.385 96.0698 117.205C99.7298 116.645 103.39 118.105 105.65 121.035C106.14 121.665 106.87 122.005 107.63 122.005C107.96 122.005 108.3 121.935 108.61 121.805C109.66 121.355 110.27 120.255 110.1 119.125C109.54 115.475 111 111.805 113.93 109.545C114.83 108.845 115.15 107.625 114.7 106.585C114.25 105.535 113.15 104.925 112.02 105.105ZM105.36 114.225C104 113.415 102.52 112.825 100.98 112.475C101.79 111.115 102.38 109.635 102.73 108.095C104.09 108.905 105.57 109.495 107.11 109.845C106.3 111.205 105.71 112.685 105.36 114.225Z"
+                                fill="#0D1937" />
+                            <defs>
+                                <filter id="filter0_d_65_1299" x="0.788818" y="0.206543" width="197.436" height="207.436"
+                                    filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+                                    <feFlood flood-opacity="0" result="BackgroundImageFix" />
+                                    <feColorMatrix in="SourceAlpha" type="matrix"
+                                        values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha" />
+                                    <feOffset dy="10" />
+                                    <feComposite in2="hardAlpha" operator="out" />
+                                    <feColorMatrix type="matrix"
+                                        values="0 0 0 0 0.0509804 0 0 0 0 0.0980392 0 0 0 0 0.215686 0 0 0 1 0" />
+                                    <feBlend mode="normal" in2="BackgroundImageFix"
+                                        result="effect1_dropShadow_65_1299" />
+                                    <feBlend mode="normal" in="SourceGraphic" in2="effect1_dropShadow_65_1299"
+                                        result="shape" />
+                                </filter>
+                            </defs>
+                        </svg>
+
+
+                        <div class="wyg-item">
+                            <div class="arrow-up-container">
+                                <div class="arrow-up"></div>
+                            </div>
+                            <h5>Sassy Logging</h5>
+                            <label>Quick chaos tracking.</label>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-12 col-md-6 col-lg-4 mb-4 wyg-item-container">
+                    <div class="d-flex justify-content-center align-items-center flex-column">
+                        <svg class="wyg-icon" width="199" height="208" viewBox="0 0 199 208" fill="none"
+                            xmlns="http://www.w3.org/2000/svg">
+                            <g filter="url(#filter0_d_65_1288)">
+                                <circle cx="99.4932" cy="99.2109" r="93.7178" fill="#B3BCC9" />
+                                <circle cx="99.4932" cy="99.2109" r="96.2178" stroke="#0D1937" stroke-width="5" />
+                            </g>
+                            <path
+                                d="M153.445 91.2041C153.387 89.906 152.329 88.879 151.041 88.879H134.18L138.287 81.4581C146.462 80.0824 152.474 73.0296 152.474 64.543C152.474 55.0779 144.827 47.376 135.431 47.376C126.034 47.376 118.388 55.0779 118.388 64.543C118.388 66.5484 118.734 68.5053 119.417 70.3945L106.048 88.8887H47.9458C46.6569 88.8887 45.599 89.9156 45.5413 91.2138C44.9642 105.378 49.9174 118.631 59.4969 128.551C65.7967 135.071 73.818 139.838 82.6762 142.502C77.7037 144.071 73.6353 146.367 71.0096 149.206C68.5955 151.821 67.451 154.854 67.6914 157.983C67.7876 159.242 68.8359 160.211 70.0863 160.211H128.89C130.141 160.211 131.189 159.242 131.285 157.983C131.526 154.883 130.41 151.88 128.054 149.293C125.428 146.406 121.273 144.081 116.185 142.492C125.351 139.741 133.622 134.78 139.999 127.999C149.232 118.166 154.013 105.106 153.445 91.2138V91.2041ZM124.11 72.148C124.62 71.4408 124.716 70.501 124.351 69.7066C123.591 68.0597 123.216 66.3256 123.216 64.543C123.216 57.7517 128.708 52.2199 135.45 52.2199C142.192 52.2199 147.684 57.7421 147.684 64.543C147.684 70.9564 142.913 76.2266 136.575 76.8079C135.787 76.8757 135.075 77.3407 134.69 78.0382L128.688 88.8887H112.011L124.11 72.148ZM126.226 155.367H72.7601C73.0871 154.389 73.6738 153.43 74.5298 152.5C78.8098 147.878 88.5912 144.914 99.5364 144.943C99.6615 144.943 99.7865 144.943 99.9116 144.943C110.722 145.03 120.379 148.014 124.524 152.567C125.351 153.468 125.918 154.408 126.236 155.367H126.226Z"
+                                fill="#0D1937" />
+                            <path
+                                d="M64.8446 57.8871C71.6348 57.8871 77.1651 63.4577 77.1651 70.2973C77.1651 71.6343 78.2424 72.7193 79.5696 72.7193C80.8969 72.7193 81.9741 71.6343 81.9741 70.2973C81.9741 63.4577 87.5045 57.8871 94.2947 57.8871C95.622 57.8871 96.6992 56.8021 96.6992 55.4651C96.6992 54.1282 95.622 53.0431 94.2947 53.0431C87.5045 53.0431 81.9741 47.4726 81.9741 40.6329C81.9741 39.296 80.8969 38.2109 79.5696 38.2109C78.2424 38.2109 77.1651 39.296 77.1651 40.6329C77.1651 47.4726 71.6348 53.0431 64.8446 53.0431C63.5173 53.0431 62.4401 54.1282 62.4401 55.4651C62.4401 56.8021 63.5173 57.8871 64.8446 57.8871Z"
+                                fill="#0D1937" />
+                            <defs>
+                                <filter id="filter0_d_65_1288" x="0.775391" y="0.493164" width="197.436" height="207.436"
+                                    filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+                                    <feFlood flood-opacity="0" result="BackgroundImageFix" />
+                                    <feColorMatrix in="SourceAlpha" type="matrix"
+                                        values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha" />
+                                    <feOffset dy="10" />
+                                    <feComposite in2="hardAlpha" operator="out" />
+                                    <feColorMatrix type="matrix"
+                                        values="0 0 0 0 0.0509804 0 0 0 0 0.0980392 0 0 0 0 0.215686 0 0 0 1 0" />
+                                    <feBlend mode="normal" in2="BackgroundImageFix"
+                                        result="effect1_dropShadow_65_1288" />
+                                    <feBlend mode="normal" in="SourceGraphic" in2="effect1_dropShadow_65_1288"
+                                        result="shape" />
+                                </filter>
+                            </defs>
+                        </svg>
+
+
+
+                        <div class="wyg-item">
+                            <div class="arrow-up-container">
+                                <div class="arrow-up"></div>
+                            </div>
+                            <h5>Ritual Library</h5>
+                            <label>Survival + glow rituals in one place</label>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-12 col-md-6 col-lg-4 mb-4 wyg-item-container">
+                    <div class="d-flex justify-content-center align-items-center flex-column">
+                        <svg class="wyg-icon" width="198" height="208" viewBox="0 0 198 208" fill="none"
+                            xmlns="http://www.w3.org/2000/svg">
+                            <g filter="url(#filter0_d_65_1276)">
+                                <circle cx="99" cy="99.2109" r="93.7178" fill="#B3BCC9" />
+                                <circle cx="99" cy="99.2109" r="96.2178" stroke="#0D1937" stroke-width="5" />
+                            </g>
+                            <path
+                                d="M147.625 76.196C145.795 76.076 143.895 75.536 145.095 73.496C146.505 71.096 148.825 69.076 151.185 67.296C140.475 49.736 121.185 37.996 99.145 37.946C76.885 37.896 57.375 49.786 46.645 67.596C48.755 69.246 50.755 71.106 52.015 73.286C53.205 75.336 51.295 75.866 49.465 75.976C48.055 76.056 46.565 75.966 45.235 75.946C44.335 75.936 43.435 75.876 42.525 75.776C39.555 82.946 37.895 90.816 37.875 99.066C37.835 114.096 43.225 127.876 52.165 138.556C52.905 138.496 53.645 138.456 54.375 138.456C55.715 138.446 57.205 138.356 58.605 138.446C60.435 138.566 62.335 139.106 61.135 141.146C60.365 142.466 59.315 143.656 58.145 144.766C68.935 154.496 83.205 160.436 98.865 160.476C114.275 160.516 128.355 154.816 139.135 145.406C137.765 144.166 136.535 142.816 135.665 141.316C134.475 139.266 136.385 138.736 138.205 138.626C139.615 138.546 141.105 138.636 142.435 138.656C143.475 138.676 144.525 138.736 145.575 138.866C154.615 128.216 160.095 114.426 160.125 99.346C160.145 91.046 158.505 83.136 155.535 75.906C154.305 76.086 153.065 76.156 151.855 76.166C150.515 76.176 149.025 76.266 147.615 76.176M91.975 114.626C92.905 113.706 94.405 113.706 95.325 114.626C97.325 116.636 100.595 116.646 102.605 114.646C103.535 113.726 105.035 113.726 105.955 114.646C106.875 115.576 106.875 117.076 105.955 117.996C104.025 119.916 101.485 120.876 98.955 120.876C96.425 120.876 93.895 119.896 91.965 117.966C91.045 117.036 91.045 115.536 91.965 114.616M67.625 111.736C56.765 111.006 48.315 105.036 48.765 98.396C49.215 91.756 58.375 86.966 69.245 87.696C80.105 88.426 88.555 94.396 88.105 101.036C87.655 107.676 78.495 112.466 67.625 111.736ZM98.915 138.196C90.115 138.176 82.985 135.306 82.995 131.786C83.005 128.266 90.145 125.426 98.945 125.446C107.745 125.466 114.875 128.336 114.865 131.856C114.865 135.376 107.715 138.216 98.915 138.196ZM130.845 111.876C119.975 112.556 110.835 107.726 110.415 101.086C110.005 94.446 118.475 88.516 129.335 87.836C140.205 87.156 149.345 91.986 149.765 98.626C150.175 105.266 141.705 111.196 130.845 111.876Z"
+                                fill="#0D1937" />
+                            <path
+                                d="M68.2547 104.916C68.0147 104.916 67.7747 104.916 67.5347 104.896C62.6947 104.666 59.3847 102.226 57.8447 100.796C56.8347 99.8558 56.7747 98.2758 57.7147 97.2658C58.6547 96.2558 60.2347 96.1958 61.2447 97.1358C62.0847 97.9158 64.3947 99.7458 67.7647 99.9058C71.7247 100.066 74.5047 97.8258 75.2647 97.1358C76.2747 96.1958 77.8547 96.2558 78.7947 97.2758C79.7347 98.2858 79.6747 99.8658 78.6547 100.806C77.2847 102.076 73.6147 104.926 68.2447 104.926L68.2547 104.916Z"
+                                fill="#0D1937" />
+                            <path
+                                d="M130.085 104.916C129.845 104.916 129.615 104.916 129.365 104.896C124.515 104.666 121.215 102.226 119.665 100.796C118.655 99.8558 118.595 98.2758 119.545 97.2658C120.485 96.2558 122.065 96.1958 123.075 97.1458C123.915 97.9258 126.225 99.7558 129.595 99.9158C133.565 100.096 136.335 97.8358 137.095 97.1458C138.105 96.2058 139.685 96.2658 140.625 97.2858C141.565 98.2958 141.505 99.8858 140.485 100.816C139.115 102.086 135.435 104.936 130.075 104.936L130.085 104.916Z"
+                                fill="#0D1937" />
+                            <defs>
+                                <filter id="filter0_d_65_1276" x="0.282227" y="0.493164" width="197.436" height="207.436"
+                                    filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+                                    <feFlood flood-opacity="0" result="BackgroundImageFix" />
+                                    <feColorMatrix in="SourceAlpha" type="matrix"
+                                        values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha" />
+                                    <feOffset dy="10" />
+                                    <feComposite in2="hardAlpha" operator="out" />
+                                    <feColorMatrix type="matrix"
+                                        values="0 0 0 0 0.0509804 0 0 0 0 0.0980392 0 0 0 0 0.215686 0 0 0 1 0" />
+                                    <feBlend mode="normal" in2="BackgroundImageFix"
+                                        result="effect1_dropShadow_65_1276" />
+                                    <feBlend mode="normal" in="SourceGraphic" in2="effect1_dropShadow_65_1276"
+                                        result="shape" />
+                                </filter>
+                            </defs>
+                        </svg>
+
+
+
+                        <div class="wyg-item">
+                            <div class="arrow-up-container">
+                                <div class="arrow-up"></div>
+                            </div>
+                            <h5>HERskin</h5>
+                            <label>Skincare + product recos for hormone-driven changes.</label>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-12 col-md-6 col-lg-4 mb-4 wyg-item-container">
+                    <div class="d-flex justify-content-center align-items-center flex-column">
+                        <svg class="wyg-icon" width="199" height="208" viewBox="0 0 199 208" fill="none"
+                            xmlns="http://www.w3.org/2000/svg">
+                            <g filter="url(#filter0_d_65_1263)">
+                                <circle cx="99.5066" cy="99.2109" r="93.7178" fill="#B3BCC9" />
+                                <circle cx="99.5066" cy="99.2109" r="96.2178" stroke="#0D1937" stroke-width="5" />
+                            </g>
+                            <path
+                                d="M148.007 73.0973V69.5325C148.007 52.9403 135.019 39.272 118.524 38.501L112.583 38.2206C109.125 36.3481 95.9483 29.7593 81.0575 34.2653C63.8343 39.4623 51.3554 57.3763 51.0066 78.7349V159.703H63.5054C74.7981 159.703 83.9579 150.501 83.9579 139.156V132.447C88.1341 134.64 92.8884 135.891 97.9218 135.891H102.796C107.161 135.891 111.308 134.95 115.055 133.268V139.156C115.055 150.501 124.205 159.703 135.508 159.703H148.007V73.0973ZM97.9218 130.895C83.9978 130.895 72.6751 119.519 72.6751 105.531V86.9659C80.7485 84.9231 89.8883 81.068 98.3006 73.8483C104.161 68.8216 108.268 63.3543 111.138 58.5679C113.51 63.5145 117.617 69.9531 124.614 75.4304C125.67 76.2515 126.727 77.0025 127.773 77.6935C127.943 78.8951 128.042 80.1167 128.042 81.3684V105.531C128.042 119.519 116.72 130.895 102.796 130.895H97.9218Z"
+                                fill="#0D1937" />
+                            <path
+                                d="M85.2437 89.0186C83.1008 89.0186 81.3765 90.7609 81.3765 92.9038C81.3765 95.0466 83.1107 96.799 85.2437 96.799C87.3767 96.799 89.1209 95.0566 89.1209 92.9038C89.1209 90.7509 87.3866 89.0186 85.2437 89.0186Z"
+                                fill="#0D1937" />
+                            <path
+                                d="M114.368 89.0186C112.225 89.0186 110.5 90.7609 110.5 92.9038C110.5 95.0466 112.235 96.799 114.368 96.799C116.501 96.799 118.245 95.0566 118.245 92.9038C118.245 90.7509 116.511 89.0186 114.368 89.0186Z"
+                                fill="#0D1937" />
+                            <path
+                                d="M99.7059 118.078C103.932 118.238 107.889 115.805 109.723 111.899H90.4763C92.1907 115.534 95.7489 117.927 99.6959 118.078H99.7059Z"
+                                fill="#0D1937" />
+                            <defs>
+                                <filter id="filter0_d_65_1263" x="0.788818" y="0.493164" width="197.436" height="207.436"
+                                    filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+                                    <feFlood flood-opacity="0" result="BackgroundImageFix" />
+                                    <feColorMatrix in="SourceAlpha" type="matrix"
+                                        values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha" />
+                                    <feOffset dy="10" />
+                                    <feComposite in2="hardAlpha" operator="out" />
+                                    <feColorMatrix type="matrix"
+                                        values="0 0 0 0 0.0509804 0 0 0 0 0.0980392 0 0 0 0 0.215686 0 0 0 1 0" />
+                                    <feBlend mode="normal" in2="BackgroundImageFix"
+                                        result="effect1_dropShadow_65_1263" />
+                                    <feBlend mode="normal" in="SourceGraphic" in2="effect1_dropShadow_65_1263"
+                                        result="shape" />
+                                </filter>
+                            </defs>
+                        </svg>
+
+
+
+                        <div class="wyg-item">
+                            <div class="arrow-up-container">
+                                <div class="arrow-up"></div>
+                            </div>
+                            <h5>Madam Menop AI Coach</h5>
+                            <label>AI coach that calls you out, lifts you up, and makes you laugh</label>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="my-2 pt-3 mt-lg-0 container container-xl-2">
+        <a class="btn btn-her-4 w-100 mb-3" href="wtf-is-inside-hermones.html">
+            WTF Is Inside It?
+        </a>
+    </div>
+
+
+    <div class="container container-xl-2 d-none d-lg-block">
+        <div class="no-section">
+            <div class="cloud-section">
+                <div class="cloud-content">
+                    <h1 class="mb-4">
+                        No More Whispering
+                    </h1>
+                    <p>We talk about it all: libido dips, rage, chin hairs, cravings, and crying in the bathroom stall.
+                                                                                                                                                                                                                                                                                                                                                                                                                                                            HERmones gives your hormones a language.
+                                                                                                                                                                                                                                                                                                                                                                                                                                                            And your life a little more dignity (and humor).
+                    </p>
+                </div>
+
+            </div>
+            <img class="megaphone" width="auto" height="auto" src="images/hermones/megaphone.webp">
+        </div>
+    </div>
+
+    <div class="container container-xl-2 d-lg-none">
+        <div class="no-section-mobile">
+            <div class="d-flex justify-content-center">
+                <img class="megaphone position-absolute" style="top: 30px;" width="auto" height="300px"
+                    src="images/hermones/megaphone-mobile.webp">
+            </div>
+            <div class="cloud-content px-4">
+                <div class="cloud-items">
+                    <h1 class="mb-3">
+                        No More Whispering
+                    </h1>
+                    <p>We talk about it all: libido dips, rage, chin hairs, cravings, and crying in the bathroom stall.
+                                                                                                                                                                                                                                                                                                                                                                                                                                                        HERmones gives your hormones a language.
+                                                                                                                                                                                                                                                                                                                                                                                                                                                        And your life a little more dignity (and humor).
+                    </p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="my-2 container container-xl-2 ">
+        <div class="built-section  d-none d-lg-flex">
+            <div class="img-container">
+                <img class="megaphone" width="auto" height="100%" src="images/hermones/built.webp">
+            </div>
+            <h1>
+                Built by a TBI survivor, MILF-in-the-making, and unapologetic hormone rebel.
+            </h1>
+            <div class="built-content position-relative">
+
+                <div class="built-content-2">
+                    <p class="mb-3">My story isn’t clean. But it’s real.</p>
+
+                    <p>And HERmones is my love letter to every woman in the middle of the mess.</p>
+
+                </div>
+            </div>
+
+        </div>
+        <div class="built-section-mobile d-flex d-lg-none">
+            <div class="mobile-img-container">
+                <img width="100%" height="auto" src="images/hermones/built-mobile.webp">
+            </div>
+            <div class="item-content-1 p-3">
+                <h1>
+                    Built by a TBI survivor, MILF-in-the-making, and unapologetic hormone rebel.
+                </h1>
+            </div>
+            <div class="item-content-2 p-3">
+                <p class="mb-3">My story isn’t clean. But it’s real.</p>
+
+                <p>And HERmones is my love letter to every woman in the middle of the mess.</p>
+            </div>
+
+
+            
+        </div>
+    </div>
+
+
+    <div class="my-2 container container-xl-2">
+        
+        <a class="btn btn-her-5 w-100 mb-3" href="wtf-is-inside-hermones.html#ritual-kits">
+            Start Your Ritual — Feel Better Today
+        </a>
+    </div>
+
+    <div class="my-2 container container-xl-2">
+        
+        <a class="btn btn-her-3 w-100 mb-3" href="wtf-is-inside-hermones.html#feeling-alien">
+            Hormonize Your Look
+        </a>
+    </div>
+  
+                  <style>
+    .footer-box {
+        border: 3px solid #2f3b59;
+    }
+
+    .footer-title {
+        color: #ff6b5c;
+        font-weight: 700;
+        text-shadow: 1px 1px #000;
+    }
+
+    .footer-box p {
+        color: #0D1937;
+        line-height: normal;
+        font-weight: 400;
+    }
+
+    .footer-box a {
+        color: #0D1937;
+    }
+
+    .footer-box h5 {
+        font-family: Gibson;
+        font-weight: 700;
+        font-style: Bold;
+        font-size: 30px;
+        color: #ff7f6e;
+        line-height: normal;
+        -webkit-text-stroke-width: 1px;
+        -webkit-text-stroke-color: black;
+        text-shadow: 0px 3px 0px #0d1937;
+        margin-bottom: 15px;
+    }
+</style>
+<footer>
+    <div class="container container-xl-2 my-5">
+        <div class="footer-box p-4 px-5">
+            <div class="row">
+
+                
+                <div class="col-md-4 mb-4 mb-md-0">
+                    <div class="d-flex">
+                        <div>
+                            <img height="auto" width="70%" src="images/hermones/hermones-footer.png" class="logo"
+                                alt="Logo">
+                        </div>
+
+                    </div>
+                    <p class="mb-2">Hermones©</p>
+                    <p class="mb-2">MLO Rise LLC</p>
+                    <p>All rights reserved.</p>
+
+                    <div class="mt-3">
+                        <a target="_blank" href="https://www.facebook.com/itshermones" class="social-icon facebook mr-1">
+                            <svg width="40" height="40" viewBox="0 0 64 64" fill="none"
+                                xmlns="http://www.w3.org/2000/svg">
+                                <circle cx="32" cy="32" r="32" fill="#3B5998" />
+                                <path
+                                    d="M34.6667 34.275H39.1905L41 26.875H34.6667V23.175C34.6667 21.2695 34.6667 19.475 38.2857 19.475H41V13.259C40.4101 13.1795 38.1826 13 35.8302 13C30.9173 13 27.4286 16.0654 27.4286 21.695V26.875H22V34.275H27.4286V50H34.6667V34.275Z"
+                                    fill="white" />
+                            </svg>
+                        </a>
+                        <a target="_blank" href="https://www.instagram.com/hermones_official?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw==" class="social-icon instagram">
+                            <svg width="40" height="40" viewBox="0 0 64 64" fill="none"
+                                xmlns="http://www.w3.org/2000/svg">
+                                <circle cx="32" cy="32" r="32" fill="#C32AA3" />
+                                <path
+                                    d="M24.86 15H39.14C44.58 15 49 19.42 49 24.86V39.14C49 41.755 47.9612 44.263 46.1121 46.1121C44.263 47.9612 41.755 49 39.14 49H24.86C19.42 49 15 44.58 15 39.14V24.86C15 22.245 16.0388 19.737 17.8879 17.8879C19.737 16.0388 22.245 15 24.86 15ZM24.52 18.4C22.8969 18.4 21.3402 19.0448 20.1925 20.1925C19.0448 21.3402 18.4 22.8969 18.4 24.52V39.48C18.4 42.863 21.137 45.6 24.52 45.6H39.48C41.1031 45.6 42.6598 44.9552 43.8075 43.8075C44.9552 42.6598 45.6 41.1031 45.6 39.48V24.52C45.6 21.137 42.863 18.4 39.48 18.4H24.52ZM40.925 20.95C41.4886 20.95 42.0291 21.1739 42.4276 21.5724C42.8261 21.9709 43.05 22.5114 43.05 23.075C43.05 23.6386 42.8261 24.1791 42.4276 24.5776C42.0291 24.9761 41.4886 25.2 40.925 25.2C40.3614 25.2 39.8209 24.9761 39.4224 24.5776C39.0239 24.1791 38.8 23.6386 38.8 23.075C38.8 22.5114 39.0239 21.9709 39.4224 21.5724C39.8209 21.1739 40.3614 20.95 40.925 20.95ZM32 23.5C34.2543 23.5 36.4163 24.3955 38.0104 25.9896C39.6045 27.5837 40.5 29.7457 40.5 32C40.5 34.2543 39.6045 36.4163 38.0104 38.0104C36.4163 39.6045 34.2543 40.5 32 40.5C29.7457 40.5 27.5837 39.6045 25.9896 38.0104C24.3955 36.4163 23.5 34.2543 23.5 32C23.5 29.7457 24.3955 27.5837 25.9896 25.9896C27.5837 24.3955 29.7457 23.5 32 23.5ZM32 26.9C30.6474 26.9 29.3502 27.4373 28.3938 28.3938C27.4373 29.3502 26.9 30.6474 26.9 32C26.9 33.3526 27.4373 34.6498 28.3938 35.6062C29.3502 36.5627 30.6474 37.1 32 37.1C33.3526 37.1 34.6498 36.5627 35.6062 35.6062C36.5627 34.6498 37.1 33.3526 37.1 32C37.1 30.6474 36.5627 29.3502 35.6062 28.3938C34.6498 27.4373 33.3526 26.9 32 26.9Z"
+                                    fill="white" />
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+
+                
+                <div class="col-md-4 mb-4 mb-md-0">
+                    <h5 class="footer-title">Contact Us</h5>
+                    <a style="color:#564787;text-decoration:underline;"
+                        href="#" data-demo-off>hello@hermones.com</a>
+                </div>
+
+                
+                <div class="col-md-4">
+                    <h5 class="footer-title">Support</h5>
+                    <ul class="list-unstyled">
+                        <li class="mb-2"><a href="#" data-demo-off>Terms of Use</a></li>
+                        <li class="mb-2"><a href="#" data-demo-off>Privacy Policy</a></li>
+                        <li><a href="#" data-demo-off>FAQs</a></li>
+                    </ul>
+                </div>
+
+            </div>
+        </div>
+    </div>
+</footer>
+<div class="modal fade" id="home-app-pop" tabindex="-1" aria-labelledby="home-app-pop" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+        <div class="modal-content">
+            <div class="modal-body position-relative">
+                <a class="btnCloseDLAPP position-absolute"
+                    style="top: 10px;right: 26px;background:transparent;cursor:pointer;z-index:3;">
+                    <img class="" height="auto" width="100%"
+                        src="images/hermones/exiticon.svg" />
+                </a>
+                <div class="d-flex justify-content-center w-100 position-relative" style="height:280px;">
+                    <img class="position-absolute" height="330px" width="auto" style="top:-50px;"
+                        src="images/hermones/dlapp.webp" />
+
+                </div>
+                <div class="w-100 bg-white">
+                    <h1 class="px-4 py-3 mb-0">
+                        Download the </br>
+                        Hermones App for FREE!
+
+                    </h1>
+                </div>
+
+            </div>
+            <div class="modal-footer bg-white d-flex justify-content-center px-4 pb-4">
+                <a href="https://play.google.com/store/apps/details?id=com.hermones" target="_blank"
+                    class="btn btn-secondary py-3">
+                    <div class="d-flex gap-3 align-items-center justify-content-center">
+                        <div class="mr-3">
+                            <img class="" height="100%" width="auto"
+                                src="images/hermones/GooglePlayicon.svg" />
+                        </div>
+                        <div style="text-transform:none;">Google Play</div>
+                    </div>
+                </a>
+                <a href="https://apps.apple.com/lk/app/hermones/id6753739362" target="_blank"
+                    class="btn btn-secondary  py-3">
+                    <div class="d-flex gap-3 align-items-center justify-content-center">
+                        <div class="mr-3"> <img class="" height="100%" width="auto"
+                                src="images/hermones/AppStoreicon.svg" /></div>
+
+                        <div style="text-transform:none;">App Store</div>
+                    </div>
+                </a>
+            </div>
+        </div>
+    </div>
+</div>
+
+
+
+
+            </main>
+          
+        </div>
+                 
+
+
+
+    <script src="demo.js"></script>
+</body>
+
+</html>

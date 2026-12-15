@@ -1,0 +1,428 @@
+<html>
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+    <link rel="stylesheet" href="./css/styles.css" />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.3/font/bootstrap-icons.css" />
+  <title>Search | Coursebank</title>
+  <meta name="robots" content="noindex" />
+  <link rel="stylesheet" href="./css/demo.css" />
+</head>
+
+<body>
+    <div class="sticky-whole-nav">
+        <nav class="contained-wrapper main-navbar navbar navbar-expand-lg navbar-light">
+            <button style="height: 40px; border: none" class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false"
+                aria-label="Toggle navigation">
+                <img src="./images/menu-bar.webp" height="16px" width="auto" />
+            </button>
+            <a class="navbar-brand" href="./index.html">
+                <img src="./images/coursebank-brand.webp" height="48px" width="auto" />
+            </a>
+            <a>
+                <img src="./images/search-icon.webp" height="24px" width="auto" />
+            </a>
+
+            <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                <div class="ms-4 me-auto d-none d-lg-block">
+                    <a class="dropdown nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button"
+                        data-bs-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+                        Explore
+                    </a>
+                    <div class="dropdown-menu" aria-labelledby="navbarDropdown">
+                        <a class="dropdown-item" href="./future-skill-courses.html">Future Skills</a>
+                        <a class="dropdown-item" href="./softskills-courses.html">Soft Skills</a>
+                        <div class="dropdown-divider"></div>
+                        <a class="dropdown-item" href="./specialization-course.html">UI / UX Designer Track</a>
+                    </div>
+                </div>
+                <ul class="navbar-nav mt-5 mt-lg-0">
+                    <li class="nav-item">
+                        <a class="nav-link" href="./about.html">About</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="./course_list.html">Courses</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="./course_list.html">Categories</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="./partners.html">Partners</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="./index.html#blogs">Blogs</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="./about.html#contact">Contact Us</a>
+                    </li>
+                    <li class="nav-item d-none d-lg-block">
+                        <a class="nav-link" href="login.html">Login</a>
+                    </li>
+                    <li class="nav-item d-none d-lg-block">
+                        <a class="btn btn-primary" href="signup.html">Join our community</a>
+                    </li>
+                </ul>
+                <div class="d-flex d-lg-none flex-column mt-4">
+                    <a class="btn btn-primary w-100" href="./login.html">Login</a>
+                    <a class="btn btn-plain w-100 mt-3" href="./signup.html">Join our community</a>
+                </div>
+            </div>
+        </nav>
+    </div>
+
+    <div class="contained-wrapper pt-4 pb-6">
+        <section class="section-courses-search-container">
+            <div class="row">
+                <div class="col-3">
+                    <h4 class="mt-2">Filter By</h4>
+                    <div class="side-menus">
+                        <h5 class="mt-5">Subject</h5>
+                        <ul class="mt-3">
+                            <li>
+                                <div class="form-check">
+                                    <input class="form-check-input" type="checkbox" value="">
+                                    <label class="form-check-label">
+                                        Management
+                                    </label>
+                                </div>
+                            </li>
+                            <li>
+                                <div class="form-check">
+                                    <input class="form-check-input" type="checkbox" value="">
+                                    <label class="form-check-label">
+                                        Engineering
+                                    </label>
+                                </div>
+                            </li>
+                            <li>
+                                <div class="form-check">
+                                    <input class="form-check-input" type="checkbox" value="">
+                                    <label class="form-check-label">
+                                        Finance
+                                    </label>
+                                </div>
+                            </li>
+                            <li>
+                                <div class="form-check">
+                                    <input class="form-check-input" type="checkbox" value="">
+                                    <label class="form-check-label">
+                                        HR
+                                    </label>
+                                </div>
+                            </li>
+                            <span class="btn-show">Show more</span>
+                        </ul>
+                    </div>
+                    <div class="side-menus">
+                        <h5 class="mt-5">Skills</h5>
+                        <ul class="mt-3">
+                            <li>
+                                <div class="form-check">
+                                    <input class="form-check-input" type="checkbox" value="">
+                                    <label class="form-check-label">
+                                        Algorithms
+                                    </label>
+                                </div>
+                            </li>
+                            <li>
+                                <div class="form-check">
+                                    <input class="form-check-input" type="checkbox" value="">
+                                    <label class="form-check-label">
+                                        Agile Software Development
+                                    </label>
+                                </div>
+                            </li>
+                            <li>
+                                <div class="form-check">
+                                    <input class="form-check-input" type="checkbox" value="">
+                                    <label class="form-check-label">
+                                        Audit
+                                    </label>
+                                </div>
+                            </li>
+                            <li>
+                                <div class="form-check">
+                                    <input class="form-check-input" type="checkbox" value="">
+                                    <label class="form-check-label">
+                                        BlockChain
+                                    </label>
+                                </div>
+                            </li>
+                            <span class="btn-show">Show more</span>
+                        </ul>
+                    </div>
+                    <div class="side-menus">
+                        <h5 class="mt-5">Level</h5>
+                        <ul class="mt-3">
+                            <li>
+                                <div class="form-check">
+                                    <input class="form-check-input" type="checkbox" value="">
+                                    <label class="form-check-label">
+                                        Beginner
+                                    </label>
+                                </div>
+                            </li>
+                            <li>
+                                <div class="form-check">
+                                    <input class="form-check-input" type="checkbox" value="">
+                                    <label class="form-check-label">
+                                        Intermediate
+                                    </label>
+                                </div>
+                            </li>
+                            <li>
+                                <div class="form-check">
+                                    <input class="form-check-input" type="checkbox" value="">
+                                    <label class="form-check-label">
+                                        Advanced
+                                    </label>
+                                </div>
+                            </li>
+                            <li>
+                                <div class="form-check">
+                                    <input class="form-check-input" type="checkbox" value="">
+                                    <label class="form-check-label">
+                                        Mixed
+                                    </label>
+                                </div>
+                            </li>
+                            <span class="btn-show">Show more</span>
+                        </ul>
+                    </div>
+                    <div class="side-menus">
+                        <h5 class="mt-5">Educator</h5>
+                        <ul class="mt-3">
+                            <li>
+                                <div class="form-check">
+                                    <input class="form-check-input" type="checkbox" value="">
+                                    <label class="form-check-label">
+                                        Coursebank
+                                    </label>
+                                </div>
+                            </li>
+                            <li>
+                                <div class="form-check">
+                                    <input class="form-check-input" type="checkbox" value="">
+                                    <label class="form-check-label">
+                                        Sparta
+                                    </label>
+                                </div>
+                            </li>
+                            <li>
+                                <div class="form-check">
+                                    <input class="form-check-input" type="checkbox" value="">
+                                    <label class="form-check-label">
+                                        DCIT
+                                    </label>
+                                </div>
+                            </li>
+                            <li>
+                                <div class="form-check">
+                                    <input class="form-check-input" type="checkbox" value="">
+                                    <label class="form-check-label">
+                                        iAcademy
+                                    </label>
+                                </div>
+                            </li>
+                            <span class="btn-show">Show more</span>
+                        </ul>
+                    </div>
+                </div>
+                <div class="col-9">
+                    <div class="contained-wrapper">
+                        <section class="section-courses-container">
+                            <div class="section-header d-flex align-items-center">
+                                <h3 class="section-title me-auto">6 results for "Technology"</h3>
+                            </div>
+                            <div class="row pt-5 gutter-2rem">
+                                <div class="col-12 col-md-6 col-lg-4">
+                                    <a href="course-single-page.html">
+                                        <div class="course-item">
+                                            <div class="category-badge" style="background-color: #387aa6">Information Technology</div>
+                                            <img class="img-item" height="auto" width="100%"
+                                                src="./images/course-placeholder.webp" />
+                                            <div class="course-details-container">
+                                                <div class="d-flex align-items-center">
+                                                    <img class="me-1" height="22.7px" width="auto"
+                                                        src="./images/course-company-placeholder.webp" />
+                                                    <h2 class="course-title">I ACADEMY</h2>
+                                                </div>
+                                                <p class="course-description mt-2 pb-3">Using HTML and CSS to design website</p>
+                                                <div class="course-start">Class Starts:</div>
+                                                <span class="course-start-date">May 1, 2023</span>
+                                            </div>
+                                        </div>
+                                    </a>
+                                </div>
+                                <div class="col-12 col-md-6 col-lg-4">
+                                    <a href="course-single-page.html">
+                                        <div class="course-item">
+                                            <div class="category-badge" style="background-color: #d94cdc">Business</div>
+                                            <img class="img-item" height="auto" width="100%"
+                                                src="./images/course-placeholder-2.webp" />
+                                            <div class="course-details-container">
+                                                <div class="d-flex align-items-center">
+                                                    <img class="me-1" height="auto" width="32px"
+                                                        src="./images/course-company-placeholder-2.webp" />
+                                                    <h2 class="course-title">Coursebank</h2>
+                                                </div>
+                                                <p class="course-description mt-2 pb-3">Project Management Fundamentals</p>
+                                                <div class="course-start">Class Starts:</div>
+                                                <span class="course-start-date">May 1, 2023</span>
+                                            </div>
+                                        </div>
+                                    </a>
+                                </div>
+                                <div class="col-12 col-md-6 col-lg-4">
+                                    <a href="course-single-page.html">
+                                        <div class="course-item">
+                                            <div class="category-badge" style="background-color: #e39600">Communication</div>
+                                            <img class="img-item" height="auto" width="100%"
+                                                src="./images/course-placeholder-3.webp" />
+                                            <div class="course-details-container">
+                                                <div class="d-flex align-items-center">
+                                                    <img class="me-1" height="auto" width="32px"
+                                                        src="./images/course-company-placeholder-2.webp" />
+                                                    <h2 class="course-title">Coursebank</h2>
+                                                </div>
+                                                <p class="course-description mt-2 pb-3">Communication Enhancement Course</p>
+                                                <div class="course-start">Class Starts:</div>
+                                                <span class="course-start-date">May 1, 2023</span>
+                                            </div>
+                                        </div>
+                                    </a>
+                                </div>
+                                <div class="col-12 col-md-6 col-lg-4">
+                                    <a href="course-single-page.html">
+                                        <div class="course-item">
+                                            <div class="category-badge" style="background-color: #e36d00">Marketing</div>
+                                            <img class="img-item" height="auto" width="100%"
+                                                src="./images/course-placeholder.webp" />
+                                            <div class="course-details-container">
+                                                <div class="d-flex align-items-center">
+                                                    <img class="me-1" height="auto" width="32px"
+                                                        src="./images/course-company-placeholder-2.webp" />
+                                                    <h2 class="course-title">Coursebank</h2>
+                                                </div>
+                                                <p class="course-description mt-2 pb-3">Digital Marketing Essentials</p>
+                                                <div class="course-start">Class Starts:</div>
+                                                <span class="course-start-date">May 1, 2023</span>
+                                            </div>
+                                        </div>
+                                    </a>
+                                </div>
+                                <div class="col-12 col-md-6 col-lg-4">
+                                    <a href="course-single-page.html">
+                                        <div class="course-item">
+                                            <div class="category-badge" style="background-color: #387aa6">Information Technology</div>
+                                            <img class="img-item" height="auto" width="100%"
+                                                src="./images/course-placeholder-2.webp" />
+                                            <div class="course-details-container">
+                                                <div class="d-flex align-items-center">
+                                                    <img class="me-1" height="auto" width="32px"
+                                                        src="./images/course-company-placeholder-2.webp" />
+                                                    <h2 class="course-title">Coursebank</h2>
+                                                </div>
+                                                <p class="course-description mt-2 pb-3">Agile Teams in Practice</p>
+                                                <div class="course-start">Class Starts:</div>
+                                                <span class="course-start-date">May 1, 2023</span>
+                                            </div>
+                                        </div>
+                                    </a>
+                                </div>
+                                <div class="col-12 col-md-6 col-lg-4">
+                                    <a href="course-single-page.html">
+                                        <div class="course-item">
+                                            <div class="category-badge" style="background-color: #d94cdc">Business</div>
+                                            <img class="img-item" height="auto" width="100%"
+                                                src="./images/course-placeholder.webp" />
+                                            <div class="course-details-container">
+                                                <div class="d-flex align-items-center">
+                                                    <img class="me-1" height="auto" width="32px"
+                                                        src="./images/course-company-placeholder-2.webp" />
+                                                    <h2 class="course-title">Coursebank</h2>
+                                                </div>
+                                                <p class="course-description mt-2 pb-3">Spreadsheet Skills for Work</p>
+                                                <div class="course-start">Class Starts:</div>
+                                                <span class="course-start-date">May 1, 2023</span>
+                                            </div>
+                                        </div>
+                                    </a>
+                                </div>
+                            </div>
+                        </section>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </div>
+
+
+
+
+    <footer class="bg-dark-1 pt-5 pb-5">
+        <div class="contained-wrapper">
+            <div class="row">
+                <div class="col-12 col-md-4 mb-5">
+                    <div class="pe-4">
+                        <div class="pe-5">
+                            <img class="mb-3" height="48px" width="auto" src="./images/coursebank-brand-white.webp" />
+                            <p>Short online courses you can take at your own pace.</p>
+                            <a class="btn btn-primary mt-2" href="./signup.html">Join our community</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-12 col-md-8">
+                    <div class="row">
+                        <div class="col-6 col-md-4">
+                            <h5 class="ul-title mb-4">Coursebank</h5>
+                            <ul>
+                                <li><a class="text-light" href="./about.html">About</a></li>
+                                <li><a class="text-light" href="./course_list.html">Courses</a></li>
+                                <li><a class="text-light" href="./course_list.html">Categories</a></li>
+                                <li><a class="text-light" href="./course_list.html">Latest Courses</a></li>
+                            </ul>
+                        </div>
+                        <div class="col-4">
+                            <h5 class="ul-title mb-4">Community</h5>
+                            <ul>
+                                <li><a class="text-light" href="./course_list.html">Latest Courses</a></li>
+                                <li><a class="text-light" href="./index.html#blogs">Blogs</a></li>
+                            </ul>
+                        </div>
+                        <div class="col-4">
+                            <h5 class="ul-title mb-4">More</h5>
+                            <ul>
+                                <li><a class="text-light" href="./privacy.html">Security</a></li>
+                                <li><a class="text-light" href="./tos.html">Terms of Service</a></li>
+                                <li><a class="text-light" href="./honor.html">Honor Code</a></li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <hr />
+            <div class="footer-bottom pt-3">
+                <p class="me-auto order-lg-0 order-1 mt-5 mt-lg-0">
+                    © Copyright 2023 Coursebank. All rights reserved.
+                </p>
+                <div class="footer-socials order-lg-1 order-0">
+                    <img height="32px" width="32px" src="./images/social/facebook.webp" />
+                    <img height="32px" width="32px" src="./images/social/instagram.webp" />
+                    <img height="32px" width="32px" src="./images/social/twitter.webp" />
+                </div>
+            </div>
+        </div>
+    </footer>
+<script src="./js/jquery-3.1.1.min.js"></script>
+  <script src="./js/bootstrap.bundle.min.js"></script>
+  <script src="./js/slick.min.js"></script>
+  <script src="./js/scripts.js"></script>
+  <script src="./js/demo.js"></script>
+  </body>
+
+</html>

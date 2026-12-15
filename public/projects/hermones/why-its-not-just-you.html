@@ -1,0 +1,773 @@
+<!doctype html>
+<html class="h-100" lang="en">
+
+    <head>
+    <meta charset="UTF-8">
+    <title>HERmones (UI demo)</title>
+    
+    
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" id="viewport-mobile">
+    <meta http-equiv="x-ua-compatible" content="ie=edge">
+    <link rel="shortcut icon" href="images/favicon.png">
+    <meta name="description" content="The women&#039;s health app for hormone tracking, expert consultations with Hormone Specialists and Lifestyle Coaches that support perimenopause, menopause, and beyond.">
+    <meta name="keywords" content="mental wellness,mental solution,health platform,mindnation llc">
+        
+    
+    <link href="css/frontend.css" rel="stylesheet">
+    <link href="css/frontend-home.css" rel="stylesheet">
+    <link href="css/frontend-custom-2.css" rel="stylesheet">
+    <link href="css/frontend-custom-3.css" rel="stylesheet">
+
+    <link href="https://fonts.googleapis.com/css2?family=Bakbak+One&family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+
+    
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/1.11.3/jquery.min.js"></script>
+    
+    
+    <script src="js/bootstrap.min.js"></script>
+    
+    
+    
+    
+    
+    
+
+    
+    
+<meta name="robots" content="noindex, nofollow">
+</head>
+
+    <body class="home hm-new-page no-padding-bottom h-100">
+      
+                <div class="collapse multi-collapse bg-light " id="loginCollapse">
+          
+        </div>
+        <div class="collapse multi-collapse show " id="mainCollapse">
+
+            <style>
+    nav.navbar .navbar-brand {
+        width: 110px;
+    }
+
+    .btn-pastel-blue {
+        background-color: #98d5d7 !important;
+        color: #444 !important;
+    }
+
+    .btn-pastel-blue:hover {
+        background-color: #9ddadc !important;
+        color: #444 !important;
+    }
+
+    .btn-h-purple {
+        background-color: #5b4c8b !important;
+        color: #fff !important;
+    }
+
+    .btn-h-purple:hover {
+        background-color: #5e4f8e !important;
+        color: #fff !important;
+    }
+
+    .bg-h-purple {
+        background-color: #5b4c8b !important;
+    }
+
+    .text-h-purple {
+        color: #5b4c8b !important;
+    }
+
+    .section-app-intro {
+        background-color: #f2feff !important;
+        color: #444 !important;
+    }
+
+    .bg-h-orange {
+        background-color: #fc804f !important;
+    }
+
+    .bg-h-light-orange {
+        background-color: #fff8f8 !important;
+    }
+
+    .btn-h-orange {
+        background-color: #fc804f !important;
+        color: #fff !important;
+    }
+
+    .btn-h-orange:hover {
+        background-color: #ff8353 !important;
+        color: #fff !important;
+    }
+
+    .text-h-orange {
+        color: #fc804f !important;
+    }
+
+    .btn-rounded {
+        border-radius: 50px !important;
+    }
+
+    .text-h-dark {
+        color: #444 !important;
+    }
+
+    .text-serif {
+        font-family: "Libre Baskerville", serif !important;
+    }
+
+    .text-bold {
+        font-weight: 700 !important;
+    }
+
+    .show-on-mobile {
+        display: none;
+    }
+
+    .hide-on-mobile {
+        display: block;
+    }
+
+    .text-transform-none {
+        text-transform: none;
+    }
+
+    .bg-cloud {
+        display: block;
+        z-index: 1;
+    }
+
+    .footer-illus {
+        height: 300px;
+    }
+
+    .header-mobile-bg {
+        display: none;
+    }
+
+    .benefits-img {
+        width: 100px;
+    }
+
+    .privacy-table td {
+        word-wrap: break-word;
+    }
+
+    @media (max-width: 767.98px) {
+        .show-on-mobile {
+            display: block;
+        }
+
+        .hide-on-mobile {
+            display: none;
+        }
+
+        .footer-illus {
+            height: 200px;
+        }
+
+        .bg-cloud {
+            display: none;
+        }
+
+        .benefits-img {
+            width: 80px;
+        }
+    }
+
+    @media (max-width: 991.98px) {
+        .header-mobile-bg {
+            display: block;
+        }
+    }
+</style>
+<style>
+    .journey-img {
+        height: 400px;
+        margin-right: -100px
+    }
+
+    @media (max-width: 767.98px) {
+        .journey-img {
+            height: auto;
+            width: 100%;
+            margin-right: 0
+        }
+    }
+
+
+    #home-app-pop .modal-body {
+        padding: 0;
+        background: #B3BCC9;
+        border-top-left-radius: 25px;
+        border-top-right-radius: 25px;
+        /* background: transparent !important; */
+    }
+
+    #home-app-pop .modal-dialog {
+        max-width: 600px;
+    }
+
+    #home-app-pop a {
+        background: #564787;
+        font-family: "Scandia";
+        font-weight: 700;
+        font-size: 24px;
+        color: white;
+    }
+
+    #home-app-pop h1 {
+        font-family: "Gibson";
+        font-weight: 700;
+        font-size: 32px;
+        color: #0D1937;
+        text-align: center;
+    }
+
+    #home-app-pop .modal-footer {
+        padding: 0;
+        border-bottom-left-radius: 20px;
+        border-bottom-right-radius: 20px;
+    }
+
+    #home-app-pop .modal-footer a {
+        width: 48%;
+        text-transform: normal;
+    }
+
+    .modal-content {
+        background: transparent;
+    }
+
+    .modal-backdrop {
+        /* background: transparent; */
+        background: black;
+        opacity: 0.1 !important;
+    }
+
+    @media (max-width: 767.98px) {
+        .journey-img {
+            height: auto;
+            width: 100%;
+        }
+
+
+        #home-app-pop .modal-footer a {
+            width: 100%;
+            text-transform: normal;
+            font-size: 21px;
+        }
+    }
+</style>
+<header>
+    
+    <div class="container container-xl-2 mt-5 position-relative">
+        <nav class="navbar navbar-light position-relative">
+            
+            <div class="d-flex w-100 justify-content-between align-items-center px-0 px-lg-4">
+                
+                <button class="navbar-toggler d-lg-none" type="button" onClick="jQuery('.her-collapse').toggle()">
+
+                    <div class="d-flex align-items-center" style="gap:10px">
+                        <div>
+                            <svg width="22" height="20" viewBox="0 0 25 23" fill="none"
+                                xmlns="http://www.w3.org/2000/svg">
+                                <path d="M0 1.5H25M0 11.5H25M0 21.5H25" stroke="#0D1937" stroke-width="3" />
+                            </svg>
+                        </div>
+                        <div class="mt-1 menu-title">
+                            MENU
+                        </div>
+
+                    </div>
+
+                </button>
+                <ul class="navbar-main d-none d-lg-flex">
+                    <li class="nav-item "><a href="wtf-is-inside-hermones.html">WTF IS INSIDE HERMONES?</a></li>
+                    <li class="nav-item "><a href="so-is-this-normal.html">SO... IS THIS NORMAL?</a></li>
+                    <li class="nav-item active"><a href="why-its-not-just-you.html">WHY IT’S NOT JUST YOU</a></li>
+                    <li class="nav-item "><a href="herd.html">HERd</a></li>
+                    <li class="nav-item "><a href="founder.html">FOUNDER</a></li>
+                </ul>
+
+                
+                <a class="navbar-brand py-0 m-0 ml-auto" href="index.html">
+                    <img height="80px" width="auto" src="images/hermones/hermones-new.png"
+                        class="logo" alt="Logo">
+                </a>
+            </div>
+
+            
+            <div class="collapse navbar-collapse her-collapse">
+                <ul class="navbar-nav px-4 py-3">
+                    <li class="nav-item ">
+                        <a class="nav-link" href="wtf-is-inside-hermones.html">WTF Is Inside
+                            HERmones?</a>
+                    </li>
+
+                    <li class="nav-item ">
+                        <a class="nav-link" href="so-is-this-normal.html">So... Is This Normal?</a>
+                    </li>
+
+                    <li class="nav-item active">
+                        <a class="nav-link" href="why-its-not-just-you.html">Why It’s Not Just You</a>
+                    </li>
+
+                    <li class="nav-item ">
+                        <a class="nav-link" href="herd.html">HERd</a>
+                    </li>
+                    </li>
+
+                    <li class="nav-item ">
+                        <a class="nav-link" href="founder.html">Founder</a>
+                    </li>
+                </ul>
+            </div>
+        </nav>
+    </div>
+
+
+
+</header>
+
+
+
+
+<script>
+    $(document).ready(function(e) {
+
+        $('.dropdown.custom-dropdown>a,.dropdown.custom-dropdown>button').on('click', function(event) {
+            $(this).parent().toggleClass('show');
+            $(this).parent().find('.dropdown-menu').toggleClass('show');
+        });
+
+        $('body').on('click', function(e) {
+            if (!$('.dropdown.custom-dropdown').is(e.target) &&
+                $('.dropdown.custom-dropdown').has(e.target).length === 0
+            ) {
+                $('.dropdown.custom-dropdown').removeClass('show');
+                $('.dropdown.custom-dropdown .dropdown-menu').removeClass('show');
+            }
+        });
+
+        $("#mobile-menu-toggler").click(function(event) {
+            $(this).parent().collapse('hide');
+        });
+
+        $('#mobile-menu-zone-toggler').click(function(event) {
+            $(this).parent().collapse('hide');
+        });
+
+        $('.openDLAPP').on('click', function() {
+            $('#home-app-pop').modal('show');
+        });
+        $('.btnCloseDLAPP').on('click', function() {
+            $('#home-app-pop').modal('hide');
+        });
+        $('.copy-link').on('click', async function() {
+            const currentURL = window.location.href;
+
+            try {
+                if (navigator.clipboard?.writeText) {
+                    await navigator.clipboard.writeText(currentURL);
+                    alert(`Copied: ${currentURL}`);
+                } else {
+                    const $temp = $('<input>');
+                    $('body').append($temp);
+                    $temp.val(currentURL).select();
+                    document.execCommand('copy');
+                    $temp.remove();
+                    alert(`Link Copied`);
+                }
+            } catch (err) {
+                console.error('Clipboard copy failed:', err);
+            }
+        });
+
+    });
+</script>
+
+            <main class="main">
+                    <div class="container container-xl-2 mt-4">
+        <div class="d-flex flex-column align-items-center not-just-you-header-section my-2 position-relative">
+            <div class="d-flex justify-content-center w-100">
+                <h1 class="text-center">Why It’s Not Just You</h1>
+            </div>
+            <div class="position-relative mt-4">
+                <div class="row">
+                    <div class="col-8 col-md-8">
+                        <div class="position-relative d-flex justify-content-center align-items-center">
+                            <img class="bubble" src="images/hermones/ShoutBubble.webp" height="auto"
+                                width="100%" />
+                            
+
+                        </div>
+
+                        <div class="w-100 d-flex justify-content-center">
+                            <div class="bubble-desc pt-1 pt-md-3 pb-3 pb-md-4">
+                                <p>
+                                     The stats are heartbreaking. The silence is worse. This is the data behind the HERmones
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                    movement:
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                    why
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                    women feel invisible, misunderstood, and misdiagnosed — and why that stops here.
+                                </p>
+                            </div>
+                        </div>
+
+                    </div>
+
+
+                </div>
+                <div class="position-absolute" style="right:0;bottom:0;z-index:1;">
+                    <img class="woman-scream" src="images/hermones/WomanScreaming .webp" height="540px"
+                        width="100%" />
+                </div>
+                <div class="bg-not-just-you">
+
+                </div>
+            </div>
+
+        </div>
+    </div>
+    <div class="container container-xl-2 mt-4 px-1 px-md-5">
+        <div class="d-flex justify-content-center px-1 px-md-5">
+            <h1 class="title-2 px-1 px-md-5">We built HERmones because no one else did. And the numbers back it up.
+            </h1>
+
+        </div>
+    </div>
+    <div class="container container-xl-2 mt-5 fallout-section">
+        <div class="d-flex justify-content-center">
+            <h1 class="title-big-white text-center">The Emotional Fallout</h1>
+        </div>
+        <div class="row mt-4">
+            <div class="col-6 col-md-3 mb-4 mb-md-0">
+                <div class="d-flex flex-column align-items-center">
+                    <img class="woman-scream" src="images/hermones/fallout/mood_swing.svg" height="140px"
+                        width="auto" />
+                    <h5 class="text-center mt-3">Mood swings ≠ weakness</h5>
+                    <p class="text-center px-1 px-md-4 mt-1">
+                        80% of women experience mood swings, anxiety, or rage during perimenopause
+                    </p>
+                </div>
+
+            </div>
+            <div class="col-6 col-md-3 mb-4 mb-md-0">
+                <div class="d-flex flex-column align-items-center">
+                    <img class="woman-scream" src="images/hermones/fallout/heartbreak.svg" height="140px"
+                        width="auto" />
+                    <h5 class="text-center mt-3">Relationships are strained</h5>
+                    <p class="text-center px-1 px-md-4 mt-1">
+                        1 in 2 say it affected their relationships
+                    </p>
+                </div>
+
+            </div>
+            <div class="col-6 col-md-3 mb-4 mb-md-0">
+                <div class="d-flex flex-column align-items-center">
+                    <img class="woman-scream" src="images/hermones/fallout/career.svg" height="140px"
+                        width="auto" />
+                    <h5 class="text-center mt-3">Career fallout Is real</h5>
+                    <p class="text-center px-1 px-md-4 mt-1">
+                        1 in 3 have considered quitting their jobs because of symptoms
+                    </p>
+                </div>
+
+            </div>
+            <div class="col-6 col-md-3 mb-4 mb-md-0">
+                <div class="d-flex flex-column align-items-center">
+                    <img class="woman-scream" src="images/hermones/fallout/misdiagnose.svg" height="140px"
+                        width="auto" />
+                    <h5 class="text-center mt-3">Misdiagnoses are common</h5>
+                    <p class="text-center px-1 px-md-4 mt-1">
+                        67% say they’ve felt invisible, dismissed, or “crazy” before getting help
+                    </p>
+                </div>
+
+            </div>
+        </div>
+    </div>
+    <div class="container container-xl-2 medical-gap-section">
+        <div class="medical-gap-container d-flex">
+            <div class="item-medical px-3">
+                <h1 class="title-big-white text-left" style="color:#FF7F6E;">The Medical Gap</h1>
+
+            </div>
+            <div class="item-medical p-3  item-medical-1">
+                <p>40% see multiple doctors before anyone says the word menopause</p>
+
+            </div>
+            <div class="item-medical p-3  item-medical-2">
+                <p>Less than 20% of OB-GYNs residency programs receive formal menopause training</p>
+
+            </div>
+            <div class="item-medical p-3  item-medical-3">
+                <p>Symptoms are often treated as “depression,” “burnout,” or “just aging”</p>
+
+            </div>
+        </div>
+
+    </div>
+    <div class="container container-xl-2 mt-4 mb-5">
+        <div class="d-flex">
+            <h1 class="title-2 px-1 px-md-5">
+                “You’re not lazy, ungrateful, or overreacting — you’re under-supported.”
+            </h1>
+        </div>
+
+    </div>
+    <div class="container container-xl-2 mt-4 mb-5">
+
+        <h1 class="title-3 text-center">
+            The Life Impact
+        </h1>
+        <div class="d-flex justify-content-center mt-4">
+            <div>
+                <img src="images/hermones/The-Life-Impact.webp" height="auto" width="100%" />
+            </div>
+
+        </div>
+    </div>
+    <div class="container container-xl-2 mt-4 mb-5">
+
+        <div class="row darker-side-container">
+            <div class="col-5 col-md-6 col-lg-6 d-flex align-items-center">
+                <h1 class="text-left">The Darker Side No One Talks About</h1>
+            </div>
+            <div class="col-7 col-md-6 col-lg-6 position-relative d-flex align-items-center p-0 ml-auto">
+                <img src="images/hermones/Faces.png" height="100px" width="auto" />
+                <div class="d-flex w-100 h-100 align-items-center dark-right">
+                    <p class="">
+                        Suicide risk spikes in women aged 45–54, often linked to hormonal shifts, isolation,
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                and
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                untreated mood symptoms
+                    </p>
+                </div>
+                <div class="dark-right-overlay">
+                </div>
+            </div>
+        </div>
+        <div class="row stranger-container mt-4 mt-md-5">
+            <div class="col-6 col-md-6 col-lg-5 d-flex align-items-center mr-auto">
+                <div class="left-border mr-3">
+
+                </div>
+                <h1 class="text-left">Many report feeling like a stranger in their own body</h1>
+            </div>
+            <div class="col-6 col-md-6 col-lg-5 d-flex align-items-center">
+                <div class="d-flex align-items-center">
+                    <h2 class="mr-3">
+                        Rage, hopelessness, and identity loss are common — yet rarely linked to menopause
+                    </h2>
+                    <img src="images/hermones/Bolt.svg" height="160px" width="auto" />
+                </div>
+
+            </div>
+        </div>
+    </div>
+    <div class="container container-xl-2 mt-4 mb-5 btn-cta-2">
+        <button class="btn-her-4 w-100 mb-3 py-2">
+            <div class="custo-padding">
+                “I didn’t know it was hormones. I just thought I was losing my mind.”
+            </div>
+        </button>
+    </div>
+    <div class="container container-xl-2 mt-4 mb-5">
+
+        <div class="d-flex justify-content-center mt-4">
+            <div>
+                <img src="images/hermones/symptoms.webp" height="auto" width="100%" />
+            </div>
+
+        </div>
+    </div>
+    <div class="container container-xl-2 mb-5 phase-section pt-0 pt-md-5">
+        <p>
+            This isn’t just a phase. It’s a crisis disguised as aging.
+        </p>
+        <h3 class="mt-3">Share this with someone who needs to know.</h3>
+
+        <div class="send-div p-3 py-5 p-md-5 mt-2 mt-md-5">
+            <div class="d-flex" style="gap: 8px;">
+                <div class="col-6">
+                    <h1>
+                        Or Share This With Someone Who Doesn’t Get It
+                    </h1>
+                </div>
+                <div class="col-6">
+                    <p>
+                        Partner, boss, best friend, mother, daughter. Let HERmones explain what you shouldn’t have to anymore.
+                    </p>
+                    <div class="mr-0 mr-md-5">
+                        <a class="btn btn-her-4 w-100 mt-2 mt-md-4 copy-link">
+                            Send This Page
+                        </a>
+                    </div>
+
+                </div>
+
+
+            </div>
+        </div>
+    </div>
+
+                  <style>
+    .footer-box {
+        border: 3px solid #2f3b59;
+    }
+
+    .footer-title {
+        color: #ff6b5c;
+        font-weight: 700;
+        text-shadow: 1px 1px #000;
+    }
+
+    .footer-box p {
+        color: #0D1937;
+        line-height: normal;
+        font-weight: 400;
+    }
+
+    .footer-box a {
+        color: #0D1937;
+    }
+
+    .footer-box h5 {
+        font-family: Gibson;
+        font-weight: 700;
+        font-style: Bold;
+        font-size: 30px;
+        color: #ff7f6e;
+        line-height: normal;
+        -webkit-text-stroke-width: 1px;
+        -webkit-text-stroke-color: black;
+        text-shadow: 0px 3px 0px #0d1937;
+        margin-bottom: 15px;
+    }
+</style>
+<footer>
+    <div class="container container-xl-2 my-5">
+        <div class="footer-box p-4 px-5">
+            <div class="row">
+
+                
+                <div class="col-md-4 mb-4 mb-md-0">
+                    <div class="d-flex">
+                        <div>
+                            <img height="auto" width="70%" src="images/hermones/hermones-footer.png" class="logo"
+                                alt="Logo">
+                        </div>
+
+                    </div>
+                    <p class="mb-2">Hermones©</p>
+                    <p class="mb-2">MLO Rise LLC</p>
+                    <p>All rights reserved.</p>
+
+                    <div class="mt-3">
+                        <a target="_blank" href="https://www.facebook.com/itshermones" class="social-icon facebook mr-1">
+                            <svg width="40" height="40" viewBox="0 0 64 64" fill="none"
+                                xmlns="http://www.w3.org/2000/svg">
+                                <circle cx="32" cy="32" r="32" fill="#3B5998" />
+                                <path
+                                    d="M34.6667 34.275H39.1905L41 26.875H34.6667V23.175C34.6667 21.2695 34.6667 19.475 38.2857 19.475H41V13.259C40.4101 13.1795 38.1826 13 35.8302 13C30.9173 13 27.4286 16.0654 27.4286 21.695V26.875H22V34.275H27.4286V50H34.6667V34.275Z"
+                                    fill="white" />
+                            </svg>
+                        </a>
+                        <a target="_blank" href="https://www.instagram.com/hermones_official?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw==" class="social-icon instagram">
+                            <svg width="40" height="40" viewBox="0 0 64 64" fill="none"
+                                xmlns="http://www.w3.org/2000/svg">
+                                <circle cx="32" cy="32" r="32" fill="#C32AA3" />
+                                <path
+                                    d="M24.86 15H39.14C44.58 15 49 19.42 49 24.86V39.14C49 41.755 47.9612 44.263 46.1121 46.1121C44.263 47.9612 41.755 49 39.14 49H24.86C19.42 49 15 44.58 15 39.14V24.86C15 22.245 16.0388 19.737 17.8879 17.8879C19.737 16.0388 22.245 15 24.86 15ZM24.52 18.4C22.8969 18.4 21.3402 19.0448 20.1925 20.1925C19.0448 21.3402 18.4 22.8969 18.4 24.52V39.48C18.4 42.863 21.137 45.6 24.52 45.6H39.48C41.1031 45.6 42.6598 44.9552 43.8075 43.8075C44.9552 42.6598 45.6 41.1031 45.6 39.48V24.52C45.6 21.137 42.863 18.4 39.48 18.4H24.52ZM40.925 20.95C41.4886 20.95 42.0291 21.1739 42.4276 21.5724C42.8261 21.9709 43.05 22.5114 43.05 23.075C43.05 23.6386 42.8261 24.1791 42.4276 24.5776C42.0291 24.9761 41.4886 25.2 40.925 25.2C40.3614 25.2 39.8209 24.9761 39.4224 24.5776C39.0239 24.1791 38.8 23.6386 38.8 23.075C38.8 22.5114 39.0239 21.9709 39.4224 21.5724C39.8209 21.1739 40.3614 20.95 40.925 20.95ZM32 23.5C34.2543 23.5 36.4163 24.3955 38.0104 25.9896C39.6045 27.5837 40.5 29.7457 40.5 32C40.5 34.2543 39.6045 36.4163 38.0104 38.0104C36.4163 39.6045 34.2543 40.5 32 40.5C29.7457 40.5 27.5837 39.6045 25.9896 38.0104C24.3955 36.4163 23.5 34.2543 23.5 32C23.5 29.7457 24.3955 27.5837 25.9896 25.9896C27.5837 24.3955 29.7457 23.5 32 23.5ZM32 26.9C30.6474 26.9 29.3502 27.4373 28.3938 28.3938C27.4373 29.3502 26.9 30.6474 26.9 32C26.9 33.3526 27.4373 34.6498 28.3938 35.6062C29.3502 36.5627 30.6474 37.1 32 37.1C33.3526 37.1 34.6498 36.5627 35.6062 35.6062C36.5627 34.6498 37.1 33.3526 37.1 32C37.1 30.6474 36.5627 29.3502 35.6062 28.3938C34.6498 27.4373 33.3526 26.9 32 26.9Z"
+                                    fill="white" />
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+
+                
+                <div class="col-md-4 mb-4 mb-md-0">
+                    <h5 class="footer-title">Contact Us</h5>
+                    <a style="color:#564787;text-decoration:underline;"
+                        href="#" data-demo-off>hello@hermones.com</a>
+                </div>
+
+                
+                <div class="col-md-4">
+                    <h5 class="footer-title">Support</h5>
+                    <ul class="list-unstyled">
+                        <li class="mb-2"><a href="#" data-demo-off>Terms of Use</a></li>
+                        <li class="mb-2"><a href="#" data-demo-off>Privacy Policy</a></li>
+                        <li><a href="#" data-demo-off>FAQs</a></li>
+                    </ul>
+                </div>
+
+            </div>
+        </div>
+    </div>
+</footer>
+<div class="modal fade" id="home-app-pop" tabindex="-1" aria-labelledby="home-app-pop" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+        <div class="modal-content">
+            <div class="modal-body position-relative">
+                <a class="btnCloseDLAPP position-absolute"
+                    style="top: 10px;right: 26px;background:transparent;cursor:pointer;z-index:3;">
+                    <img class="" height="auto" width="100%"
+                        src="images/hermones/exiticon.svg" />
+                </a>
+                <div class="d-flex justify-content-center w-100 position-relative" style="height:280px;">
+                    <img class="position-absolute" height="330px" width="auto" style="top:-50px;"
+                        src="images/hermones/dlapp.webp" />
+
+                </div>
+                <div class="w-100 bg-white">
+                    <h1 class="px-4 py-3 mb-0">
+                        Download the </br>
+                        Hermones App for FREE!
+
+                    </h1>
+                </div>
+
+            </div>
+            <div class="modal-footer bg-white d-flex justify-content-center px-4 pb-4">
+                <a href="https://play.google.com/store/apps/details?id=com.hermones" target="_blank"
+                    class="btn btn-secondary py-3">
+                    <div class="d-flex gap-3 align-items-center justify-content-center">
+                        <div class="mr-3">
+                            <img class="" height="100%" width="auto"
+                                src="images/hermones/GooglePlayicon.svg" />
+                        </div>
+                        <div style="text-transform:none;">Google Play</div>
+                    </div>
+                </a>
+                <a href="https://apps.apple.com/lk/app/hermones/id6753739362" target="_blank"
+                    class="btn btn-secondary  py-3">
+                    <div class="d-flex gap-3 align-items-center justify-content-center">
+                        <div class="mr-3"> <img class="" height="100%" width="auto"
+                                src="images/hermones/AppStoreicon.svg" /></div>
+
+                        <div style="text-transform:none;">App Store</div>
+                    </div>
+                </a>
+            </div>
+        </div>
+    </div>
+</div>
+
+
+
+
+            </main>
+          
+        </div>
+                 
+
+
+<script>
+
+  
+</script>
+    <script src="demo.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,638 @@
+<!doctype html>
+<html class="h-100" lang="en">
+
+    <head>
+    <meta charset="UTF-8">
+    <title>HeyBlu (UI demo)</title>
+    <meta content='width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no' name='viewport'>
+    <meta http-equiv="x-ua-compatible" content="ie=edge">
+    <link rel="shortcut icon" href="images/favicon.webp">
+    <meta name="description" content="Hey Blu is your 24/7 well-being companion, offering affordable 8-Minute Connects with a friend, on-demand mental health sessions, and AI-powered support. Accessible well-being care—anytime, anywhere.">
+    <meta name="keywords" content="mental wellness,mental solution,health platform,Home | HeyBlu llc">
+        
+    
+
+    <link href="css/frontend.css" rel="stylesheet">
+
+    
+    
+    
+
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/1.11.3/jquery.min.js"></script>
+    
+    
+    <script src="js/bootstrap.min.js"></script>
+    
+    
+    
+    
+<meta name="robots" content="noindex, nofollow">
+</head>
+
+    <body class="home simple-page no-padding-bottom h-100">
+      
+      
+      
+                <div class="collapse multi-collapse bg-light " id="loginCollapse">
+          
+        </div>
+        <div class="collapse multi-collapse show " id="mainCollapse">
+
+            <style>
+
+    nav.navbar .navbar-brand {
+      width: 120px;
+    }
+
+  .bg-h-dark-blue {
+    background-color: #00264f !important;
+
+  }
+
+  .text-h-light-blue {
+    color: #55C5F4 !important;
+  }
+
+  .bg-h-light-blue {
+    background-color: #A9E0F5 !important;
+  }
+
+  .text-h-blue {
+    color: #407DC4 !important;
+  }
+
+  .text-h-pink {
+    color: #DD6FAE !important;
+  }
+
+  .text-h-green {
+    color: #4CBE83 !important;
+  }
+
+  .bg-h-blue {
+    background-color: #407DC4 !important;
+  }
+
+  .btn-h-blue {
+    background-color: #407DC4 !important;
+    color: #444 !important;
+  }
+
+  .btn-h-blue:hover {
+    background-color: #407DC4 !important;
+    color: #444 !important;
+  }
+
+  .btn-h-purple {
+    background-color: #5b4c8b !important;
+    color: #fff !important;
+  }
+
+  .btn-h-purple:hover {
+    background-color: #5e4f8e !important;
+    color: #fff !important;
+  }
+
+  .text-h-yellow {
+    color: #fec600 !important;
+  }
+
+  .btn-h-yellow {
+    background-color: #fec600 !important;
+    color: #444 !important;
+  }
+
+  .btn-h-yellow:hover {
+    background-color: #fec600 !important;
+    color: #444 !important;
+  }
+
+  .bg-h-purple {
+    background-color: #5b4c8b !important;
+  }
+  .text-h-purple {
+    color: #5b4c8b !important;
+  }
+  .section-app-intro {
+    background-color: #f2feff !important;
+    color: #444 !important;
+  }
+
+  .bg-h-orange {
+    background-color: #fc804f !important;
+  }
+
+  .bg-h-light-orange {
+    background-color: #fff8f8 !important;
+  }
+
+  .btn-h-orange {
+    background-color: #fc804f !important;
+    color: #fff !important;
+  }
+
+  .btn-h-orange:hover {
+    background-color: #ff8353 !important;
+    color: #fff !important;
+  }
+
+  .text-h-orange {
+    color: #fc804f !important;
+  }
+
+  .btn-rounded {
+    border-radius: 50px !important;
+  }
+
+  .text-h-dark {
+    color: #444 !important;
+  }
+
+  .text-serif {
+    font-family: "Libre Baskerville", serif !important;
+  }
+
+  .text-bold {
+    font-weight: 700 !important;
+  }
+
+  .show-on-mobile {
+    display: none;
+  }
+
+  .hide-on-mobile {
+    display: block;
+  }
+
+  .text-transform-none {
+    text-transform: none;
+  }
+
+  .bg-cloud {
+    display: block;
+    z-index: 1;
+  }
+
+  .footer-illus {
+    height: 350px;
+  }
+
+  .privacy-table td {
+    word-wrap: break-word;
+  }
+
+  @media (max-width: 767.98px) {
+    .show-on-mobile {
+      display: block;
+    }
+
+    .hide-on-mobile {
+      display: none;
+    }
+
+    .footer-illus {
+      height: 250px;
+    }
+
+    .bg-cloud {
+      display: none;
+    }
+  }
+</style>
+
+<header>
+    <nav class="navbar navbar-expand-lg navbar-dark">
+        <div class="container p-0">
+            <a class="navbar-brand py-0" href="index.html">
+                <img src="images/heyblu/HeyBlu-logo.svg" class="logo" alt="HeyBlue Logo" style="width: 100%">
+            </a>
+
+            <div class="d-flex align-items-center">
+                <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarSupportedContent"
+                    aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+                </button>
+
+                <div class="collapse navbar-collapse" id="navbarSupportedContent">
+
+                    <div id="mobile-menu-zone-toggler" class="navbar-toggler-zone nav-collapsed-only" aria-controls="navbarSupportedContent" aria-expanded="false"></div>
+
+                    <button id="mobile-menu-toggler" class="navbar-toggler nav-collapsed-only" type="button" aria-controls="navbarSupportedContent" aria-expanded="false"
+                        aria-label="Toggle navigation">
+                    </button>
+
+                    <div class="nav-wrap bg-white">
+                        
+                        <a class="navbar-brand nav-collapsed-only infront-of-bg-shape" href="index.html" style="width: auto !important">
+                            <img src="images/heyblu/HeyBlu-logo.svg" class="logo" alt="HeyBlue Logo" style="width: auto !important; height: 120px;">
+                        </a>
+
+
+                        
+                        <ul class="navbar-nav font-size-sm infront-of-bg-shape">
+                                                        <li class="nav-item">
+                                <a href="#" data-demo-off class="btn btn-sm btn-h-yellow btn-login btn-min-width-sm">Login</a>
+                            </li>
+                                                    </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </nav>
+</header>
+
+
+
+
+<script>
+    $(document).ready(function(e) {
+        $("a[name=locale]").on("click", function (e) { 
+            if (!$(e.target).hasClass('active')) {
+                var a = $(this).attr("data-val"); 
+                $('#localeInput').val(a);
+                $('#localForm').submit();
+                return false;
+            }
+        });
+
+        $('.dropdown.custom-dropdown>a,.dropdown.custom-dropdown>button').on('click', function (event) {
+            $(this).parent().toggleClass('show');
+            $(this).parent().find('.dropdown-menu').toggleClass('show');
+        });
+
+        $('body').on('click', function (e) {
+            if (!$('.dropdown.custom-dropdown').is(e.target) 
+                && $('.dropdown.custom-dropdown').has(e.target).length === 0 
+            ) {
+                $('.dropdown.custom-dropdown').removeClass('show');
+                $('.dropdown.custom-dropdown .dropdown-menu').removeClass('show');
+            }
+        });
+
+        $("#mobile-menu-toggler").click(function(event) {
+          $(this).parent().collapse('hide');
+        });
+
+        $('#mobile-menu-zone-toggler').click(function(event) {
+          $(this).parent().collapse('hide');
+        });
+    });
+</script>
+
+
+            <main class="main">
+                
+    
+
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap"
+        rel="stylesheet">
+    <style>
+        .journey-img {
+            height: 400px;
+        }
+
+
+
+        #home-app-pop .modal-body {
+            padding: 0;
+            background: transparent !important;
+        }
+
+        #home-app-pop .modal-dialog {
+            max-width: 600px;
+        }
+
+        #home-app-pop a {
+            background: #FFC600;
+            font-family: "AktivGrotesk-Medium";
+            font-weight: 700;
+            font-size: 24px;
+            color: #323232;
+        }
+
+        #home-app-pop h1 {
+            font-family: "AktivGrotesk-Medium";
+            font-weight: 700;
+            font-size: 32px;
+            color: #407DC4;
+            text-align: center;
+        }
+
+        #home-app-pop .modal-footer {
+            padding: 0;
+            border-bottom-left-radius: 20px;
+            border-bottom-right-radius: 20px;
+        }
+
+        #home-app-pop .modal-footer a {
+            width: 48%;
+            text-transform: normal;
+        }
+
+        .modal-content {
+            background: transparent;
+        }
+
+        .modal-backdrop {
+            /* background: transparent; */
+            background: black;
+            opacity: 0.1 !important;
+        }
+
+        @media (max-width: 767.98px) {
+            .journey-img {
+                height: auto;
+                width: 100%;
+            }
+
+
+            #home-app-pop .modal-footer a {
+                width: 100%;
+                text-transform: normal;
+                font-size: 21px;
+            }
+        }
+    </style>
+
+    <div class="hb-new-body">
+
+
+        <div class="section section-hb-banner">
+            <div class="container h-100">
+                <div class="row h-100">
+                    <div class="col-12 col-md-8 h-100 d-flex justify-content-center">
+                        <div class="d-flex flex-column justify-content-center">
+                            <h2>Your 8-minute</h2>
+                            <h1 class="mb-3">EMOTIONAL RESET</h1>
+                            <p class="mb-5">
+                                Talk it out with a real person.
+                                 Let go of the weight. Breathe easier.
+                            </p>
+                            <div>
+                                <button data-toggle="modal" data-target="#home-app-pop"
+                                    class="btn btn-hb-cta">Start Talking</button>
+                            </div>
+                        </div>
+
+                    </div>
+                    <div class="col-12 col-md-4 d-flex align-items-center">
+                        <div class="img px-5 px-md-0">
+                            <img class="px-5 px-md-3" height="auto" width="100%" src="images/heyblu/home-heyblu-new.webp" />
+
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="bottom-curve"></div>
+        </div>
+        
+
+        <div class="section-wont-quiet bg-white">
+            <div class="container  d-flex flex-column align-items-center justify-content-center">
+                <div class="d-flex justify-content-center px-4">
+                    <img class="" src="images/heyblu/quietdown.svg" width="100%" height="auto">
+
+                </div>
+                <div class="mb-5">
+                    <img class="" src="images/heyblu/pressure.svg" width="100%" height="auto">
+                </div>
+                <div class="wording-section">
+                    <p class="mb-2">
+                        We all carry stress, overthinking, and invisible pressure.
+                    </p>
+                    <div class="d-flex align-items-center">
+                        <img class="" src="images/heyblu/heyblu-logo-new.png" height="70px"
+                            width="auto">
+                        <p>is the safe, judgment-free space to release it.
+                        <p>
+                    </div>
+                </div>
+            </div>
+
+
+        </div>
+
+        <div class="section-softer">
+            <div class="container">
+                <h1 class="section-title text-center pb-2 pb-md-5">A softer way through...</h1>
+                <div class="row pt-3">
+                    <div class="col-12 col-md-4 h-100 mb-5 mb-md-0">
+                        <div class="soft-card-item" data-toggle="modal" data-target="#home-app-pop">
+                            
+                            <div class="img-card">
+                                <img class="" src="images/heyblu/Sunday-Scaries-Card.webp"
+                                    width="100%" height="auto">
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-12 col-md-4 mb-5 mb-md-0">
+                        <div class="soft-card-item" data-toggle="modal" data-target="#home-app-pop">
+                            <div class="img-card">
+                                <img class="" src="images/heyblu/Who-Picks-Up-Card.webp" width="100%"
+                                    height="auto">
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-12 col-md-4 mb-5 mb-md-0">
+                        <div class="soft-card-item" data-toggle="modal" data-target="#home-app-pop">
+
+                            <div class="img-card">
+                                <img class="" src="images/heyblu/Overwhelmed-Card.webp" width="100%"
+                                    height="auto">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="section-simple">
+            <div class="container">
+                <h1 class="pb-2 pb-md-5 section-title  text-center">It’s simple.</h1>
+                <div class="row simple-container pb-4">
+                    <div class="col-12 col-md-4 mb-4 mb-md-0">
+                        <div class="d-flex justify-content-center flex-column px-5 px-md-4">
+                            <img class="" src="images/heyblu/dl-heyblu.png" height="auto"
+                                width="auto" />
+                            <h3 class="mt-3">Download the HeyBlu App</h3>
+                        </div>
+
+                    </div>
+                    <div class="col-12 col-md-4 mb-4 mb-md-0">
+                        <div class="d-flex justify-content-center flex-column px-5 px-md-4">
+                            <img class="" src="images/heyblu/connect-8min.png" height="auto"
+                                width="auto" />
+                            <h3 class="mt-3">Connect for an 8-minute talk</h3>
+                        </div>
+                    </div>
+                    <div class="col-12 col-md-4 mb-4 mb-md-0">
+                        <div class="d-flex justify-content-center flex-column px-5 px-md-4">
+                            <img class="" src="images/heyblu/walk-away.png" height="auto"
+                                width="auto" />
+                            <h3 class="mt-3">Walk away feeling lighter</h3>
+                        </div>
+                    </div>
+                </div>
+                <div class="d-flex justify-content-center pt-3 pt-md-5">
+                    <button class="btn btn-hb-cta" data-toggle="modal"
+                        data-target="#home-app-pop">Download HeyBlu</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="section-strong">
+            <div class="container h-100 d-flex align-item-center justify-content-center flex-column">
+                <h1 class="text-center">Strong emotions deserve soft landings.</h1>
+                <div class="d-flex flex-column flex-md-row align-items-center justify-content-center">
+                    <img class="" src="images/heyblu/hb-white.png" height="auto"
+                        width="auto" />
+                    <h1>is here to catch you.</h1>
+
+                </div>
+            </div>
+
+        </div>
+
+        <div class="section-feel">
+            <div class="container position-relative">
+
+                <img class="position-absolute" style="right:0;top:-65px;" height="auto" width="auto"
+                    src="images/heyblu/feel-light-icon.png" />
+                <h1 class="pb-2 pb-md-4 section-title  text-center">Feel <span
+                        style="color: #0A4D9C;">lighter</span>
+                    today.</h1>
+                <div class="limit-w">
+                    <p class="px-0 px-md-5">
+                        Your first call is on us. Then, it’s just $4.99/mo
+                        for two calls to drop what you&#039;re carrying.
+
+                    </p>
+                    <div class="d-flex justify-content-center pt-3 pt-md-5">
+                        <button class="btn btn-hb-cta" data-toggle="modal"
+                            data-target="#home-app-pop">Start Free
+                                                                                                                                                                                                                                                            Trial</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <div class="modal fade" id="home-app-pop" tabindex="-1" aria-labelledby="home-app-pop" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content">
+                <div class="modal-body position-relative">
+                    <a class="position-absolute" style="top: 70px;right: 26px;background:transparent;" data-dismiss="modal" aria-label="Close">
+                        <img class="" height="auto" width="100%"
+                            src="images/heyblu/Exiticon.svg" />
+                    </a>
+                    <img class="" height="auto" width="100%"
+                        src="images/heyblu/heyblupop.webp" />
+                    <div class="w-100 bg-white">
+                        <h1 class="px-4 py-3 mb-0">
+                            Download the </br>
+                            Hey Blu App for FREE!
+
+                        </h1>
+                    </div>
+
+                </div>
+                <div class="modal-footer bg-white d-flex justify-content-center px-4 pb-4">
+                    <a href="https://play.google.com/store/apps/details?id=com.mindnation.heyblu"
+                        class="btn btn-secondary py-3">
+                        <div class="d-flex gap-3 align-items-center justify-content-center">
+                            <div class="mr-3">
+                                <img class="" height="100%" width="auto"
+                                    src="images/heyblu/GooglePlayicon.svg" />
+                            </div>
+                            <div style="text-transform:none;">Google Play</div>
+                        </div>
+                    </a>
+                    <a href="https://apps.apple.com/ph/app/heyblu.co/id6738338592" class="btn btn-secondary  py-3">
+                        <div class="d-flex gap-3 align-items-center justify-content-center">
+                            <div class="mr-3"> <img class="" height="100%" width="auto"
+                                    src="images/heyblu/AppStoreicon.svg" /></div>
+
+                            <div style="text-transform:none;">App Store</div>
+                        </div>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+            </main>
+            
+
+
+<footer class="bg-h-dark-blue text-white pt-9 pb-10 position-relative">
+    <div class="container px-sm-1 position-relative pb-8 pb-sm-0" style="z-index: 2">
+        <div class="row justify-content-center">
+            <div class="col-logo">
+
+                <div class="footer-logo mb-4 mb-xs-3">
+                    <img src="images/heyblu/HeyBlu-logo.svg" class="logo w-100"
+                        alt="MindNation Logo">
+                </div>
+                <div class="font-weight-light font-size-sm mb-4 en ar-align-right">
+                    Hey Blu©<br>
+                    Unbroken Consulting Pte Ltd<br>
+                    All rights reserved.
+                </div>
+                <ul class="list-inline social-links">
+                    <li>
+                        <a href="https://www.facebook.com/heyblu.co" target="_blank"><svg xmlns="http://www.w3.org/2000/svg" id="Layer_1" data-name="Layer 1" viewBox="0 0 60 60" class="fb"><defs><style>.cls-1{fill:#3b5998;}.cls-2{fill:#fff;}</style></defs><title>HeyBlu (UI demo)</title><circle class="cls-1" cx="30" cy="29.9" r="30"/><path class="cls-2" d="M25.4,48h7.33V30.24h4.89l.65-6.11H32.73V21.06c0-1.59.15-2.45,2.44-2.45h3.06V12.49H33.34c-5.88,0-7.94,3-7.94,8v3.67H21.73v6.12H25.4Z"/></svg></a>
+                    </li>
+                    <li>
+                        <a href="https://www.instagram.com/heyblu.co/" target="_blank"><svg xmlns:x="&ns_extend;" xmlns:i="&ns_ai;" xmlns:graph="&ns_graphs;" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" id="Layer_1" x="0px" y="0px" viewBox="0 0 60 60" style="enable-background:new 0 0 60 60;" xml:space="preserve" class="ig">
+<style type="text/css">
+	.st0{fill:#C32AA3;}
+	.st1{fill:#FFFFFF;}
+</style>
+<switch>
+	<foreignObject requiredExtensions="&ns_ai;" x="0" y="0" width="1" height="1">
+		<i:pgfRef xlink:href="#adobe_illustrator_pgf">
+		</i:pgfRef>
+	</foreignObject>
+	<g i:extraneous="self">
+		<circle class="st0" cx="30" cy="30" r="30"/>
+		<g>
+			<path class="st1" d="M43,17.1c-1.7-1.7-4.1-2.6-6.5-2.6H23.6c-5.5,0-9.1,3.7-9.1,9.1v12.8c-0.1,2.5,0.8,4.9,2.6,6.7     c1.8,1.7,4.1,2.5,6.5,2.5h12.7c2.4,0.1,4.8-0.8,6.5-2.5c1.7-1.8,2.6-4.2,2.6-6.7V23.6C45.6,21.2,44.7,18.8,43,17.1z M40.9,41     c-1.2,1.1-2.9,1.7-4.6,1.6H23.6c-1.7,0.1-3.3-0.5-4.5-1.6c-1.2-1.3-1.8-2.9-1.8-4.7V23.5c-0.1-1.7,0.5-3.3,1.7-4.5     c1.2-1.1,2.9-1.7,4.5-1.6h12.8c1.7-0.1,3.4,0.5,4.6,1.7c1.1,1.3,1.7,2.9,1.6,4.5l0,12.9C42.7,38.1,42.1,39.8,40.9,41z"/>
+			<path class="st1" d="M38.2,19.7c-1,0-1.9,0.8-1.9,1.9s0.8,1.9,1.9,1.9c0,0,0,0,0.1,0c1,0,1.8-0.9,1.8-1.9     C40.1,20.6,39.3,19.7,38.2,19.7z"/>
+			<path class="st1" d="M29.9,22c-4.4,0-7.9,3.6-7.9,8c0,4.4,3.6,7.9,8,7.9c4.4,0,7.9-3.6,7.9-7.9C37.9,25.5,34.3,22,29.9,22z      M29.9,35L29.9,35c-2.8,0.1-5.1-2.2-5.1-5.1c0-2.8,2.3-5.1,5.1-5.1c2.8,0,5.1,2.3,5.1,5.1C35,32.7,32.7,35,29.9,35z"/>
+		</g>
+	</g>
+</switch>
+
+</svg></a>
+                    </li>
+
+                </ul>
+
+            </div>
+            <div class="col-footer-links">
+                <div class="row footer-nav">
+                    <div class="col-12 col-sm-3 col-links">
+                        <div class="font-weight-bold mb-3 en ar-align-right">Support</div>
+                        <ul class="footer-links font-weight-light font-size-sm">
+                            <li class="en ar-align-right"><a href="#" data-demo-off>Terms of Use</a></li>
+                            <li class="en ar-align-right"><a href="#" data-demo-off>Privacy Policy</a></li>
+                            <li class="en ar-align-right"><a href="faq.html">FAQ</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <img src="images/heyblu/footer-illus.webp" class="position-absolute footer-illus" style="right: 0; bottom: 0; z-index: 1">
+</footer>        </div>
+                 
+
+
+
+    <script src="demo.js"></script>
+</body>
+
+</html>

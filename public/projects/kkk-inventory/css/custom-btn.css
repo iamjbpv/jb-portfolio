@@ -1,0 +1,111 @@
+.btn-custom {
+    display: inline-block;
+    padding: 0px 12px;
+    margin-bottom: 0;
+    font-size: 12px;
+    font-weight: normal;
+    line-height: 1.42857143;
+    text-align: center;
+    white-space: nowrap;
+    vertical-align: middle;
+    -ms-touch-action: manipulation;
+    touch-action: manipulation;
+    cursor: pointer;
+    -webkit-user-select: none;
+    -moz-user-select: none;
+    -ms-user-select: none;
+    user-select: none;
+    background-image: none;
+    border-radius: 4px;
+    border: 0px solid transparent;
+    background: transparent !important;
+    outline: none !important;
+    cursor: default;
+}
+
+.btn-custom:hover,
+.btn-custom:focus,
+.btn-custom.focus {
+    text-decoration: none;
+}
+
+.btn-custom:active,
+.btn-custom.active {
+    background-image: none;
+}
+
+.btn-custom.disabled,
+.btn-custom[disabled],
+fieldset[disabled] .btn-custom {
+    cursor: not-allowed;
+    filter: alpha(opacity=65);
+    opacity: .65;
+}
+
+a.btn-custom.disabled,
+fieldset[disabled] a.btn-custom {
+    pointer-events: none;
+}
+
+.btn-custom-default {
+    color: #333;
+    background-color: #fff;
+    border-color: #ccc;
+}
+
+.btn-custom-default:focus,
+.btn-custom-default.focus {
+    color: #333;
+}
+
+.btn-custom-default:hover {
+    color: #333;
+}
+
+.btn-custom-default:active,
+.btn-custom-default.active,
+.open>.dropdown-toggle.btn-custom-default {
+    color: #333;
+}
+
+.btn-custom-default:active:hover,
+.btn-custom-default.active:hover,
+.open>.dropdown-toggle.btn-custom-default:hover,
+.btn-custom-default:active:focus,
+.btn-custom-default.active:focus,
+.open>.dropdown-toggle.btn-custom-default:focus,
+.btn-custom-default:active.focus,
+.btn-custom-default.active.focus,
+.open>.dropdown-toggle.btn-custom-default.focus {
+    color: #333;
+}
+
+.btn-custom-default:active,
+.btn-custom-default.active,
+.open>.dropdown-toggle.btn-custom-default {
+    background-image: none;
+}
+
+.btn-custom-default.disabled,
+.btn-custom-default[disabled],
+fieldset[disabled] .btn-custom-default,
+.btn-custom-default.disabled:hover,
+.btn-custom-default[disabled]:hover,
+fieldset[disabled] .btn-custom-default:hover,
+.btn-custom-default.disabled:focus,
+.btn-custom-default[disabled]:focus,
+fieldset[disabled] .btn-custom-default:focus,
+.btn-custom-default.disabled.focus,
+.btn-custom-default[disabled].focus,
+fieldset[disabled] .btn-custom-default.focus,
+.btn-custom-default.disabled:active,
+.btn-custom-default[disabled]:active,
+fieldset[disabled] .btn-custom-default:active,
+.btn-custom-default.disabled.active,
+.btn-custom-default[disabled].active,
+fieldset[disabled] .btn-custom-default.active {}
+
+.btn-custom-default .badge {
+    color: #fff;
+    background-color: #333;
+}

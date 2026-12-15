@@ -1,0 +1,724 @@
+<html>
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+  <link rel="stylesheet" href="./css/styles.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.3/font/bootstrap-icons.css" />
+  <link rel="stylesheet" type="text/css" href="./css/slick.css" />
+  <title>Coursebank</title>
+  <meta name="robots" content="noindex" />
+  <link rel="stylesheet" href="./css/demo.css" />
+</head>
+
+<body>
+  <div class="sticky-whole-nav">
+    <nav class="contained-wrapper main-navbar navbar navbar-expand-lg navbar-light">
+      <button style="height: 40px; border: none" class="navbar-toggler" type="button" data-bs-toggle="collapse"
+        data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false"
+        aria-label="Toggle navigation">
+        <img src="./images/menu-bar.webp" height="16px" width="auto" />
+      </button>
+      <a class="navbar-brand" href="./index.html">
+        <img src="./images/coursebank-brand.webp" height="48px" width="auto" />
+      </a>
+      <a href="./search.html">
+        <img src="./images/search-icon.webp" height="24px" width="auto" />
+      </a>
+
+      <div class="collapse navbar-collapse" id="navbarSupportedContent">
+        <div class="ms-4 me-auto d-none d-lg-block">
+          <a class="dropdown nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button" data-bs-toggle="dropdown"
+            aria-haspopup="true" aria-expanded="false">
+            Explore
+          </a>
+          <div class="dropdown-menu" aria-labelledby="navbarDropdown">
+            <a class="dropdown-item" href="./future-skill-courses.html">Future Skills</a>
+            <a class="dropdown-item" href="./softskills-courses.html">Soft Skills</a>
+            <div class="dropdown-divider"></div>
+            <a class="dropdown-item" href="./specialization-course.html">UI / UX Designer Track</a>
+          </div>
+        </div>
+        <ul class="navbar-nav mt-5 mt-lg-0">
+          <li class="nav-item">
+            <a class="nav-link" href="./about.html">About</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="./course_list.html">Courses</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="./course_list.html">Categories</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="./partners.html">Partners</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="./index.html#blogs">Blogs</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="./about.html#contact">Contact Us</a>
+          </li>
+          <li class="nav-item d-none d-lg-block">
+            <a class="nav-link" href="login.html">Login</a>
+          </li>
+          <li class="nav-item d-none d-lg-block">
+            <a class="btn btn-primary" href="signup.html">Join our community</a>
+          </li>
+        </ul>
+        <div class="d-flex d-lg-none flex-column mt-4">
+          <a class="btn btn-primary w-100" href="./login.html">Login</a>
+          <a class="btn btn-plain w-100 mt-3" href="./signup.html">Join our community</a>
+        </div>
+      </div>
+    </nav>
+  </div>
+  <div class="full-width-wrapper">
+    <section class="hero-banner">
+      <div class="contained-wrapper">
+        <div class="d-flex align-items-center h-100">
+          <div class="col-12 col-md-6 d-flex flex-column">
+            <h1 class="hero-tagline mb-3">
+              Influence the Future, Learn Anywhere at Anytime
+            </h1>
+            <p class="sub-tag mb-4">
+              Stay ahead in your professional development. Learn new knowledge
+              and skills online.
+            </p>
+            <div class="d-flex align-items-center">
+              <a class="btn btn-secondary me-4" href="./signup.html">Join our community</a>
+              <a href="./signup.html" class="text-white">It’s absolutely free!</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </div>
+  <div class="bg-light-1">
+    <div class="contained-wrapper pt-6 pb-6">
+      <section class="section-courses-container">
+        <div class="section-header d-flex align-items-center">
+          <h3 class="section-title me-auto">Courses to get you started</h3>
+          <a href="./course_list.html" class="fw-bold">View all Courses</a>
+        </div>
+        <div class="section-tabs d-flex mt-4 pb-4">
+          <button class="btn btn-primary btn-filter-course" data-key="latest">Latest</button>
+          <button class="btn btn-filter-course" data-key="most-popular">Most Popular</button>
+          <button class="btn btn-filter-course" data-key="free">Free</button>
+          <button class="btn btn-filter-course" data-key="trending">Trending</button>
+        </div>
+        <div class="row pt-3 gutter-2rem courses-list-container">
+        </div>
+
+      </section>
+    </div>
+  </div>
+  <div class="contained-wrapper pt-6 pb-6">
+    <section class="section-platform-container">
+      <div class="section-header d-flex align-items-center">
+        <h3 class="section-title">
+          Elevate your professional and personal growth
+        </h3>
+      </div>
+      <div class="row mt-4 gutter-2rem">
+        <div class="col-12 col-md-6">
+          <img width="100%" height="auto" src="./images/the-platform1.webp" />
+          <div class="mt-4">
+            <h3>Future Skills Courses</h3>
+            <p>Learn data, cybersecurity, digital marketing and design, starting from the basics. Good for anyone changing careers or adding a new skill.</p>
+            <a class="btn btn-primary" href="future-skill-courses.html">View All Courses</a>
+          </div>
+        </div>
+        <div class="col-12 col-md-6">
+          <img width="100%" height="auto" src="./images/the-platform2.webp" />
+          <div class="mt-4">
+            <h3>Soft Skills Courses</h3>
+            <p>Build the skills every job needs: clear communication, teamwork, leadership and managing your time.</p>
+            <a class="btn btn-primary" href="softskills-courses.html">View All Courses</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <div class="bg-light-1">
+    <div class="contained-wrapper pt-6 pb-6">
+      <section class="section-specialization-bundle-container">
+        <div class="section-header d-flex align-items-center">
+          <h3 class="section-title me-auto">Specialization bundle</h3>
+          <a href="./specialization-course.html" class="fw-bold">View all bundles</a>
+        </div>
+
+
+        <div class="row pt-3 gutter-2rem">
+          <div class="col-12 col-md-6 col-lg-4">
+            <a href="specialization-course.html">
+              <div class="specialization-bundle-item">
+                <img height="auto" width="100%" src="./images/specialization-bundle.webp" />
+                <div class="specialization-bundle-details-container">
+                  <h5>Information Technology</h5>
+                  <div class="d-flex align-items-center">
+                    <h2 class="item-title">UI / UX Designer Track</h2>
+                  </div>
+                  <span>May 1, 2023</span>
+                </div>
+              </div>
+            </a>
+          </div>
+          <div class="col-12 col-md-6 col-lg-4">
+            <a href="specialization-course.html">
+              <div class="specialization-bundle-item">
+                <img height="auto" width="100%" src="./images/specialization-bundle2.webp" />
+                <div class="specialization-bundle-details-container">
+                  <h5>Business</h5>
+                  <div class="d-flex align-items-center">
+                    <h2 class="item-title">Microsoft Office Professional</h2>
+                  </div>
+                  <span>May 1, 2023</span>
+                </div>
+              </div>
+            </a>
+          </div>
+          <div class="col-12 col-md-6 col-lg-4">
+            <a href="specialization-course.html">
+              <div class="specialization-bundle-item">
+                <img height="auto" width="100%" src="./images/specialization-bundle3.webp" />
+                <div class="specialization-bundle-details-container">
+                  <h5>Information Technology</h5>
+                  <div class="d-flex align-items-center">
+                    <h2 class="item-title">Mastering Frontend Development</h2>
+                  </div>
+                  <span>May 1, 2023</span>
+                </div>
+              </div>
+            </a>
+          </div>
+        </div>
+        <div class="d-flex d-lg-none justify-content-center mt-5">
+          <a href="./specialization-course.html" class="fw-bold">View all bundles</a>
+        </div>
+      </section>
+    </div>
+  </div>
+
+  <div class="contained-wrapper pt-6 pb-6">
+    <section class="section-specialization-bundle-container">
+      <div class="section-header d-flex align-items-center">
+        <h3 class="section-title me-auto">Specialization Program</h3>
+        <a href="./specialization-course.html" class="fw-bold">View all Program</a>
+      </div>
+      <div class="row mt-1 gutter-2rem specialization-program-list">
+        <div class="col-12 col-md-6 col-lg-4">
+          <a href="./specialization-course.html">
+            <div class="specialization-bundle-item">
+              <img height="auto" width="100%" src="./images/specialization-bundle.webp" />
+              <div class="specialization-bundle-details-container border-none">
+                <h5>Information Technology</h5>
+                <div class="d-flex align-items-center">
+                  <h2 class="item-title">UI / UX Designer Track</h2>
+                </div>
+              </div>
+            </div>
+          </a>
+        </div>
+        <div class="col-12 col-md-6 col-lg-4">
+          <a href="./specialization-course.html">
+            <div class="specialization-bundle-item">
+              <img height="auto" width="100%" src="./images/specialization-bundle2.webp" />
+              <div class="specialization-bundle-details-container border-none">
+                <h5>Business</h5>
+                <div class="d-flex align-items-center">
+                  <h2 class="item-title">Microsoft Office Professional</h2>
+                </div>
+              </div>
+            </div>
+          </a>
+        </div>
+        <div class="col-12 col-md-6 col-lg-4">
+          <a href="./specialization-course.html">
+            <div class="specialization-bundle-item">
+              <img height="auto" width="100%" src="./images/specialization-bundle3.webp" />
+              <div class="specialization-bundle-details-container border-none">
+                <h5>Information Technology</h5>
+                <div class="d-flex align-items-center">
+                  <h2 class="item-title">Mastering Frontend Development</h2>
+                </div>
+              </div>
+            </div>
+          </a>
+        </div>
+      </div>
+      <div class="d-flex d-lg-none justify-content-center mt-5">
+        <a href="./course_list.html" class="fw-bold">View all Courses</a>
+      </div>
+    </section>
+  </div>
+
+  <div class="bg-dark-1">
+    <div class="contained-wrapper pt-6 pb-6">
+      <section class="category-section">
+        <div class="section-header d-flex align-items-center">
+          <h3 class="section-title me-auto text-white">Browse by Category</h3>
+          <a href="./course_list.html" class="fw-bold text-white">View all Courses</a>
+        </div>
+        <div class="row mt-1 gutter-2rem">
+          <div class="col-12 col-md-6 col-lg-3">
+            <a href="./course_list.html">
+              <div class="d-flex bg-white align-items-center category-item py-4">
+                <img class="me-3" height="auto" width="35px" src="./images/categories/management.webp" />
+                <h4 class="mb-0 py-3">Management</h4>
+              </div>
+            </a>
+          </div>
+          <div class="col-12 col-md-6 col-lg-3">
+            <a href="./course_list.html">
+              <div class="d-flex bg-white align-items-center category-item py-4">
+                <img class="me-3" height="auto" width="35px" src="./images/categories/engineering.webp" />
+                <h4 class="mb-0 py-3">Engineering</h4>
+              </div>
+            </a>
+          </div>
+          <div class="col-12 col-md-6 col-lg-3">
+            <a href="./course_list.html">
+              <div class="d-flex bg-white align-items-center category-item py-4">
+                <img class="me-3" height="auto" width="35px" src="./images/categories/sales.webp" />
+                <h4 class="mb-0 py-3">Sales</h4>
+              </div>
+            </a>
+          </div>
+          <div class="col-12 col-md-6 col-lg-3">
+            <a href="./course_list.html">
+              <div class="d-flex bg-white align-items-center category-item py-4">
+                <img class="me-3" height="auto" width="35px" src="./images/categories/marketing.webp" />
+                <h4 class="mb-0 py-3">Marketing</h4>
+              </div>
+            </a>
+          </div>
+          <div class="col-12 col-md-6 col-lg-3">
+            <a href="./course_list.html">
+              <div class="d-flex bg-white align-items-center category-item py-4">
+                <img class="me-3" height="auto" width="35px" src="./images/categories/finance.webp" />
+                <h4 class="mb-0 py-3">Finance</h4>
+              </div>
+            </a>
+          </div>
+          <div class="col-12 col-md-6 col-lg-3">
+            <a href="./course_list.html">
+              <div class="d-flex bg-white align-items-center category-item py-4">
+                <img class="me-3" height="auto" width="35px" src="./images/categories/HR.webp" />
+                <h4 class="mb-0 py-3">HR</h4>
+              </div>
+            </a>
+          </div>
+          <div class="col-12 col-md-6 col-lg-3">
+            <a href="./course_list.html">
+              <div class="d-flex bg-white align-items-center category-item py-4">
+                <img class="me-3" height="auto" width="35px" src="./images/categories/IT.webp" />
+                <h4 class="mb-0 py-3">IT</h4>
+              </div>
+            </a>
+          </div>
+          <div class="col-12 col-md-6 col-lg-3">
+            <a href="./course_list.html">
+              <div class="d-flex bg-white align-items-center category-item py-4">
+                <img class="me-3" height="auto" width="35px" src="./images/categories/operation.webp" />
+                <h4 class="mb-0 py-3">Operations</h4>
+              </div>
+            </a>
+          </div>
+        </div>
+      </section>
+    </div>
+  </div>
+
+  <div class="contained-wrapper pt-6 pb-6">
+    <section class="section-testimonials">
+      <div class="section-header d-flex align-items-center">
+        <h3 class="section-title me-auto fw-light">
+          What our students say about Coursebank
+        </h3>
+        <div class="d-flex slick-navigation">
+          <i class="bi bi-arrow-left-short testi-slider-prev"></i>
+          <i class="bi bi-arrow-right-short ms-3 testi-slider-next"></i>
+        </div>
+      </div>
+      <div class="row mt-5 gutter-2rem testimonial-slider">
+        <div class="testimonial-item col">
+          <a href="#">
+            <div class="bg-light-1 p-5">
+              <p class="text-black">Sample review. The lessons are short, so I could finish one on my lunch break and still remember it the next day.</p>
+              <div class="d-flex align-items-center pt-1">
+                <img class="me-2" height="52px" width="52px" src="./images/avatar/tisha.webp" />
+                <p class="mb-0 fw-bold text-dark-1">Sample student 1</p>
+              </div>
+            </div>
+          </a>
+        </div>
+        <div class="testimonial-item col">
+          <a href="#">
+            <div class="bg-light-1 p-5">
+              <p class="text-black">Sample review. I had no design background. The weekly exercises made it easy to follow along.</p>
+              <div class="d-flex align-items-center pt-1">
+                <img class="me-2" height="52px" width="52px" src="./images/avatar/tisha.webp" />
+                <p class="mb-0 fw-bold text-dark-1">Sample student 2</p>
+              </div>
+            </div>
+          </a>
+        </div>
+        <div class="testimonial-item col">
+          <a href="#">
+            <div class="bg-light-1 p-5">
+              <p class="text-black">Sample review. I liked that I could stop halfway through and pick up the same lesson on my phone.</p>
+              <div class="d-flex align-items-center pt-1">
+                <img class="me-2" height="52px" width="52px" src="./images/avatar/tisha.webp" />
+                <p class="mb-0 fw-bold text-dark-1">Sample student 3</p>
+              </div>
+            </div>
+          </a>
+        </div>
+        <div class="testimonial-item col">
+          <a href="#">
+            <div class="bg-light-1 p-5">
+              <p class="text-black">Sample review. The project gave me something to show when I applied for a new role.</p>
+              <div class="d-flex align-items-center pt-1">
+                <img class="me-2" height="52px" width="52px" src="./images/avatar/tisha.webp" />
+                <p class="mb-0 fw-bold text-dark-1">Sample student 4</p>
+              </div>
+            </div>
+          </a>
+        </div>
+        <div class="testimonial-item col">
+          <a href="#">
+            <div class="bg-light-1 p-5">
+              <p class="text-black">Sample review. Clear videos, simple quizzes and no pressure to rush through the lessons.</p>
+              <div class="d-flex align-items-center pt-1">
+                <img class="me-2" height="52px" width="52px" src="./images/avatar/tisha.webp" />
+                <p class="mb-0 fw-bold text-dark-1">Sample student 5</p>
+              </div>
+            </div>
+          </a>
+        </div>
+        <div class="testimonial-item col">
+          <a href="#">
+            <div class="bg-light-1 p-5">
+              <p class="text-black">Sample review. I started with one free course and ended up finishing the whole track.</p>
+              <div class="d-flex align-items-center pt-1">
+                <img class="me-2" height="52px" width="52px" src="./images/avatar/tisha.webp" />
+                <p class="mb-0 fw-bold text-dark-1">Sample student 6</p>
+              </div>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+  </div>
+  <div class="bg-light-1">
+    <div class="contained-wrapper pt-6 pb-6">
+      <section class="section-partners">
+        <div class="section-header d-flex align-items-center">
+          <h3 class="section-title me-auto">Our Partners</h3>
+        </div>
+        <div class="row mt-4 gutter-2rem">
+          <div class="partner-item col-12 col-md-4 col-lg-2">
+            <div class="d-flex justify-content-center bg-white">
+              <img height="133px" width="auto" src="./images/partners/pdat.webp" />
+            </div>
+          </div>
+          <div class="partner-item col-12 col-md-4 col-lg-2">
+            <div class="d-flex justify-content-center bg-white">
+              <img height="133px" width="auto" src="./images/partners/dap.webp" />
+            </div>
+          </div>
+          <div class="partner-item col-12 col-md-4 col-lg-2">
+            <div class="d-flex justify-content-center bg-white">
+              <img height="133px" width="auto" src="./images/partners/ah.webp" />
+            </div>
+          </div>
+          <div class="partner-item col-12 col-md-4 col-lg-2">
+            <div class="d-flex justify-content-center bg-white">
+              <img height="133px" width="auto" src="./images/partners/malacanang.webp" />
+            </div>
+          </div>
+          <div class="partner-item col-12 col-md-4 col-lg-2">
+            <div class="d-flex justify-content-center bg-white">
+              <img height="133px" width="auto" src="./images/partners/rc.webp" />
+            </div>
+          </div>
+          <div class="partner-item col-12 col-md-4 col-lg-2">
+            <div class="d-flex justify-content-center bg-white">
+              <img height="133px" width="auto" src="./images/partners/iacademy.webp" />
+            </div>
+          </div>
+        </div>
+      </section>
+    </div>
+  </div>
+
+  <div class="contained-wrapper pt-6 pb-6">
+    <section class="section-blogs-container" id="blogs">
+      <div class="section-header d-flex align-items-center">
+        <h3 class="section-title me-auto">Latest Blogs</h3>
+      </div>
+      <div class="row mt-1 gutter-2rem">
+        <div class="col-12 col-md-6 col-lg-4">
+          <a href="#">
+            <div class="item-container">
+              <img height="auto" width="100%" src="./images/blogs/blog-1.webp" />
+              <div class="details-container border-none">
+                <div class="d-flex flex-column">
+                  <h2 class="item-title">Inside the UI / UX Designer Track</h2>
+                  <p class="mt-2">What you learn in each part of the track, and the kind of work it prepares you for.</p>
+                  <a class="mt-1">Read More</a>
+                </div>
+              </div>
+            </div>
+          </a>
+        </div>
+        <div class="col-12 col-md-6 col-lg-4">
+          <a href="#">
+            <div class="item-container">
+              <img height="auto" width="100%" src="./images/blogs/blog-2.webp" />
+              <div class="details-container border-none">
+                <div class="d-flex flex-column">
+                  <h2 class="item-title">How to Finish an Online Course</h2>
+                  <p class="mt-2">Five small habits that make it easier to finish the online course you started.</p>
+                  <a class="mt-1">Read More</a>
+                </div>
+              </div>
+            </div>
+          </a>
+        </div>
+        <div class="col-12 col-md-6 col-lg-4">
+          <a href="#">
+            <div class="item-container">
+              <img height="auto" width="100%" src="./images/blogs/blog-3.webp" />
+              <div class="details-container border-none">
+                <div class="d-flex flex-column">
+                  <h2 class="item-title">Making Remote Group Work Easier</h2>
+                  <p class="mt-2">How to plan group work when everyone is in a different place.</p>
+                  <a class="mt-1">Read More</a>
+                </div>
+              </div>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <section class="CTA-Main bg-cta-gradient">
+    <div class="contained-wrapper bg-overlay-img pt-6 pb-6">
+      <div class="col-12 col-md-12 col-lg-6 col-xl-5">
+        <div class="d-flex flex-column justify-content-center h-100">
+          <h1>Want to get the latest updates from us?</h1>
+          <p>Get a short note when new courses open, plus tips for learning online.</p>
+          <a class="btn text-primary demo-subscribe" href="#">Subscribe</a>
+
+
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="bg-dark-1 pt-6 pb-6">
+    <div class="contained-wrapper">
+      <div class="row">
+        <div class="col-12 col-md-4 mb-5">
+          <div class="pe-4">
+            <div class="pe-5">
+              <img class="mb-3" height="48px" width="auto" src="./images/coursebank-brand-white.webp" />
+              <p>Short online courses you can take at your own pace.</p>
+              <a class="btn btn-primary mt-2" href="./signup.html">Join our community</a>
+            </div>
+          </div>
+        </div>
+        <div class="col-12 col-md-8">
+          <div class="row">
+            <div class="col-6 col-md-4">
+              <h5 class="ul-title mb-4">Coursebank</h5>
+              <ul>
+                <li><a class="text-light" href="./about.html">About</a></li>
+                <li><a class="text-light" href="./course_list.html">Courses</a></li>
+                <li><a class="text-light" href="./course_list.html">Categories</a></li>
+                <li><a class="text-light" href="./course_list.html">Latest Courses</a></li>
+              </ul>
+            </div>
+            <div class="col-4">
+              <h5 class="ul-title mb-4">Community</h5>
+              <ul>
+                <li><a class="text-light" href="./course_list.html">Latest Courses</a></li>
+                <li><a class="text-light" href="./index.html#blogs">Blogs</a></li>
+              </ul>
+            </div>
+            <div class="col-4">
+              <h5 class="ul-title mb-4">More</h5>
+              <ul>
+                <li><a class="text-light" href="./privacy.html">Security</a></li>
+                <li><a class="text-light" href="./tos.html">Terms of Service</a></li>
+                <li><a class="text-light" href="./honor.html">Honor Code</a></li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+      <hr />
+      <div class="footer-bottom pt-3">
+        <p class="me-auto order-lg-0 order-1 mt-5 mt-lg-0">
+          © Copyright 2023 Coursebank. All rights reserved.
+        </p>
+        <div class="footer-socials order-lg-1 order-0">
+          <img height="32px" width="32px" src="./images/social/facebook.webp" />
+          <img height="32px" width="32px" src="./images/social/instagram.webp" />
+          <img height="32px" width="32px" src="./images/social/twitter.webp" />
+        </div>
+      </div>
+    </div>
+  </footer>
+  <script src="./js/jquery-3.1.1.min.js"></script>
+  <script src="./js/bootstrap.bundle.min.js"></script>
+  <script src="./js/slick.min.js"></script>
+  <script src="./js/scripts.js"></script>
+  <script src="./js/demo.js"></script>
+  <script>
+    $(document).ready(function () {
+      $(".testimonial-slider").slick({
+        dots: false,
+        infinite: true,
+        speed: 300,
+        slidesToShow: 4,
+        slidesToScroll: 1,
+        prevArrow: false,
+        nextArrow: false,
+        responsive: [
+          {
+            breakpoint: 1024,
+            settings: {
+              slidesToShow: 2,
+              slidesToScroll: 1,
+            },
+          },
+          {
+            breakpoint: 600,
+            settings: {
+              slidesToShow: 1,
+              slidesToScroll: 1,
+            },
+          },
+        ],
+      });
+      $(".testi-slider-next").click(function () {
+        $(".testimonial-slider").slick("slickNext");
+      });
+      $(".testi-slider-prev").click(function () {
+        $(".testimonial-slider").slick("slickPrev");
+      });
+
+      var coursesDataState;
+
+      var fetchCoursesTags = function (data) {
+        $.ajax({
+          url: "demo:courses",
+          success: function (data) {
+            let coursesData = data.results;
+            coursesDataState = data.results;
+            coursesData = coursesData.slice(0, 6)
+            coursesData.forEach((course) => {
+              $('.courses-list-container').append(generateCoursesHtml(course));
+            });
+          },
+          error: function (xhr, status, error) {
+          }
+        })
+      }();
+
+      var fetchPrograms = function (data) {
+        $.ajax({
+          url: "demo:programs",
+          success: function (data) {
+            let programsData = data.results;
+            if (programsData.length > 3) {
+              programsData = programsData.slice(0, 3)
+            } else {
+              programsData = programsData;
+            }
+            programsData.forEach((course) => {
+              $('.specialization-program-list').append(generateSpecializationProgramsHtml(course));
+            });
+          },
+          error: function (xhr, status, error) {
+          }
+        })
+      }();
+
+      $('.btn-filter-course').click(function () {
+        $('.btn-filter-course').removeClass('btn-primary');
+        $(this).addClass('btn-primary');
+        fetchCourseWithFilter($(this).attr('data-key'));
+      });
+
+      var fetchCourseWithFilter = function (filter) {
+        $.ajax({
+          url: "demo:courses/" + filter,
+          success: function (data) {
+            let coursefilter = data;
+
+            coursefilter = coursefilter.map((filter) => filter.course_id)
+
+            let g = coursesDataState.filter((course) => {
+              return coursefilter.includes(course.canonical_course_run_key);
+            });
+
+            $('.courses-list-container').html('');
+            g.forEach((course) => {
+              $('.courses-list-container').append(generateCoursesHtml(course));
+            });
+          },
+          error: function (xhr, status, error) {
+          }
+        })
+      }
+    });
+
+    var generateCoursesHtml = function (data) {
+      let courseBadge = "";
+      if (data && data.topics && data.topics[0]) {
+        courseBadge = '<div class="category-badge" style="background-color: ' + data.color + '">' + data.topics[0] + '</div>';
+      }
+      return '<div id="' + data.canonical_course_run_key + '" class="col-12 col-md-6 col-lg-4 course-item-container">' +
+        '<a href="./course-single-page.html">' +
+        '<div class="course-item">' +
+        courseBadge +
+        '<img height="auto" width="100%" src="' + data.card_image_url + '" alt="' + data.title + '">' +
+        '<div class="course-details-container">' +
+        '<div class="d-flex align-items-center">' +
+        '<h2 class="course-title">Coursebank</h2>' +
+        '</div>' +
+        '<p class="course-description mt-2 pb-3">' + data.title + '</p>' +
+        '<div class="course-start">Class Starts:</div>' +
+        '<span class="course-start-date">May 1, 2023</span>' +
+        '</div>' +
+        '</div>' +
+        '</a>' +
+        '</div>'
+    }
+
+    var generateSpecializationProgramsHtml = function (data) {
+      return '<div class="col-12 col-md-6 col-lg-4">' +
+        '<a href="#">' +
+        '<div class="specialization-bundle-item ">' +
+        '<img height="auto" width="100%" al="' + data.title + '" src="' + data.card_image_url + '" class="img-item" />' +
+        '<div class="specialization-bundle-details-container border-none">' +
+        '<h5>Information Technology</h5>' +
+        '<div class="d-flex align-items-center">' +
+        '<h2 class="item-title">' + data.title + '</h2>' +
+        '</div>' +
+        '</div>' +
+        '</div>' +
+        '</a>' +
+        '</div>';
+    }
+  </script>
+</body>
+
+</html>

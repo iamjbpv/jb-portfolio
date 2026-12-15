@@ -1,0 +1,20 @@
+.bos-demo-badge {
+  position: fixed;
+  right: 12px;
+  bottom: 12px;
+  z-index: 100000;
+  padding: 6px 12px;
+  border-radius: 999px;
+  background: rgba(17, 24, 39, 0.88);
+  color: #fff;
+  font: 600 12px/1.4 Arial, sans-serif;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.25);
+}
+.bos-demo-badge a { color: #7dd3fc; }
+.bos-marker img { display: block; width: 32px; height: 32px; }
+
+/* Bootstrap rows ran past the page edge and let it scroll sideways. */
+html, body { overflow-x: clip; }
+
+/* The hero's dots showed through the fixed menu while scrolling. */
+body .blk-navbar-container { z-index: 1030; }

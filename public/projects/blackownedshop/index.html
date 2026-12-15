@@ -1,0 +1,485 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+
+<meta name="csrf-token" content="demo">
+
+<title>BlkOwnedShops</title>
+
+
+
+<link rel="stylesheet" href="/projects/blackownedshop/demo/demo.css">
+<script src="/projects/blackownedshop/demo/data.js" defer></script>
+<script src="/projects/blackownedshop/demo/demo.js" defer></script>
+<script src="/projects/blackownedshop/js/app.js" defer></script>
+
+
+<link rel="dns-prefetch" href="//fonts.gstatic.com">
+<link href="https://fonts.googleapis.com/css?family=Nunito" rel="stylesheet">
+
+
+<link rel="icon" href="/projects/blackownedshop/images/favicon.png" type="image/x-icon" />
+
+
+<link href="/projects/blackownedshop/css/app.css" rel="stylesheet">
+
+<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.13.1/css/all.min.css" rel="stylesheet">
+<link rel="icon" href="/projects/blackownedshop/images/favicon_32.png" sizes="32x32">
+<link rel="icon" href="/projects/blackownedshop/images/favicon_128.png" sizes="128x128">
+<link rel="apple-touch-icon-precomposed" href="/projects/blackownedshop/images/favicon_128.png">
+</head>
+
+<body>
+    <div id="app">
+        
+        <div class="blk-navbar-container">
+            <nav class="navbar navbar-expand-lg navbar-light bg-light blk-navbar">
+    <a class="navbar-brand" href="/projects/blackownedshop/index.html">
+        <img src="/projects/blackownedshop/images/blkownedshops-logo-black.svg" height="100%" width="100%" />
+    </a>
+    <button class="navbar-toggler px-0" type="button" data-toggle="collapse" data-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+        <img src="/projects/blackownedshop/images/icons/menu.svg" />
+    </button>
+
+    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+        <ul class="navbar-nav ml-auto">
+            <li class="nav-item active">
+                <a class="nav-link" href="#"><span class="sr-only"></span></a>
+            </li>
+            <li class="nav-item dropdown">
+                <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+                    Explore
+                </a>
+                <div class="dropdown-menu" aria-labelledby="navbarDropdown">
+                    <div style="max-height:300px;overflow-y:scroll;">
+                                                <a class="dropdown-item" href="/projects/blackownedshop/search.html?cat=1">Restaurant</a>
+                                                <a class="dropdown-item" href="/projects/blackownedshop/search.html?cat=2">Shopping</a>
+                                                <a class="dropdown-item" href="/projects/blackownedshop/search.html?cat=3">Food</a>
+                                                <a class="dropdown-item" href="/projects/blackownedshop/search.html?cat=4">Active Life</a>
+                                                <a class="dropdown-item" href="/projects/blackownedshop/search.html?cat=5">Beauty and Spa&#039;s</a>
+                                                <a class="dropdown-item" href="/projects/blackownedshop/search.html?cat=6">Automotive</a>
+                                                <a class="dropdown-item" href="/projects/blackownedshop/search.html?cat=7">Home Services</a>
+                                                <a class="dropdown-item" href="/projects/blackownedshop/search.html?cat=8">Health and Medical</a>
+                                                <a class="dropdown-item" href="/projects/blackownedshop/search.html?cat=9">Professional Services</a>
+                                                
+                    </div>
+                    <div class="dropdown-divider"></div>
+                    <a class="dropdown-item" href="/projects/blackownedshop/index.html#category_container">View All Categories</a>
+                </div>
+            </li>
+            
+            
+            <li class="nav-item">
+                <a class="nav-link" href="/projects/blackownedshop/about.html">About Us</a>
+            </li>
+            <li class="nav-item">
+                <a class="nav-link" href="/projects/blackownedshop/resource.html">Resources</a>
+            </li>
+            <li class="nav-item">
+                <a class="nav-link" href="/projects/blackownedshop/contact-us.html">Contact Us</a>
+            </li>
+            <li class="nav-item" id="login_indicator" >
+            </li>
+        </ul>
+    </div>
+</nav>
+        </div>
+        <main>
+            <div id="heroSlider" class="carousel slide position-relative" data-ride="carousel">
+    <div class="carousel-indicators mb-3">
+        <div data-target="#heroSlider" data-slide-to="0" class="heroIndicators active mx-1"><i class="fas fa-circle fa-transparentize "></i></div>
+        <div data-target="#heroSlider" data-slide-to="1" class="heroIndicators mx-1"><i class="fas fa-circle fa-transparentize"></i></div>
+        <div data-target="#heroSlider" data-slide-to="2" class="heroIndicators mx-1"><i class="fas fa-circle fa-transparentize"></i></div>
+    </div>
+    
+    <div class="carousel-inner h-100">
+        <div class="carousel-item active h-100">
+            <img class="d-block w-100" src="/projects/blackownedshop/images/hero/hero-bg.webp" height="100%" alt="First slide">
+        </div>
+        <div class="carousel-item h-100">
+            <img class="d-block w-100" src="/projects/blackownedshop/images/hero/15563.webp" height="100%" alt="Second slide">
+        </div>
+        <div class="carousel-item h-100">
+            <img class="d-block w-100" src="/projects/blackownedshop/images/hero/33158.webp" height="100%" alt="Third slide">
+        </div>
+        <div class="carousel-item h-100">
+            <img class="d-block w-100" src="/projects/blackownedshop/images/hero/3061879.webp" height="100%" alt="Fourth slide">
+        </div>
+    </div>
+    <a class="carousel-control-prev carousel-control ml-5" style="width:auto;" href="#heroSlider" role="button" data-slide="prev">
+        <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+        <span class="sr-only">Previous</span>
+    </a>
+    <a class="carousel-control-next carousel-control mr-5" style="width:auto;" href="#heroSlider" role="button" data-slide="next">
+        <span class="carousel-control-next-icon" aria-hidden="true"></span>
+        <span class="sr-only">Next</span>
+    </a>
+    <div class="hero position-absolute w-100" style="top: 0;left:0;">
+        <div class="d-flex h-100 w-100">
+            <div class="d-flex align-self-center w-100 pt-5 pt-lg-0">
+                <div class="d-flex justify-content-center flex-column w-100">
+                    <div class="d-flex justify-content-between w-100">
+                        <div class="my-auto d-none d-lg-block">
+                            <div class="ml-5">
+                                
+                            </div>
+                        </div>
+                        <div class="hero-content-container">
+                            <div class="hero-text-container pb-5 pb-lg-0">
+                                <h2 class="hero-title text-center">
+                                    Black Owned Businesses & Services Around You
+                                </h2>
+                                <p class="hero-desc text-center mt-2">
+                                    Nurturing, Supporting, and Empowering Black Entrepreneurs
+                                </p>
+                            </div>
+                            <form action="/projects/blackownedshop/search.html" method="GET">
+                                <div class="d-flex flex-column flex-lg-row justify-content-start hero-search">
+
+                                    <div class="search-item d-flex flex-column">
+                                        <div class="search-label">Search</div>
+                                        <div>
+                                            <input class="search-input" type="text" name="keyword" placeholder="What are you looking for?">
+                                        </div>
+                                    </div>
+                                    <div class="search-item si-category">
+                                        <div class="ml-0 ml-lg-3 mr-3">
+                                            <div class="search-label">Category</div>
+                                            <div>
+                                                <select class="search-input" name="cat">
+                                                    <option value="">Select Business Category</option>
+                                                                                                        <option value="1">Restaurant</option>
+                                                                                                        <option value="2">Shopping</option>
+                                                                                                        <option value="3">Food</option>
+                                                                                                        <option value="4">Active Life</option>
+                                                                                                        <option value="5">Beauty and Spa&#039;s</option>
+                                                                                                        <option value="6">Automotive</option>
+                                                                                                        <option value="7">Home Services</option>
+                                                                                                        <option value="8">Health and Medical</option>
+                                                                                                        <option value="9">Professional Services</option>
+                                                                                                    </select>
+                                            </div>
+                                        </div>
+
+                                    </div>
+                                    
+                                    <div class="search-button my-auto">
+                                        <button type="submit" class="btn btn-dark-gen w-100">Search</button>
+                                    </div>
+                                </div>
+                            </form>
+                        </div>
+                        <div class="my-auto d-none d-lg-block">
+                            <div class="mr-5">
+                                
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</div>
+
+<div class="frontpage-section-one">
+    <div class="text-center">
+        <div>
+            <h2 class="section-title">What do you want to do?</h2>
+        </div>
+        <div class="mb-0 mb-lg-5">
+            <p class="section-subtitle">Discover & connect with great local Black owned businesses</p>
+        </div>
+        <div class="category-container">
+            <div id="category_container" data-category="[{&quot;id&quot;:1,&quot;name&quot;:&quot;Restaurant&quot;,&quot;image_url&quot;:&quot;/projects/blackownedshop/images/boxes/1239.webp&quot;},{&quot;id&quot;:2,&quot;name&quot;:&quot;Shopping&quot;,&quot;image_url&quot;:&quot;/projects/blackownedshop/images/boxes/14029-2x.webp&quot;},{&quot;id&quot;:3,&quot;name&quot;:&quot;Food&quot;,&quot;image_url&quot;:&quot;/projects/blackownedshop/images/boxes/342-2x.webp&quot;},{&quot;id&quot;:4,&quot;name&quot;:&quot;Active Life&quot;,&quot;image_url&quot;:&quot;/projects/blackownedshop/images/boxes/32175-2x.webp&quot;},{&quot;id&quot;:5,&quot;name&quot;:&quot;Beauty and Spa&#039;s&quot;,&quot;image_url&quot;:&quot;/projects/blackownedshop/images/boxes/12930-2x.webp&quot;},{&quot;id&quot;:6,&quot;name&quot;:&quot;Automotive&quot;,&quot;image_url&quot;:&quot;/projects/blackownedshop/images/boxes/395161-PCH2OT-316-2x.webp&quot;},{&quot;id&quot;:7,&quot;name&quot;:&quot;Home Services&quot;,&quot;image_url&quot;:&quot;/projects/blackownedshop/images/boxes/48891-2x.webp&quot;},{&quot;id&quot;:8,&quot;name&quot;:&quot;Health and Medical&quot;,&quot;image_url&quot;:&quot;/projects/blackownedshop/images/boxes/7575-2x.webp&quot;},{&quot;id&quot;:9,&quot;name&quot;:&quot;Professional Services&quot;,&quot;image_url&quot;:&quot;/projects/blackownedshop/images/hero/3061879.webp&quot;}]">
+
+            </div>
+            
+            
+        </div>
+    </div>
+</div>
+<div class="frontpage-section-two">
+    <div class="text-center">
+        <div>
+            <h2 class="section-title">Trending Businesses</h2>
+        </div>
+        <div class="mb-0 mb-lg-5">
+            <p class="section-subtitle">Find out the most popular listing based on reviews and ratings</p>
+        </div>
+        <div class="trending-shop-container">
+            <div class="" id="trending-business-container" data-trending_business='[{&quot;id&quot;:1,&quot;category_id&quot;:1,&quot;name&quot;:&quot;Golden Spoon Kitchen&quot;,&quot;slug&quot;:&quot;golden-spoon-kitchen&quot;,&quot;logo&quot;:&quot;/projects/blackownedshop/images/logos/golden-spoon-kitchen.svg&quot;,&quot;address&quot;:&quot;118 Sample Ave, Columbus, OH 43215&quot;,&quot;telephone_number&quot;:&quot;(614) 555-0101&quot;,&quot;website_url&quot;:&quot;www.golden-spoon-kitchen.example&quot;,&quot;latitude&quot;:39.9656,&quot;longitude&quot;:-83.0007,&quot;html_content&quot;:&quot;Slow-cooked soul food in a room made for long dinners.\n\nThe menu changes with the season, but the short ribs, the greens and the peach cobbler never leave. Walk in for lunch, or book a table for the family on Sunday.&quot;,&quot;html_business_story&quot;:&quot;&lt;p&gt;We started with one stove and a Sunday supper club for the neighbors. The club got too big for the living room, so we found a bigger one.&lt;/p&gt;&quot;,&quot;allow_comment&quot;:1,&quot;is_trending&quot;:1,&quot;amenities&quot;:[{&quot;id&quot;:1,&quot;name&quot;:&quot;Free Parking&quot;,&quot;icon&quot;:&quot;fas fa-car&quot;},{&quot;id&quot;:2,&quot;name&quot;:&quot;Accepts Credit Cards&quot;,&quot;icon&quot;:&quot;far fa-credit-card&quot;},{&quot;id&quot;:3,&quot;name&quot;:&quot;Takeout&quot;,&quot;icon&quot;:&quot;fas fa-shopping-bag&quot;},{&quot;id&quot;:4,&quot;name&quot;:&quot;Wheelchair Accessible&quot;,&quot;icon&quot;:&quot;fas fa-wheelchair&quot;}],&quot;gallery&quot;:[{&quot;id&quot;:100,&quot;image_url&quot;:&quot;/projects/blackownedshop/images/business/sample.webp&quot;},{&quot;id&quot;:101,&quot;image_url&quot;:&quot;/projects/blackownedshop/images/boxes/1239.webp&quot;},{&quot;id&quot;:102,&quot;image_url&quot;:&quot;/projects/blackownedshop/images/gallery/6.webp&quot;},{&quot;id&quot;:103,&quot;image_url&quot;:&quot;/projects/blackownedshop/images/business/sample-biz1.webp&quot;},{&quot;id&quot;:104,&quot;image_url&quot;:&quot;/projects/blackownedshop/images/gallery/5.webp&quot;},{&quot;id&quot;:105,&quot;image_url&quot;:&quot;/projects/blackownedshop/images/gallery/7.webp&quot;}],&quot;videos&quot;:[],&quot;team_members&quot;:[{&quot;id&quot;:1,&quot;name&quot;:&quot;Marcus Hale&quot;,&quot;position&quot;:&quot;Founder and Chef&quot;,&quot;image_url&quot;:&quot;/projects/blackownedshop/images/team/1.webp&quot;},{&quot;id&quot;:2,&quot;name&quot;:&quot;Renee Hale&quot;,&quot;position&quot;:&quot;Co-Founder&quot;,&quot;image_url&quot;:&quot;/projects/blackownedshop/images/team/2.webp&quot;}],&quot;business_hours&quot;:[{&quot;day&quot;:&quot;Monday&quot;,&quot;time_range&quot;:&quot;11:00 am - 9:00 pm&quot;},{&quot;day&quot;:&quot;Tuesday&quot;,&quot;time_range&quot;:&quot;11:00 am - 9:00 pm&quot;},{&quot;day&quot;:&quot;Wednesday&quot;,&quot;time_range&quot;:&quot;11:00 am - 9:00 pm&quot;},{&quot;day&quot;:&quot;Thursday&quot;,&quot;time_range&quot;:&quot;11:00 am - 9:00 pm&quot;},{&quot;day&quot;:&quot;Friday&quot;,&quot;time_range&quot;:&quot;11:00 am - 10:00 pm&quot;},{&quot;day&quot;:&quot;Saturday&quot;,&quot;time_range&quot;:&quot;11:00 am - 10:00 pm&quot;},{&quot;day&quot;:&quot;Sunday&quot;,&quot;time_range&quot;:&quot;12:00 pm - 8:00 pm&quot;}],&quot;reviews&quot;:[{&quot;id&quot;:10,&quot;name&quot;:&quot;Isaiah T.&quot;,&quot;image_url&quot;:&quot;/projects/blackownedshop/images/business/person/1.png&quot;,&quot;quality&quot;:4,&quot;comment&quot;:&quot;Great work at a fair price. Parking fills up on Saturdays, so come early.&quot;,&quot;days_ago&quot;:2,&quot;time_created&quot;:&quot;2026-12-13T03:20:31.733215Z&quot;},{&quot;id&quot;:11,&quot;name&quot;:&quot;Jordan P.&quot;,&quot;image_url&quot;:&quot;/projects/blackownedshop/images/business/person/3.png&quot;,&quot;quality&quot;:5,&quot;comment&quot;:&quot;Second visit and just as good as the first. Told my whole family about it.&quot;,&quot;days_ago&quot;:6,&quot;time_created&quot;:&quot;2026-12-09T03:20:31.733476Z&quot;},{&quot;id&quot;:12,&quot;name&quot;:&quot;Alicia R.&quot;,&quot;image_url&quot;:&quot;/projects/blackownedshop/images/business/person/2.png&quot;,&quot;quality&quot;:4,&quot;comment&quot;:&quot;Good experience overall. The wait was a bit long but worth it.&quot;,&quot;days_ago&quot;:15,&quot;time_created&quot;:&quot;2026-11-30T03:20:31.733494Z&quot;},{&quot;id&quot;:13,&quot;name&quot;:&quot;Devon S.&quot;,&quot;image_url&quot;:&quot;/projects/blackownedshop/images/business/person/1.png&quot;,&quot;quality&quot;:3,&quot;comment&quot;:&quot;Solid service and easy to find. Would like longer hours on Sunday.&quot;,&quot;days_ago&quot;:33,&quot;time_created&quot;:&quot;2026-11-12T03:20:31.733506Z&quot;}],&quot;reviews_count&quot;:4,&quot;reviews_total_rating&quot;:16},{&quot;id&quot;:2,&quot;category_id&quot;:3,&quot;name&quot;:&quot;Corner Basket Grocery&quot;,&quot;slug&quot;:&quot;corner-basket-grocery&quot;,&quot;logo&quot;:&quot;/projects/blackownedshop/images/logos/corner-basket-grocery.svg&quot;,&quot;address&quot;:&quot;402 Example St, Columbus, OH 43205&quot;,&quot;telephone_number&quot;:&quot;(614) 555-0102&quot;,&quot;website_url&quot;:&quot;www.corner-basket-grocery.example&quot;,&quot;latitude&quot;:39.9589,&quot;longitude&quot;:-82.9712,&quot;html_content&quot;:&quot;A full neighborhood grocery with fresh produce every morning.\n\nOrder by phone before noon and we deliver the same day within three miles.&quot;,&quot;html_business_story&quot;:&quot;&lt;p&gt;The nearest supermarket used to be two buses away. We opened the Corner Basket so nobody on our street has to plan a day around buying vegetables.&lt;/p&gt;&quot;,&quot;allow_comment&quot;:1,&quot;is_trending&quot;:1,&quot;amenities&quot;:[{&quot;id&quot;:1,&quot;name&quot;:&quot;Free Delivery&quot;,&quot;icon&quot;:&quot;fas fa-truck&quot;},{&quot;id&quot;:2,&quot;name&quot;:&quot;Accepts Credit Cards&quot;,&quot;icon&quot;:&quot;far fa-credit-card&quot;},{&quot;id&quot;:3,&quot;name&quot;:&quot;Free Parking&quot;,&quot;icon&quot;:&quot;fas fa-car&quot;}],&quot;gallery&quot;:[{&quot;id&quot;:200,&quot;image_url&quot;:&quot;/projects/blackownedshop/images/boxes/342-2x.webp&quot;},{&quot;id&quot;:201,&quot;image_url&quot;:&quot;/projects/blackownedshop/images/boxes/component.webp&quot;},{&quot;id&quot;:202,&quot;image_url&quot;:&quot;/projects/blackownedshop/images/gallery/8.webp&quot;},{&quot;id&quot;:203,&quot;image_url&quot;:&quot;/projects/blackownedshop/images/gallery/3.webp&quot;},{&quot;id&quot;:204,&quot;image_url&quot;:&quot;/projects/blackownedshop/images/gallery/2.webp&quot;},{&quot;id&quot;:205,&quot;image_url&quot;:&quot;/projects/blackownedshop/images/gallery/4.webp&quot;}],&quot;videos&quot;:[],&quot;team_members&quot;:[{&quot;id&quot;:1,&quot;name&quot;:&quot;Denise Carter&quot;,&quot;position&quot;:&quot;Owner&quot;,&quot;image_url&quot;:&quot;/projects/blackownedshop/images/team/3.webp&quot;},{&quot;id&quot;:2,&quot;name&quot;:&quot;Andre Wells&quot;,&quot;position&quot;:&quot;Store Manager&quot;,&quot;image_url&quot;:&quot;/projects/blackownedshop/images/team/4.webp&quot;}],&quot;business_hours&quot;:[{&quot;day&quot;:&quot;Monday&quot;,&quot;time_range&quot;:&quot;6:00 am - 8:00 pm&quot;},{&quot;day&quot;:&quot;Tuesday&quot;,&quot;time_range&quot;:&quot;6:00 am - 8:00 pm&quot;},{&quot;day&quot;:&quot;Wednesday&quot;,&quot;time_range&quot;:&quot;6:00 am - 8:00 pm&quot;},{&quot;day&quot;:&quot;Thursday&quot;,&quot;time_range&quot;:&quot;6:00 am - 8:00 pm&quot;},{&quot;day&quot;:&quot;Friday&quot;,&quot;time_range&quot;:&quot;6:00 am - 8:00 pm&quot;},{&quot;day&quot;:&quot;Saturday&quot;,&quot;time_range&quot;:&quot;7:00 am - 5:00 pm&quot;},{&quot;day&quot;:&quot;Sunday&quot;,&quot;time_range&quot;:&quot;8:00 am - 2:00 pm&quot;}],&quot;reviews&quot;:[{&quot;id&quot;:20,&quot;name&quot;:&quot;Jordan P.&quot;,&quot;image_url&quot;:&quot;/projects/blackownedshop/images/business/person/3.png&quot;,&quot;quality&quot;:4,&quot;comment&quot;:&quot;Good experience overall. The wait was a bit long but worth it.&quot;,&quot;days_ago&quot;:2,&quot;time_created&quot;:&quot;2026-12-13T03:20:31.733516Z&quot;},{&quot;id&quot;:21,&quot;name&quot;:&quot;Alicia R.&quot;,&quot;image_url&quot;:&quot;/projects/blackownedshop/images/business/person/2.png&quot;,&quot;quality&quot;:3,&quot;comment&quot;:&quot;Solid service and easy to find. Would like longer hours on Sunday.&quot;,&quot;days_ago&quot;:6,&quot;time_created&quot;:&quot;2026-12-09T03:20:31.733525Z&quot;},{&quot;id&quot;:22,&quot;name&quot;:&quot;Devon S.&quot;,&quot;image_url&quot;:&quot;/projects/blackownedshop/images/business/person/1.png&quot;,&quot;quality&quot;:5,&quot;comment&quot;:&quot;Exactly what our neighborhood needed. The owners came out to say hello and we ended up staying an hour.&quot;,&quot;days_ago&quot;:15,&quot;time_created&quot;:&quot;2026-11-30T03:20:31.733533Z&quot;},{&quot;id&quot;:23,&quot;name&quot;:&quot;Wes K.&quot;,&quot;image_url&quot;:&quot;/projects/blackownedshop/images/business/person/3.png&quot;,&quot;quality&quot;:5,&quot;comment&quot;:&quot;Friendly from the first phone call. I will be back next month.&quot;,&quot;days_ago&quot;:33,&quot;time_created&quot;:&quot;2026-11-12T03:20:31.733548Z&quot;},{&quot;id&quot;:24,&quot;name&quot;:&quot;Kendra M.&quot;,&quot;image_url&quot;:&quot;/projects/blackownedshop/images/business/person/2.png&quot;,&quot;quality&quot;:4,&quot;comment&quot;:&quot;Great work at a fair price. Parking fills up on Saturdays, so come early.&quot;,&quot;days_ago&quot;:64,&quot;time_created&quot;:&quot;2026-10-12T03:20:31.733561Z&quot;}],&quot;reviews_count&quot;:5,&quot;reviews_total_rating&quot;:21},{&quot;id&quot;:3,&quot;category_id&quot;:2,&quot;name&quot;:&quot;Fifth Street Shoe Co.&quot;,&quot;slug&quot;:&quot;fifth-street-shoe-co&quot;,&quot;logo&quot;:&quot;/projects/blackownedshop/images/logos/fifth-street-shoe-co.svg&quot;,&quot;address&quot;:&quot;55 Fifth St, Columbus, OH 43201&quot;,&quot;telephone_number&quot;:&quot;(614) 555-0103&quot;,&quot;website_url&quot;:&quot;www.fifth-street-shoe-co.example&quot;,&quot;latitude&quot;:39.9812,&quot;longitude&quot;:-82.9986,&quot;html_content&quot;:&quot;Handmade leather shoes, fitted in person.\n\nChoose a last, a leather and a sole. Your pair is ready in about three weeks, and we resole every pair we sell.&quot;,&quot;html_business_story&quot;:&quot;&lt;p&gt;My grandfather repaired shoes for forty years. I learned the trade on his bench, and the bench is still in the shop window.&lt;/p&gt;&quot;,&quot;allow_comment&quot;:1,&quot;is_trending&quot;:1,&quot;amenities&quot;:[{&quot;id&quot;:1,&quot;name&quot;:&quot;Accepts Credit Cards&quot;,&quot;icon&quot;:&quot;far fa-credit-card&quot;},{&quot;id&quot;:2,&quot;name&quot;:&quot;By Appointment&quot;,&quot;icon&quot;:&quot;far fa-calendar-check&quot;}],&quot;gallery&quot;:[{&quot;id&quot;:300,&quot;image_url&quot;:&quot;/projects/blackownedshop/images/hero/4391.webp&quot;},{&quot;id&quot;:301,&quot;image_url&quot;:&quot;/projects/blackownedshop/images/gallery/1.webp&quot;},{&quot;id&quot;:302,&quot;image_url&quot;:&quot;/projects/blackownedshop/images/boxes/14029-2x.webp&quot;},{&quot;id&quot;:303,&quot;image_url&quot;:&quot;/projects/blackownedshop/images/gallery/7.webp&quot;}],&quot;videos&quot;:[],&quot;team_members&quot;:[{&quot;id&quot;:1,&quot;name&quot;:&quot;Julian Price&quot;,&quot;position&quot;:&quot;Founder and Shoemaker&quot;,&quot;image_url&quot;:&quot;/projects/blackownedshop/images/team/4.webp&quot;}],&quot;business_hours&quot;:[{&quot;day&quot;:&quot;Monday&quot;,&quot;time_range&quot;:&quot;9:00 am - 7:00 pm&quot;},{&quot;day&quot;:&quot;Tuesday&quot;,&quot;time_range&quot;:&quot;9:00 am - 7:00 pm&quot;},{&quot;day&quot;:&quot;Wednesday&quot;,&quot;time_range&quot;:&quot;9:00 am - 7:00 pm&quot;},{&quot;day&quot;:&quot;Thursday&quot;,&quot;time_range&quot;:&quot;9:00 am - 7:00 pm&quot;},{&quot;day&quot;:&quot;Friday&quot;,&quot;time_range&quot;:&quot;9:00 am - 7:00 pm&quot;},{&quot;day&quot;:&quot;Saturday&quot;,&quot;time_range&quot;:&quot;10:00 am - 6:00 pm&quot;},{&quot;day&quot;:&quot;Sunday&quot;,&quot;time_range&quot;:&quot;Closed&quot;}],&quot;reviews&quot;:[{&quot;id&quot;:30,&quot;name&quot;:&quot;Alicia R.&quot;,&quot;image_url&quot;:&quot;/projects/blackownedshop/images/business/person/2.png&quot;,&quot;quality&quot;:5,&quot;comment&quot;:&quot;Exactly what our neighborhood needed. The owners came out to say hello and we ended up staying an hour.&quot;,&quot;days_ago&quot;:2,&quot;time_created&quot;:&quot;2026-12-13T03:20:31.733569Z&quot;},{&quot;id&quot;:31,&quot;name&quot;:&quot;Devon S.&quot;,&quot;image_url&quot;:&quot;/projects/blackownedshop/images/business/person/1.png&quot;,&quot;quality&quot;:5,&quot;comment&quot;:&quot;Friendly from the first phone call. I will be back next month.&quot;,&quot;days_ago&quot;:6,&quot;time_created&quot;:&quot;2026-12-09T03:20:31.733577Z&quot;},{&quot;id&quot;:32,&quot;name&quot;:&quot;Wes K.&quot;,&quot;image_url&quot;:&quot;/projects/blackownedshop/images/business/person/3.png&quot;,&quot;quality&quot;:5,&quot;comment&quot;:&quot;Second visit and just as good as the first. Told my whole family about it.&quot;,&quot;days_ago&quot;:15,&quot;time_created&quot;:&quot;2026-11-30T03:20:31.733585Z&quot;}],&quot;reviews_count&quot;:3,&quot;reviews_total_rating&quot;:15},{&quot;id&quot;:4,&quot;category_id&quot;:5,&quot;name&quot;:&quot;Stillwater Day Spa&quot;,&quot;slug&quot;:&quot;stillwater-day-spa&quot;,&quot;logo&quot;:&quot;/projects/blackownedshop/images/logos/stillwater-day-spa.svg&quot;,&quot;address&quot;:&quot;720 Placeholder Rd, Columbus, OH 43206&quot;,&quot;telephone_number&quot;:&quot;(614) 555-0104&quot;,&quot;website_url&quot;:&quot;www.stillwater-day-spa.example&quot;,&quot;latitude&quot;:39.9402,&quot;longitude&quot;:-82.9871,&quot;html_content&quot;:&quot;Massage, facials and quiet.\n\nEvery visit starts with tea and ends when you are ready to leave. Couples rooms are open on weekends.&quot;,&quot;html_business_story&quot;:&quot;&lt;p&gt;Stillwater began as a mobile massage service. Our clients kept asking for a place they could stay a little longer.&lt;/p&gt;&quot;,&quot;allow_comment&quot;:1,&quot;is_trending&quot;:1,&quot;amenities&quot;:[{&quot;id&quot;:1,&quot;name&quot;:&quot;By Appointment&quot;,&quot;icon&quot;:&quot;far fa-calendar-check&quot;},{&quot;id&quot;:2,&quot;name&quot;:&quot;Free Parking&quot;,&quot;icon&quot;:&quot;fas fa-car&quot;},{&quot;id&quot;:3,&quot;name&quot;:&quot;Free Wifi&quot;,&quot;icon&quot;:&quot;fas fa-wifi&quot;}],&quot;gallery&quot;:[{&quot;id&quot;:400,&quot;image_url&quot;:&quot;/projects/blackownedshop/images/boxes/12930-2x.webp&quot;},{&quot;id&quot;:401,&quot;image_url&quot;:&quot;/projects/blackownedshop/images/gallery/5.webp&quot;},{&quot;id&quot;:402,&quot;image_url&quot;:&quot;/projects/blackownedshop/images/resource/resource-inner-banner.webp&quot;}],&quot;videos&quot;:[],&quot;team_members&quot;:[{&quot;id&quot;:1,&quot;name&quot;:&quot;Simone Avery&quot;,&quot;position&quot;:&quot;Founder&quot;,&quot;image_url&quot;:&quot;/projects/blackownedshop/images/team/2.webp&quot;},{&quot;id&quot;:2,&quot;name&quot;:&quot;Tasha Brooks&quot;,&quot;position&quot;:&quot;Lead Therapist&quot;,&quot;image_url&quot;:&quot;/projects/blackownedshop/images/team/3.webp&quot;}],&quot;business_hours&quot;:[{&quot;day&quot;:&quot;Monday&quot;,&quot;time_range&quot;:&quot;9:00 am - 7:00 pm&quot;},{&quot;day&quot;:&quot;Tuesday&quot;,&quot;time_range&quot;:&quot;9:00 am - 7:00 pm&quot;},{&quot;day&quot;:&quot;Wednesday&quot;,&quot;time_range&quot;:&quot;9:00 am - 7:00 pm&quot;},{&quot;day&quot;:&quot;Thursday&quot;,&quot;time_range&quot;:&quot;9:00 am - 7:00 pm&quot;},{&quot;day&quot;:&quot;Friday&quot;,&quot;time_range&quot;:&quot;9:00 am - 7:00 pm&quot;},{&quot;day&quot;:&quot;Saturday&quot;,&quot;time_range&quot;:&quot;10:00 am - 6:00 pm&quot;},{&quot;day&quot;:&quot;Sunday&quot;,&quot;time_range&quot;:&quot;Closed&quot;}],&quot;reviews&quot;:[{&quot;id&quot;:40,&quot;name&quot;:&quot;Devon S.&quot;,&quot;image_url&quot;:&quot;/projects/blackownedshop/images/business/person/1.png&quot;,&quot;quality&quot;:4,&quot;comment&quot;:&quot;Great work at a fair price. Parking fills up on Saturdays, so come early.&quot;,&quot;days_ago&quot;:2,&quot;time_created&quot;:&quot;2026-12-13T03:20:31.733593Z&quot;},{&quot;id&quot;:41,&quot;name&quot;:&quot;Wes K.&quot;,&quot;image_url&quot;:&quot;/projects/blackownedshop/images/business/person/3.png&quot;,&quot;quality&quot;:5,&quot;comment&quot;:&quot;Second visit and just as good as the first. Told my whole family about it.&quot;,&quot;days_ago&quot;:6,&quot;time_created&quot;:&quot;2026-12-09T03:20:31.733601Z&quot;},{&quot;id&quot;:42,&quot;name&quot;:&quot;Kendra M.&quot;,&quot;image_url&quot;:&quot;/projects/blackownedshop/images/business/person/2.png&quot;,&quot;quality&quot;:4,&quot;comment&quot;:&quot;Good experience overall. The wait was a bit long but worth it.&quot;,&quot;days_ago&quot;:15,&quot;time_created&quot;:&quot;2026-11-30T03:20:31.733609Z&quot;},{&quot;id&quot;:43,&quot;name&quot;:&quot;Isaiah T.&quot;,&quot;image_url&quot;:&quot;/projects/blackownedshop/images/business/person/1.png&quot;,&quot;quality&quot;:3,&quot;comment&quot;:&quot;Solid service and easy to find. Would like longer hours on Sunday.&quot;,&quot;days_ago&quot;:33,&quot;time_created&quot;:&quot;2026-11-12T03:20:31.733616Z&quot;}],&quot;reviews_count&quot;:4,&quot;reviews_total_rating&quot;:16},{&quot;id&quot;:5,&quot;category_id&quot;:4,&quot;name&quot;:&quot;Ironside Fitness Club&quot;,&quot;slug&quot;:&quot;ironside-fitness-club&quot;,&quot;logo&quot;:&quot;/projects/blackownedshop/images/logos/ironside-fitness-club.svg&quot;,&quot;address&quot;:&quot;31 Demo Blvd, Columbus, OH 43212&quot;,&quot;telephone_number&quot;:&quot;(614) 555-0105&quot;,&quot;website_url&quot;:&quot;www.ironside-fitness-club.example&quot;,&quot;latitude&quot;:39.9873,&quot;longitude&quot;:-83.0331,&quot;html_content&quot;:&quot;A no-mirrors gym with coaches on the floor all day.\n\nFirst week is free. Bring shoes and a water bottle, we have the rest.&quot;,&quot;html_business_story&quot;:&quot;&quot;,&quot;allow_comment&quot;:1,&quot;is_trending&quot;:1,&quot;amenities&quot;:[{&quot;id&quot;:1,&quot;name&quot;:&quot;Free Parking&quot;,&quot;icon&quot;:&quot;fas fa-car&quot;},{&quot;id&quot;:2,&quot;name&quot;:&quot;Free Wifi&quot;,&quot;icon&quot;:&quot;fas fa-wifi&quot;},{&quot;id&quot;:3,&quot;name&quot;:&quot;Wheelchair Accessible&quot;,&quot;icon&quot;:&quot;fas fa-wheelchair&quot;}],&quot;gallery&quot;:[{&quot;id&quot;:500,&quot;image_url&quot;:&quot;/projects/blackownedshop/images/boxes/32175-2x.webp&quot;},{&quot;id&quot;:501,&quot;image_url&quot;:&quot;/projects/blackownedshop/images/gallery/7.webp&quot;}],&quot;videos&quot;:[],&quot;team_members&quot;:[{&quot;id&quot;:1,&quot;name&quot;:&quot;Terrence Cole&quot;,&quot;position&quot;:&quot;Owner and Head Coach&quot;,&quot;image_url&quot;:&quot;/projects/blackownedshop/images/team/1.webp&quot;}],&quot;business_hours&quot;:[{&quot;day&quot;:&quot;Monday&quot;,&quot;time_range&quot;:&quot;6:00 am - 8:00 pm&quot;},{&quot;day&quot;:&quot;Tuesday&quot;,&quot;time_range&quot;:&quot;6:00 am - 8:00 pm&quot;},{&quot;day&quot;:&quot;Wednesday&quot;,&quot;time_range&quot;:&quot;6:00 am - 8:00 pm&quot;},{&quot;day&quot;:&quot;Thursday&quot;,&quot;time_range&quot;:&quot;6:00 am - 8:00 pm&quot;},{&quot;day&quot;:&quot;Friday&quot;,&quot;time_range&quot;:&quot;6:00 am - 8:00 pm&quot;},{&quot;day&quot;:&quot;Saturday&quot;,&quot;time_range&quot;:&quot;7:00 am - 5:00 pm&quot;},{&quot;day&quot;:&quot;Sunday&quot;,&quot;time_range&quot;:&quot;8:00 am - 2:00 pm&quot;}],&quot;reviews&quot;:[{&quot;id&quot;:50,&quot;name&quot;:&quot;Wes K.&quot;,&quot;image_url&quot;:&quot;/projects/blackownedshop/images/business/person/3.png&quot;,&quot;quality&quot;:4,&quot;comment&quot;:&quot;Good experience overall. The wait was a bit long but worth it.&quot;,&quot;days_ago&quot;:2,&quot;time_created&quot;:&quot;2026-12-13T03:20:31.733624Z&quot;},{&quot;id&quot;:51,&quot;name&quot;:&quot;Kendra M.&quot;,&quot;image_url&quot;:&quot;/projects/blackownedshop/images/business/person/2.png&quot;,&quot;quality&quot;:3,&quot;comment&quot;:&quot;Solid service and easy to find. Would like longer hours on Sunday.&quot;,&quot;days_ago&quot;:6,&quot;time_created&quot;:&quot;2026-12-09T03:20:31.733632Z&quot;},{&quot;id&quot;:52,&quot;name&quot;:&quot;Isaiah T.&quot;,&quot;image_url&quot;:&quot;/projects/blackownedshop/images/business/person/1.png&quot;,&quot;quality&quot;:5,&quot;comment&quot;:&quot;Exactly what our neighborhood needed. The owners came out to say hello and we ended up staying an hour.&quot;,&quot;days_ago&quot;:15,&quot;time_created&quot;:&quot;2026-11-30T03:20:31.733639Z&quot;},{&quot;id&quot;:53,&quot;name&quot;:&quot;Jordan P.&quot;,&quot;image_url&quot;:&quot;/projects/blackownedshop/images/business/person/3.png&quot;,&quot;quality&quot;:5,&quot;comment&quot;:&quot;Friendly from the first phone call. I will be back next month.&quot;,&quot;days_ago&quot;:33,&quot;time_created&quot;:&quot;2026-11-12T03:20:31.733647Z&quot;},{&quot;id&quot;:54,&quot;name&quot;:&quot;Alicia R.&quot;,&quot;image_url&quot;:&quot;/projects/blackownedshop/images/business/person/2.png&quot;,&quot;quality&quot;:4,&quot;comment&quot;:&quot;Great work at a fair price. Parking fills up on Saturdays, so come early.&quot;,&quot;days_ago&quot;:64,&quot;time_created&quot;:&quot;2026-10-12T03:20:31.733654Z&quot;}],&quot;reviews_count&quot;:5,&quot;reviews_total_rating&quot;:21},{&quot;id&quot;:6,&quot;category_id&quot;:6,&quot;name&quot;:&quot;Eastside Auto Care&quot;,&quot;slug&quot;:&quot;eastside-auto-care&quot;,&quot;logo&quot;:&quot;/projects/blackownedshop/images/logos/eastside-auto-care.svg&quot;,&quot;address&quot;:&quot;909 Mockingbird Ln, Columbus, OH 43227&quot;,&quot;telephone_number&quot;:&quot;(614) 555-0106&quot;,&quot;website_url&quot;:&quot;www.eastside-auto-care.example&quot;,&quot;latitude&quot;:39.9497,&quot;longitude&quot;:-82.8889,&quot;html_content&quot;:&quot;Honest repairs with photos of every part we replace.\n\nOil changes take thirty minutes. For bigger jobs you get a written price before we pick up a wrench.&quot;,&quot;html_business_story&quot;:&quot;&quot;,&quot;allow_comment&quot;:1,&quot;is_trending&quot;:1,&quot;amenities&quot;:[{&quot;id&quot;:1,&quot;name&quot;:&quot;Free Wifi&quot;,&quot;icon&quot;:&quot;fas fa-wifi&quot;},{&quot;id&quot;:2,&quot;name&quot;:&quot;Accepts Credit Cards&quot;,&quot;icon&quot;:&quot;far fa-credit-card&quot;},{&quot;id&quot;:3,&quot;name&quot;:&quot;By Appointment&quot;,&quot;icon&quot;:&quot;far fa-calendar-check&quot;}],&quot;gallery&quot;:[{&quot;id&quot;:600,&quot;image_url&quot;:&quot;/projects/blackownedshop/images/boxes/395161-PCH2OT-316-2x.webp&quot;},{&quot;id&quot;:601,&quot;image_url&quot;:&quot;/projects/blackownedshop/images/boxes/component-4.webp&quot;}],&quot;videos&quot;:[],&quot;team_members&quot;:[],&quot;business_hours&quot;:[{&quot;day&quot;:&quot;Monday&quot;,&quot;time_range&quot;:&quot;8:00 am - 5:00 pm&quot;},{&quot;day&quot;:&quot;Tuesday&quot;,&quot;time_range&quot;:&quot;8:00 am - 5:00 pm&quot;},{&quot;day&quot;:&quot;Wednesday&quot;,&quot;time_range&quot;:&quot;8:00 am - 5:00 pm&quot;},{&quot;day&quot;:&quot;Thursday&quot;,&quot;time_range&quot;:&quot;8:00 am - 5:00 pm&quot;},{&quot;day&quot;:&quot;Friday&quot;,&quot;time_range&quot;:&quot;8:00 am - 5:00 pm&quot;},{&quot;day&quot;:&quot;Saturday&quot;,&quot;time_range&quot;:&quot;Closed&quot;},{&quot;day&quot;:&quot;Sunday&quot;,&quot;time_range&quot;:&quot;Closed&quot;}],&quot;reviews&quot;:[{&quot;id&quot;:60,&quot;name&quot;:&quot;Kendra M.&quot;,&quot;image_url&quot;:&quot;/projects/blackownedshop/images/business/person/2.png&quot;,&quot;quality&quot;:5,&quot;comment&quot;:&quot;Exactly what our neighborhood needed. The owners came out to say hello and we ended up staying an hour.&quot;,&quot;days_ago&quot;:2,&quot;time_created&quot;:&quot;2026-12-13T03:20:31.733662Z&quot;},{&quot;id&quot;:61,&quot;name&quot;:&quot;Isaiah T.&quot;,&quot;image_url&quot;:&quot;/projects/blackownedshop/images/business/person/1.png&quot;,&quot;quality&quot;:5,&quot;comment&quot;:&quot;Friendly from the first phone call. I will be back next month.&quot;,&quot;days_ago&quot;:6,&quot;time_created&quot;:&quot;2026-12-09T03:20:31.733670Z&quot;},{&quot;id&quot;:62,&quot;name&quot;:&quot;Jordan P.&quot;,&quot;image_url&quot;:&quot;/projects/blackownedshop/images/business/person/3.png&quot;,&quot;quality&quot;:5,&quot;comment&quot;:&quot;Second visit and just as good as the first. Told my whole family about it.&quot;,&quot;days_ago&quot;:15,&quot;time_created&quot;:&quot;2026-11-30T03:20:31.733677Z&quot;}],&quot;reviews_count&quot;:3,&quot;reviews_total_rating&quot;:15},{&quot;id&quot;:7,&quot;category_id&quot;:7,&quot;name&quot;:&quot;Helping Hands Movers&quot;,&quot;slug&quot;:&quot;helping-hands-movers&quot;,&quot;logo&quot;:&quot;/projects/blackownedshop/images/logos/helping-hands-movers.svg&quot;,&quot;address&quot;:&quot;264 Template Dr, Columbus, OH 43219&quot;,&quot;telephone_number&quot;:&quot;(614) 555-0107&quot;,&quot;website_url&quot;:&quot;www.helping-hands-movers.example&quot;,&quot;latitude&quot;:40.0034,&quot;longitude&quot;:-82.9311,&quot;html_content&quot;:&quot;Two movers, one truck, one price.\n\nWe pack, carry, and set the sofa where you want it, then move it again when you change your mind.&quot;,&quot;html_business_story&quot;:&quot;&quot;,&quot;allow_comment&quot;:1,&quot;is_trending&quot;:1,&quot;amenities&quot;:[{&quot;id&quot;:1,&quot;name&quot;:&quot;Accepts Credit Cards&quot;,&quot;icon&quot;:&quot;far fa-credit-card&quot;}],&quot;gallery&quot;:[{&quot;id&quot;:700,&quot;image_url&quot;:&quot;/projects/blackownedshop/images/boxes/48891-2x.webp&quot;},{&quot;id&quot;:701,&quot;image_url&quot;:&quot;/projects/blackownedshop/images/gallery/7.webp&quot;}],&quot;videos&quot;:[],&quot;team_members&quot;:[{&quot;id&quot;:1,&quot;name&quot;:&quot;Calvin Reed&quot;,&quot;position&quot;:&quot;Owner&quot;,&quot;image_url&quot;:&quot;/projects/blackownedshop/images/team/1.webp&quot;}],&quot;business_hours&quot;:[{&quot;day&quot;:&quot;Monday&quot;,&quot;time_range&quot;:&quot;9:00 am - 7:00 pm&quot;},{&quot;day&quot;:&quot;Tuesday&quot;,&quot;time_range&quot;:&quot;9:00 am - 7:00 pm&quot;},{&quot;day&quot;:&quot;Wednesday&quot;,&quot;time_range&quot;:&quot;9:00 am - 7:00 pm&quot;},{&quot;day&quot;:&quot;Thursday&quot;,&quot;time_range&quot;:&quot;9:00 am - 7:00 pm&quot;},{&quot;day&quot;:&quot;Friday&quot;,&quot;time_range&quot;:&quot;9:00 am - 7:00 pm&quot;},{&quot;day&quot;:&quot;Saturday&quot;,&quot;time_range&quot;:&quot;10:00 am - 6:00 pm&quot;},{&quot;day&quot;:&quot;Sunday&quot;,&quot;time_range&quot;:&quot;Closed&quot;}],&quot;reviews&quot;:[{&quot;id&quot;:70,&quot;name&quot;:&quot;Isaiah T.&quot;,&quot;image_url&quot;:&quot;/projects/blackownedshop/images/business/person/1.png&quot;,&quot;quality&quot;:4,&quot;comment&quot;:&quot;Great work at a fair price. Parking fills up on Saturdays, so come early.&quot;,&quot;days_ago&quot;:2,&quot;time_created&quot;:&quot;2026-12-13T03:20:31.733685Z&quot;},{&quot;id&quot;:71,&quot;name&quot;:&quot;Jordan P.&quot;,&quot;image_url&quot;:&quot;/projects/blackownedshop/images/business/person/3.png&quot;,&quot;quality&quot;:5,&quot;comment&quot;:&quot;Second visit and just as good as the first. Told my whole family about it.&quot;,&quot;days_ago&quot;:6,&quot;time_created&quot;:&quot;2026-12-09T03:20:31.733692Z&quot;},{&quot;id&quot;:72,&quot;name&quot;:&quot;Alicia R.&quot;,&quot;image_url&quot;:&quot;/projects/blackownedshop/images/business/person/2.png&quot;,&quot;quality&quot;:4,&quot;comment&quot;:&quot;Good experience overall. The wait was a bit long but worth it.&quot;,&quot;days_ago&quot;:15,&quot;time_created&quot;:&quot;2026-11-30T03:20:31.733700Z&quot;},{&quot;id&quot;:73,&quot;name&quot;:&quot;Devon S.&quot;,&quot;image_url&quot;:&quot;/projects/blackownedshop/images/business/person/1.png&quot;,&quot;quality&quot;:3,&quot;comment&quot;:&quot;Solid service and easy to find. Would like longer hours on Sunday.&quot;,&quot;days_ago&quot;:33,&quot;time_created&quot;:&quot;2026-11-12T03:20:31.733707Z&quot;}],&quot;reviews_count&quot;:4,&quot;reviews_total_rating&quot;:16},{&quot;id&quot;:8,&quot;category_id&quot;:8,&quot;name&quot;:&quot;Riverside Family Clinic&quot;,&quot;slug&quot;:&quot;riverside-family-clinic&quot;,&quot;logo&quot;:&quot;/projects/blackownedshop/images/logos/riverside-family-clinic.svg&quot;,&quot;address&quot;:&quot;12 Riverside Sample Dr, Columbus, OH 43221&quot;,&quot;telephone_number&quot;:&quot;(614) 555-0108&quot;,&quot;website_url&quot;:&quot;www.riverside-family-clinic.example&quot;,&quot;latitude&quot;:40.0142,&quot;longitude&quot;:-83.0512,&quot;html_content&quot;:&quot;Family doctors who remember your name.\n\nSame-day visits for children, evening hours on request, and one number to call for everything.&quot;,&quot;html_business_story&quot;:&quot;&quot;,&quot;allow_comment&quot;:1,&quot;is_trending&quot;:1,&quot;amenities&quot;:[{&quot;id&quot;:1,&quot;name&quot;:&quot;Wheelchair Accessible&quot;,&quot;icon&quot;:&quot;fas fa-wheelchair&quot;},{&quot;id&quot;:2,&quot;name&quot;:&quot;Free Parking&quot;,&quot;icon&quot;:&quot;fas fa-car&quot;},{&quot;id&quot;:3,&quot;name&quot;:&quot;By Appointment&quot;,&quot;icon&quot;:&quot;far fa-calendar-check&quot;}],&quot;gallery&quot;:[{&quot;id&quot;:800,&quot;image_url&quot;:&quot;/projects/blackownedshop/images/hero/15563.webp&quot;},{&quot;id&quot;:801,&quot;image_url&quot;:&quot;/projects/blackownedshop/images/boxes/7575-2x.webp&quot;}],&quot;videos&quot;:[],&quot;team_members&quot;:[],&quot;business_hours&quot;:[{&quot;day&quot;:&quot;Monday&quot;,&quot;time_range&quot;:&quot;8:00 am - 5:00 pm&quot;},{&quot;day&quot;:&quot;Tuesday&quot;,&quot;time_range&quot;:&quot;8:00 am - 5:00 pm&quot;},{&quot;day&quot;:&quot;Wednesday&quot;,&quot;time_range&quot;:&quot;8:00 am - 5:00 pm&quot;},{&quot;day&quot;:&quot;Thursday&quot;,&quot;time_range&quot;:&quot;8:00 am - 5:00 pm&quot;},{&quot;day&quot;:&quot;Friday&quot;,&quot;time_range&quot;:&quot;8:00 am - 5:00 pm&quot;},{&quot;day&quot;:&quot;Saturday&quot;,&quot;time_range&quot;:&quot;Closed&quot;},{&quot;day&quot;:&quot;Sunday&quot;,&quot;time_range&quot;:&quot;Closed&quot;}],&quot;reviews&quot;:[{&quot;id&quot;:80,&quot;name&quot;:&quot;Jordan P.&quot;,&quot;image_url&quot;:&quot;/projects/blackownedshop/images/business/person/3.png&quot;,&quot;quality&quot;:4,&quot;comment&quot;:&quot;Good experience overall. The wait was a bit long but worth it.&quot;,&quot;days_ago&quot;:2,&quot;time_created&quot;:&quot;2026-12-13T03:20:31.733716Z&quot;},{&quot;id&quot;:81,&quot;name&quot;:&quot;Alicia R.&quot;,&quot;image_url&quot;:&quot;/projects/blackownedshop/images/business/person/2.png&quot;,&quot;quality&quot;:3,&quot;comment&quot;:&quot;Solid service and easy to find. Would like longer hours on Sunday.&quot;,&quot;days_ago&quot;:6,&quot;time_created&quot;:&quot;2026-12-09T03:20:31.733723Z&quot;},{&quot;id&quot;:82,&quot;name&quot;:&quot;Devon S.&quot;,&quot;image_url&quot;:&quot;/projects/blackownedshop/images/business/person/1.png&quot;,&quot;quality&quot;:5,&quot;comment&quot;:&quot;Exactly what our neighborhood needed. The owners came out to say hello and we ended up staying an hour.&quot;,&quot;days_ago&quot;:15,&quot;time_created&quot;:&quot;2026-11-30T03:20:31.733731Z&quot;},{&quot;id&quot;:83,&quot;name&quot;:&quot;Wes K.&quot;,&quot;image_url&quot;:&quot;/projects/blackownedshop/images/business/person/3.png&quot;,&quot;quality&quot;:5,&quot;comment&quot;:&quot;Friendly from the first phone call. I will be back next month.&quot;,&quot;days_ago&quot;:33,&quot;time_created&quot;:&quot;2026-11-12T03:20:31.733738Z&quot;},{&quot;id&quot;:84,&quot;name&quot;:&quot;Kendra M.&quot;,&quot;image_url&quot;:&quot;/projects/blackownedshop/images/business/person/2.png&quot;,&quot;quality&quot;:4,&quot;comment&quot;:&quot;Great work at a fair price. Parking fills up on Saturdays, so come early.&quot;,&quot;days_ago&quot;:64,&quot;time_created&quot;:&quot;2026-10-12T03:20:31.733746Z&quot;}],&quot;reviews_count&quot;:5,&quot;reviews_total_rating&quot;:21}]'>
+
+</div>        </div>
+        <div class="mt-0 mt-lg-4">
+            <a href="/projects/blackownedshop/search.html"><button type="submit" class="btn btn-dark-gen">View All</button></a>
+        </div>
+    </div>
+</div>
+<div class="frontpage-section-three">
+    <div class="content-container h-100 banner">
+        <div class="d-flex h-100 w-100 pb-3 pb-md-0">
+            <div class="d-flex align-self-end align-self-md-center w-100 mb-3 mb-md-0">
+                <div class="d-flex flex-column section-three-container">
+                    <div>
+                        <h3>Get Business Exposure</h3>
+                    </div>
+                    <div class="mt-2">
+                        <p>
+                            List your Black owned business or service online so anyone can find you. If your business grows the Black community grows. Easy. Simple. Realistic. Just have a look!
+                        </p>
+                    </div>
+                    <div class="mt-2">
+                        <a class="btn btn-dark-gen" href="/projects/blackownedshop/portal.html#/register">Add Your Business</a>
+                        
+                        
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+<div class="frontpage-section-four">
+    <div class="text-center">
+        <div>
+            <h2 class="section-title px-3 px-lg-0">Learn More About Community Resources</h2>
+        </div>
+        <div>
+            <p class="section-subtitle">Find out the most popular listing based on reviews and ratings</p>
+        </div>
+        <div class="category-container">
+            <div class="row">
+                <div class="col-12 col-md-6 col-lg-3">
+                    <a href="/projects/blackownedshop/resource.html">
+                        <div class="cat-item">
+                            <div class="d-flex justify-content-center h-100">
+                                <div class="my-auto">
+                                    <img src="/projects/blackownedshop/images/icons/group.svg" alt="" class="icon">
+                                    <h4 class="mt-4">Local Community</h4>
+                                </div>
+                            </div>
+                        </div>
+                    </a>
+                </div>
+                <div class="col-12 col-md-6 col-lg-3">
+                    <a href="/projects/blackownedshop/resource.html">
+                        <div class="cat-item">
+                            <div class="d-flex justify-content-center h-100">
+                                <div class="my-auto">
+                                    <img src="/projects/blackownedshop/images/icons/bank.svg" alt="" class="icon">
+                                    <h4 class="mt-4">Banking Institutions</h4>
+                                </div>
+                            </div>
+                        </div>
+                    </a>
+                </div>
+                <div class="col-12 col-md-6 col-lg-3">
+                    <a href="/projects/blackownedshop/resource.html">
+                        <div class="cat-item">
+                            <div class="d-flex justify-content-center h-100">
+                                <div class="my-auto">
+                                    <img src="/projects/blackownedshop/images/icons/money-grow-grown-protect-hand.svg" alt="" class="icon">
+                                    <h4 class="mt-4">Investment Programs</h4>
+                                </div>
+                            </div>
+                        </div>
+                    </a>
+                </div>
+                <div class="col-12 col-md-6 col-lg-3">
+                    <a href="/projects/blackownedshop/resource.html">
+                        <div class="cat-item">
+                            <div class="d-flex justify-content-center h-100">
+                                <div class="my-auto">
+                                    <img src="/projects/blackownedshop/images/icons/city-hall.svg" alt="" class="icon">
+                                    <h4 class="mt-4">Government</h4>
+                                </div>
+                            </div>
+                        </div>
+                    </a>
+                </div>
+                <div class="col-12 col-md-6 col-lg-3">
+                    <a href="/projects/blackownedshop/resource.html">
+                        <div class="cat-item">
+                            <div class="d-flex justify-content-center h-100">
+                                <div class="my-auto">
+                                    <img src="/projects/blackownedshop/images/icons/factory.svg" alt="" class="icon">
+                                    <h4 class="mt-4">Private Sector</h4>
+                                </div>
+                            </div>
+                        </div>
+                    </a>
+                </div>
+                <div class="col-12 col-md-6 col-lg-3">
+                    <a href="/projects/blackownedshop/resource.html">
+                        <div class="cat-item">
+                            <div class="d-flex justify-content-center h-100">
+                                <div class="my-auto">
+                                    <img src="/projects/blackownedshop/images/icons/network.svg" alt="" class="icon">
+                                    <h4 class="mt-4">Organizations</h4>
+                                </div>
+                            </div>
+                        </div>
+                    </a>
+                </div>
+                <div class="col-12 col-md-6 col-lg-3">
+                    <a href="/projects/blackownedshop/resource.html">
+                        <div class="cat-item">
+                            <div class="d-flex justify-content-center h-100">
+                                <div class="my-auto">
+                                    <img src="/projects/blackownedshop/images/icons/help.svg" alt="" class="icon">
+                                    <h4 class="mt-4">Volunteers Association</h4>
+                                </div>
+                            </div>
+                        </div>
+                    </a>
+                </div>
+                <div class="col-12 col-md-6 col-lg-3">
+                    <a href="/projects/blackownedshop/resource.html">
+                        <div class="cat-item">
+                            <div class="d-flex justify-content-center h-100">
+                                <div class="my-auto">
+                                    <img src="/projects/blackownedshop/images/icons/mentor.svg" alt="" class="icon">
+                                    <h4 class="mt-4">Mentorship Associations</h4>
+                                </div>
+                            </div>
+                        </div>
+                    </a>
+                </div>
+            </div>
+        </div>
+        <a href="/projects/blackownedshop/resource.html"><button type="submit" class="btn btn-dark-gen mt-1 -lg-4">Learn More</button></a>
+        <div id="receipt"></div>
+    </div>
+</div>
+<div class="frontpage-section-five" >
+    <div class="frontpage-section-five-wrapper">
+        <div class="d-flex justify-content-center flex-column">
+            <div class="text-center">
+                <h3>Upload Your Impact<br /> Shop Black</h3>
+            </div>
+            <div class="text-center">
+                <h4 class="mt-40px">Help Us Reach Our Goal</h4>
+            </div>
+            <div class="align-self-center goal-container mt-4">
+                <div class="d-flex justify-content-between flex-column flex-md-row">
+                    <div class="goal-div">
+                        <h2 class="my-0 text-center">
+                            $312,480
+                        </h2>
+                        <p class="text-center my-0 mt-1">
+                            Collected so far
+                        </p>
+                    </div>
+                    <div class="goal-divider d-none d-md-block">
+                    </div>
+                    <div class="mt-4 mt-md-0 goal-div">
+                        <h2 class="my-0 text-center">
+                            $1,000,000
+                        </h2>
+                        <p class="text-center my-0 mt-1">
+                            Our Goal
+                        </p>
+                    </div>
+                </div>
+            </div>
+            <div class="progress w-75 align-self-center mt-4">
+                <div class="progress-bar" role="progressbar" aria-valuenow="31.248" aria-valuemin="0" aria-valuemax="100" style="width:31.248%">
+                    <span class="sr-only">70% Complete</span>
+                </div>
+            </div>
+                          <div class="text-center mt-4">
+                  <h5>These are from 1284 patrons who uploaded their receipt!</h5>
+              </div>
+                    </div>
+    </div>
+</div>
+<div class="frontpage-section-six">
+    <div class="frontpage-section-six-wrapper" id="receipt_container">
+
+    </div>
+</div>
+<div class="sub-footer">
+    <div class="display-center">
+        <div class="text-center px-3 px-md-0">
+            <h2 class="sec-5-title">BlkOwnedShops is the place where you can find Black owned services & businesses</h2>
+        </div>
+        <div class="text-center mt-3">
+            <p class="sec-5-subtitle">We want to help Black owned businesses to make their business easily identified and searchable so that people can discover their personal business/service offerings - all in one place.</p>
+        </div>
+        <div class="text-center mt-4">
+          <a href="/projects/blackownedshop/portal.html#/register">
+            <button type="submit" class="btn btn-dark-gen">Create Your Account</button>
+          </a>
+        </div>
+    </div>
+</div>
+        </main>
+        <footer>
+    <div class="footer-content-wrapper">
+        <div class="row">
+            <div class="col-12 col-lg-6 col-xl-3">
+                <div class="footer-logo mb-4">
+                    <img src="/projects/blackownedshop/images/blkownedshops-logo-white.svg" height="100%" width="100%" />
+                </div>
+                <p class="footer-desc">
+                    Our purpose is to help people find great local businesses like dentists, hair stylists and mechanics. Go Explore!
+                </p>
+                <div class="mt-5">
+                    <p class="my-0 pb-3">Follow us on social media</p>
+                    <a href="#">
+                      <img class="mr-1" src="/projects/blackownedshop/images/icons/facebook.svg" height="28px" width="28px" />
+                    </a>
+                    <a href="#">
+                      <img class="mr-1" src="/projects/blackownedshop/images/icons/instagram.svg" height="28px" width="28px" />
+                    </a>
+                    
+                </div>
+                <hr class="d-lg-none" style="border-top:1px solid #2D2D2D;" />
+            </div>
+            <div class="col-12 col-lg-3 offset-xl-3 col-xl-3">
+                <div>
+                    <h5 class="footer-nav-head">Resources</h5>
+                    <ul class="footer-nav-list my-0">
+                        <li><a class="" href="/projects/blackownedshop/search.html">Explore</a></li>
+                        <li><a class="" href="/projects/blackownedshop/learn.html">Learn</a></li>
+                        <li><a class="" href="/projects/blackownedshop/about.html">About Us</a></li>
+                        <li><a class="" href="/projects/blackownedshop/resource.html">Resources</a></li>
+                        <li><a class="" href="/projects/blackownedshop/contact-us.html">Contact Us</a></li>
+                    </ul>
+                </div>
+                <hr class="d-lg-none" style="border-top:1px solid #2D2D2D;" />
+            </div>
+            <div class="col-12 col-lg-3 col-xl-3">
+                <div>
+                    <h5 class="footer-nav-head">Useful Links</h5>
+                    <ul class="footer-nav-list my-0">
+                        <li ><a class="" href="/projects/blackownedshop/portal.html">Login</a></li>
+                        <li><a class="" href="/projects/blackownedshop/portal.html#/register">Sign Up</a></li>
+                        <li>
+                          <a class="" href="/projects/blackownedshop/portal.html#/register">Add Your Business</a>
+                          
+                          
+                          </li>
+                        <li ><a class="" href="javascript:void(0)" data-toggle="popover" data-placement="top" data-content="Coming Soon">Privacy Policy</a></li>
+                        <li ><a class="" href="javascript:void(0)" data-toggle="popover" data-placement="top" data-content="Coming Soon">Site Map</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+</footer>
+<div class="footer-copyright py-3">
+    <div class="copyright-content">
+        Copyright BlkOwnedShops © 2020. All Rights Reserved
+    </div>
+</div>
+
+    </div>
+</body>
+
+</html>

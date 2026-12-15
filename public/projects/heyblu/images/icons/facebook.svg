@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="20" height="20" viewBox="0 0 20 20">
+  <defs>
+    <rect id="rect-1" width="20" height="20" x="0" y="0"/>
+    <mask id="mask-2" maskContentUnits="userSpaceOnUse" maskUnits="userSpaceOnUse">
+      <rect width="20" height="20" x="0" y="0" fill="black"/>
+      <use fill="white" xlink:href="#rect-1"/>
+    </mask>
+  </defs>
+  <g>
+    <use fill="none" xlink:href="#rect-1"/>
+    <g mask="url(#mask-2)">
+      <path fill="rgb(131,156,244)" fill-rule="evenodd" d="M7.54333333 20h4.12333334V10h2.76666666L14.8 6.55333333h-3.13333333V4.82666667c0-.89666667.08666666-1.38 1.37333333-1.38h1.72333333V0H12.02C8.71 0 7.54333333 1.66666667 7.54333333 4.48333333v2.07H5.48V10h2.06333333v10z"/>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,30 @@
+/* The original menus, slider and pop-up were driven by Elementor's scripts. */
+.elementor-nav-menu--main li { position: relative; }
+.elementor-nav-menu--main .sub-menu { display: none; position: absolute; left: 0; top: 100%; min-width: 13em; z-index: 9999; }
+.elementor-nav-menu--main li:hover > .sub-menu, .elementor-nav-menu--main li:focus-within > .sub-menu { display: block; }
+nav.elementor-nav-menu--dropdown .sub-menu { display: none; }
+nav.elementor-nav-menu--dropdown .sub-menu.open { display: block; }
+.demo-track { overflow: hidden; }
+.demo-track .swiper-wrapper { display: flex; transition: transform .35s ease; }
+.demo-track .swiper-slide { flex: 0 0 calc(100% / var(--per, 1)); width: auto; }
+#demo-popup { position: fixed; inset: 0; z-index: 99998; display: none; align-items: center; justify-content: center; padding: 20px; background: rgba(0, 0, 0, .8); }
+#demo-popup.open { display: flex; }
+#demo-popup .demo-box { position: relative; width: min(640px, 100%); max-height: 90vh; overflow: auto; background: #fff; border-radius: 12px; }
+#demo-popup .demo-box > button { position: absolute; right: 10px; top: 10px; z-index: 2; width: 36px; height: 36px; padding: 0; border: 0; background: none; color: #333; font-size: 26px; line-height: 1; cursor: pointer; }
+.demo-note { width: 100%; margin: 10px 5px 0; font-size: 14px; }
+#demo-badge { position: fixed; left: 16px; bottom: 16px; z-index: 9999; padding: 8px 14px; border-radius: 9999px; background: rgba(17, 17, 17, .9); color: #fff; font: 500 13px/1.2 system-ui, sans-serif; text-decoration: none; }
+
+/* Sections whose background photo was never archived get a brand color, so their text stays readable. */
+.elementor-91 .elementor-element.elementor-element-093cbc6, .elementor-700 .elementor-element.elementor-element-01dce30, .elementor-97 .elementor-element.elementor-element-dc1b5d1 { background: #00071f !important; }
+.elementor-939 .elementor-element.elementor-element-f04b3d4, .elementor-1288 .elementor-element.elementor-element-540ab32 { background: #fff3ee !important; }
+.elementor-8 .elementor-element.elementor-element-eb917de > .elementor-widget-wrap { background: #f3f5f7 !important; }
+/* The signature font is not archived; WindSong is the closest free one and runs wider. */
+.elementor-8 .elementor-element.elementor-element-747dc27 .elementor-heading-title { font-size: 44px !important; line-height: 1.6; white-space: nowrap; }
+.elementor-700 .elementor-element-2af8894 .elementor-heading-title, .elementor-700 .elementor-element-fc676b7 .elementor-heading-title { font-size: 34px !important; }
+.elementor-post__thumbnail__link:not(:has(img)), .elementor-widget-image:not(:has(img)) { display: none !important; }
+.elementor-91 .elementor-element.elementor-element-b7308fb > .elementor-widget-wrap { background: #00071f !important; }
+.elementor-location-footer { position: relative; background: #fffaf8; }
+.elementor-nav-menu--toggle .elementor-menu-toggle.elementor-active + .elementor-nav-menu__container { max-height: 80vh !important; transform: none !important; animation: none !important; overflow: auto; }
+@media (max-width: 767px) { .elementor-8 .elementor-element.elementor-element-02e5483 { background-position: -62px 100% !important; } }
+/* This section only held a background photo on phones. */
+@media (max-width: 767px) { .elementor-91 .elementor-element.elementor-element-c0fefc4 { display: none; } }

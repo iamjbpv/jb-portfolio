@@ -1,0 +1,907 @@
+<!doctype html>
+<html class="h-100" lang="en">
+
+    <head>
+    <meta charset="UTF-8">
+    <title>HERmones (UI demo)</title>
+    
+    
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" id="viewport-mobile">
+    <meta http-equiv="x-ua-compatible" content="ie=edge">
+    <link rel="shortcut icon" href="images/favicon.png">
+    <meta name="description" content="The women&#039;s health app for hormone tracking, expert consultations with Hormone Specialists and Lifestyle Coaches that support perimenopause, menopause, and beyond.">
+    <meta name="keywords" content="mental wellness,mental solution,health platform,mindnation llc">
+        
+    
+    <link href="css/frontend.css" rel="stylesheet">
+    <link href="css/frontend-home.css" rel="stylesheet">
+    <link href="css/frontend-custom-2.css" rel="stylesheet">
+    <link href="css/frontend-custom-3.css" rel="stylesheet">
+
+    <link href="https://fonts.googleapis.com/css2?family=Bakbak+One&family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+
+    
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/1.11.3/jquery.min.js"></script>
+    
+    
+    <script src="js/bootstrap.min.js"></script>
+    
+    
+    
+    
+    
+    
+
+    
+    
+<meta name="robots" content="noindex, nofollow">
+</head>
+
+    <body class="wtf hm-new-page no-padding-bottom h-100">
+      
+                <div class="collapse multi-collapse bg-light " id="loginCollapse">
+          
+        </div>
+        <div class="collapse multi-collapse show " id="mainCollapse">
+
+            <style>
+    nav.navbar .navbar-brand {
+        width: 110px;
+    }
+
+    .btn-pastel-blue {
+        background-color: #98d5d7 !important;
+        color: #444 !important;
+    }
+
+    .btn-pastel-blue:hover {
+        background-color: #9ddadc !important;
+        color: #444 !important;
+    }
+
+    .btn-h-purple {
+        background-color: #5b4c8b !important;
+        color: #fff !important;
+    }
+
+    .btn-h-purple:hover {
+        background-color: #5e4f8e !important;
+        color: #fff !important;
+    }
+
+    .bg-h-purple {
+        background-color: #5b4c8b !important;
+    }
+
+    .text-h-purple {
+        color: #5b4c8b !important;
+    }
+
+    .section-app-intro {
+        background-color: #f2feff !important;
+        color: #444 !important;
+    }
+
+    .bg-h-orange {
+        background-color: #fc804f !important;
+    }
+
+    .bg-h-light-orange {
+        background-color: #fff8f8 !important;
+    }
+
+    .btn-h-orange {
+        background-color: #fc804f !important;
+        color: #fff !important;
+    }
+
+    .btn-h-orange:hover {
+        background-color: #ff8353 !important;
+        color: #fff !important;
+    }
+
+    .text-h-orange {
+        color: #fc804f !important;
+    }
+
+    .btn-rounded {
+        border-radius: 50px !important;
+    }
+
+    .text-h-dark {
+        color: #444 !important;
+    }
+
+    .text-serif {
+        font-family: "Libre Baskerville", serif !important;
+    }
+
+    .text-bold {
+        font-weight: 700 !important;
+    }
+
+    .show-on-mobile {
+        display: none;
+    }
+
+    .hide-on-mobile {
+        display: block;
+    }
+
+    .text-transform-none {
+        text-transform: none;
+    }
+
+    .bg-cloud {
+        display: block;
+        z-index: 1;
+    }
+
+    .footer-illus {
+        height: 300px;
+    }
+
+    .header-mobile-bg {
+        display: none;
+    }
+
+    .benefits-img {
+        width: 100px;
+    }
+
+    .privacy-table td {
+        word-wrap: break-word;
+    }
+
+    @media (max-width: 767.98px) {
+        .show-on-mobile {
+            display: block;
+        }
+
+        .hide-on-mobile {
+            display: none;
+        }
+
+        .footer-illus {
+            height: 200px;
+        }
+
+        .bg-cloud {
+            display: none;
+        }
+
+        .benefits-img {
+            width: 80px;
+        }
+    }
+
+    @media (max-width: 991.98px) {
+        .header-mobile-bg {
+            display: block;
+        }
+    }
+</style>
+<style>
+    .journey-img {
+        height: 400px;
+        margin-right: -100px
+    }
+
+    @media (max-width: 767.98px) {
+        .journey-img {
+            height: auto;
+            width: 100%;
+            margin-right: 0
+        }
+    }
+
+
+    #home-app-pop .modal-body {
+        padding: 0;
+        background: #B3BCC9;
+        border-top-left-radius: 25px;
+        border-top-right-radius: 25px;
+        /* background: transparent !important; */
+    }
+
+    #home-app-pop .modal-dialog {
+        max-width: 600px;
+    }
+
+    #home-app-pop a {
+        background: #564787;
+        font-family: "Scandia";
+        font-weight: 700;
+        font-size: 24px;
+        color: white;
+    }
+
+    #home-app-pop h1 {
+        font-family: "Gibson";
+        font-weight: 700;
+        font-size: 32px;
+        color: #0D1937;
+        text-align: center;
+    }
+
+    #home-app-pop .modal-footer {
+        padding: 0;
+        border-bottom-left-radius: 20px;
+        border-bottom-right-radius: 20px;
+    }
+
+    #home-app-pop .modal-footer a {
+        width: 48%;
+        text-transform: normal;
+    }
+
+    .modal-content {
+        background: transparent;
+    }
+
+    .modal-backdrop {
+        /* background: transparent; */
+        background: black;
+        opacity: 0.1 !important;
+    }
+
+    @media (max-width: 767.98px) {
+        .journey-img {
+            height: auto;
+            width: 100%;
+        }
+
+
+        #home-app-pop .modal-footer a {
+            width: 100%;
+            text-transform: normal;
+            font-size: 21px;
+        }
+    }
+</style>
+<header>
+    
+    <div class="container container-xl-2 mt-5 position-relative">
+        <nav class="navbar navbar-light position-relative">
+            
+            <div class="d-flex w-100 justify-content-between align-items-center px-0 px-lg-4">
+                
+                <button class="navbar-toggler d-lg-none" type="button" onClick="jQuery('.her-collapse').toggle()">
+
+                    <div class="d-flex align-items-center" style="gap:10px">
+                        <div>
+                            <svg width="22" height="20" viewBox="0 0 25 23" fill="none"
+                                xmlns="http://www.w3.org/2000/svg">
+                                <path d="M0 1.5H25M0 11.5H25M0 21.5H25" stroke="#0D1937" stroke-width="3" />
+                            </svg>
+                        </div>
+                        <div class="mt-1 menu-title">
+                            MENU
+                        </div>
+
+                    </div>
+
+                </button>
+                <ul class="navbar-main d-none d-lg-flex">
+                    <li class="nav-item active"><a href="wtf-is-inside-hermones.html">WTF IS INSIDE HERMONES?</a></li>
+                    <li class="nav-item "><a href="so-is-this-normal.html">SO... IS THIS NORMAL?</a></li>
+                    <li class="nav-item "><a href="why-its-not-just-you.html">WHY IT’S NOT JUST YOU</a></li>
+                    <li class="nav-item "><a href="herd.html">HERd</a></li>
+                    <li class="nav-item "><a href="founder.html">FOUNDER</a></li>
+                </ul>
+
+                
+                <a class="navbar-brand py-0 m-0 ml-auto" href="index.html">
+                    <img height="80px" width="auto" src="images/hermones/hermones-new.png"
+                        class="logo" alt="Logo">
+                </a>
+            </div>
+
+            
+            <div class="collapse navbar-collapse her-collapse">
+                <ul class="navbar-nav px-4 py-3">
+                    <li class="nav-item active">
+                        <a class="nav-link" href="wtf-is-inside-hermones.html">WTF Is Inside
+                            HERmones?</a>
+                    </li>
+
+                    <li class="nav-item ">
+                        <a class="nav-link" href="so-is-this-normal.html">So... Is This Normal?</a>
+                    </li>
+
+                    <li class="nav-item ">
+                        <a class="nav-link" href="why-its-not-just-you.html">Why It’s Not Just You</a>
+                    </li>
+
+                    <li class="nav-item ">
+                        <a class="nav-link" href="herd.html">HERd</a>
+                    </li>
+                    </li>
+
+                    <li class="nav-item ">
+                        <a class="nav-link" href="founder.html">Founder</a>
+                    </li>
+                </ul>
+            </div>
+        </nav>
+    </div>
+
+
+
+</header>
+
+
+
+
+<script>
+    $(document).ready(function(e) {
+
+        $('.dropdown.custom-dropdown>a,.dropdown.custom-dropdown>button').on('click', function(event) {
+            $(this).parent().toggleClass('show');
+            $(this).parent().find('.dropdown-menu').toggleClass('show');
+        });
+
+        $('body').on('click', function(e) {
+            if (!$('.dropdown.custom-dropdown').is(e.target) &&
+                $('.dropdown.custom-dropdown').has(e.target).length === 0
+            ) {
+                $('.dropdown.custom-dropdown').removeClass('show');
+                $('.dropdown.custom-dropdown .dropdown-menu').removeClass('show');
+            }
+        });
+
+        $("#mobile-menu-toggler").click(function(event) {
+            $(this).parent().collapse('hide');
+        });
+
+        $('#mobile-menu-zone-toggler').click(function(event) {
+            $(this).parent().collapse('hide');
+        });
+
+        $('.openDLAPP').on('click', function() {
+            $('#home-app-pop').modal('show');
+        });
+        $('.btnCloseDLAPP').on('click', function() {
+            $('#home-app-pop').modal('hide');
+        });
+        $('.copy-link').on('click', async function() {
+            const currentURL = window.location.href;
+
+            try {
+                if (navigator.clipboard?.writeText) {
+                    await navigator.clipboard.writeText(currentURL);
+                    alert(`Copied: ${currentURL}`);
+                } else {
+                    const $temp = $('<input>');
+                    $('body').append($temp);
+                    $temp.val(currentURL).select();
+                    document.execCommand('copy');
+                    $temp.remove();
+                    alert(`Link Copied`);
+                }
+            } catch (err) {
+                console.error('Clipboard copy failed:', err);
+            }
+        });
+
+    });
+</script>
+
+            <main class="main">
+                <style>
+    .journey-img {
+        height: 400px;
+        margin-right: -100px
+    }
+
+    @media (max-width: 767.98px) {
+        .journey-img {
+            height: auto;
+            width: 100%;
+            margin-right: 0
+        }
+    }
+
+
+    #home-app-pop .modal-body {
+        padding: 0;
+        background: #B3BCC9;
+        border-top-left-radius: 25px;
+        border-top-right-radius: 25px;
+        /* background: transparent !important; */
+    }
+
+    #home-app-pop .modal-dialog {
+        max-width: 600px;
+    }
+
+    #home-app-pop a {
+        background: #564787;
+        font-family: "Scandia";
+        font-weight: 700;
+        font-size: 24px;
+        color: white;
+    }
+
+    #home-app-pop h1 {
+        font-family: "Gibson";
+        font-weight: 700;
+        font-size: 32px;
+        color: #0D1937;
+        text-align: center;
+    }
+
+    #home-app-pop .modal-footer {
+        padding: 0;
+        border-bottom-left-radius: 20px;
+        border-bottom-right-radius: 20px;
+    }
+
+    #home-app-pop .modal-footer a {
+        width: 48%;
+        text-transform: normal;
+    }
+
+    .modal-content {
+        background: transparent;
+    }
+
+    .modal-backdrop {
+        /* background: transparent; */
+        background: black;
+        opacity: 0.1 !important;
+    }
+
+    @media (max-width: 767.98px) {
+        .journey-img {
+            height: auto;
+            width: 100%;
+        }
+
+
+        #home-app-pop .modal-footer a {
+            width: 100%;
+            text-transform: normal;
+            font-size: 21px;
+        }
+    }
+</style>
+
+<div class="container container-xl-2">
+    <div class="d-flex align-items-center wtf-header-section my-2">
+        <div>
+          <h1>WTF Is Inside HERmones</h1>
+        </div>
+    </div>
+</div>
+<div class="container container-xl-2 position-relative">
+    <div class="d-flex align-items-center toolkit-header-section my-2">
+        <div>
+          <h3>You’re not asking for a miracle. Just something that actually helps.</h3>
+          <p>Here’s what’s inside HERmones — the unapologetic toolkit for hormones, chaos, and glow.</p>
+        </div>
+    </div>
+    <img src="images/wtf/girl-with-glass.webp">
+</div>
+<div class="container container-xl-2">
+    <div class="d-flex align-items-center toolkit-body-section my-2">
+        <div class="toolkit toolkit-1">
+            <img src="images/wtf/sparkle-1.png">
+            <div>
+              <p>Glow that matches your hormones, not hides them.</p>
+            </div>
+        </div>
+        <div class="toolkit toolkit-2">
+            <img src="images/wtf/sparkle-2.png">
+            <div>
+              <p>Strength for your muscles, brain, and chaos (hi, creatine)</p>
+            </div>
+        </div>
+        <div class="toolkit toolkit-1">
+            <img src="images/wtf/sparkle-1.png">
+            <div>
+              <p>The sidekick that calls you out, lifts you up, and makes you laugh.</p>
+            </div>
+        </div>
+        <div class="toolkit toolkit-button">
+          <button class="btn btn-her-3 w-100 mb-3 openDLAPP">
+              Explore the Tools
+          </button>
+        </div>
+    </div>
+</div>
+<div class="container container-xl-2">
+    <div class="text-only-section my-2">
+        <p>What came next weren’t just features. <br>They were survival tools, sass-savers, and soul-holders.</p>
+    </div>
+</div>
+<div class="container container-xl-2">
+    <div class="d-flex flex-column align-items-center daily-drama-section my-2">
+      <div class="text-center">
+          <h1>Your Daily Drama Briefing</h1>
+          <h3>Delivered by the Icons Who’ve Seen It All.</h3>
+          <p>Track your skin, libido, and even the “irritated-by-his-breathing” scale — proof it’s not in your head. HERmones gives you a daily <br>hormonal briefing from our icons, with HERmones-Label™ tags so everyone knows the weather before it spirals.</p>
+      </div>
+    </div>
+    <div class="d-flex align-items-center daily-drama-detail-section my-2">
+      <div class="la-patrona trapezoid">
+        <img src="images/wtf/la-patrona.webp">
+        
+      </div>
+      <div class="madam-menop trapezoid">
+        <img src="images/wtf/madam-menop.webp">
+        
+      </div>
+      <div class="la-patronne trapezoid">
+        <img src="images/wtf/la-patronne.webp">
+        
+      </div>
+    </div>
+</div>
+<div class="container container-xl-2">
+    <div class="d-flex align-items-center doctors-friends-section my-2">
+      <div>
+          <h1>When doctors dismissed you and friends didn’t get it:</h1>
+      </div>
+      <div class="daily-sidekick-container">
+          <p>Your daily sidekick for symptoms, sanity, and sass.</p>
+          <div class="daily-sidekick">
+              <div class="purple">
+                <p>Suggests rituals and tools based on your mood, logs, and life stage</p>
+              </div>
+              <div class="blue">
+                <p>Decodes your Glow Score (aka: how you’re really doing)</p>
+              </div>
+              <div class="orange">
+                <p>Isn’t a therapist. Is a damn good translator of hormonal chaos.</p>
+              </div>
+              <div class="yellow">
+                  <p>Sends nudges like: “You’re two rage cycles from saying something wild. Want to log instead?”</p>
+              </div>
+          </div>
+      </div>
+    </div>
+</div>
+<div class="container container-xl-2">
+    <div class="d-flex align-items-center daily-translator-section my-2">
+        <div class="daily-translator-container">
+            <h2>Your daily translator for symptoms and solutions.</h2>
+            <p>You needed someone to say “I believe you. Let’s fix it.” Madam connects the dots between your symptoms, your logs, and your needs — so healing doesn’t feel like guesswork anymore.</p>
+        </div>
+        <img src="images/wtf/translator.webp">
+    </div>
+</div>
+<div class="container container-xl-2">
+    <div class="d-flex flex-column align-items-center mt-3 mb-2">
+        <button class="btn btn-her-3 w-100 mb-3 openDLAPP">
+            Ask Madam Anything
+        </button>
+    </div>
+</div>
+<div class="container container-xl-2" id="ritual-kits">
+    <div class="d-flex ritual-kit-section my-2">
+        <div>
+          <h2>Ritual Kits</h2>
+          <h3>Mini moments designed to shift your day.
+        </div>
+        <div class="flex-fill ritual-kits-infographic">
+          <img class="w-100"src="images/wtf/ritual-kits-infographic.webp">
+        </div>
+    </div>
+</div>
+<div class="container container-xl-2" id="feeling-alien">
+    <div class="d-flex flex-column align-items-center hormonize-section mt-3 mb-2">
+        <div class="flex-fill text-center d-flex justify-content-center">
+          <h1>When your body felt alien — but you still wanted to look hot:</h1>
+        </div>
+        <div class="position-relative">
+          <img class="w-100" src="images/wtf/hormonize-bg.webp">
+          <h2>Hormonize Your Look + Feel</h2>
+        </div>
+        <div class="flex-fill text-center mt-5">
+          <p>Because beauty isn’t just makeup - it’s skin, strength, and sanity matched to your hormones.</p>
+        </div>
+        <div class="card-container w-100 row mt-4">
+          <div class="col-4 d-flex align-items-stretch position-relative">
+            <div class="card">
+              <img src="images/wtf/herwear-bg.webp" class="card-img-top">
+              <div class="card-body">
+                <p class="card-text">Your color palette meets your hormone vibe</p>
+                <ul>
+                  <li>Personalized lipstick/makeup shades by undertone and energy</li>
+                  <li>Skincare mapped to your cycle + products that soothe not strip</li>
+                  <li>Glow score meets glow-up</li>
+                </ul>
+              </div>
+              <div class="card-header">
+                <h3>HERwear</h3>
+              </div>
+            </div>
+            <img class="coming-soon-img"src="images/wtf/coming-soon.png">
+          </div>
+          <div class="col-4 d-flex align-items-stretch">
+            <div class="card">
+              <img src="images/wtf/herskin-bg.webp" class="card-img-top">
+              <div class="card-body">
+                <p class="card-text">Where hormones show up first, we show you how to glow</p>
+                <ul>
+                  <li>Track flare-ups like dryness, acne, sensitivity</li>
+                  <li>Skincare mapped to your cycle + products that soothe not strip</li>
+                </ul>
+              </div>
+              <div class="card-header">
+                <h3>HERskin</h3>
+              </div>
+            </div>
+          </div>
+          <div class="col-4 d-flex align-items-stretch position-relative">
+            <div class="card">
+              <img src="images/wtf/herhealth-bg.webp" class="card-img-top">
+              <div class="card-body">
+                <p class="card-text">Strength isn’t just in your head-it’s in your cells</p>
+                <ul>
+                  <li>Backed by science (creatine, vitamins, adaptogens)</li>
+                  <li>Ritualized supplements for recovery, energy, and focus</li>
+                </ul>
+              </div>
+              <div class="card-header">
+                <h3>HERhealth</h3>
+              </div>
+            </div>
+            <img class="coming-soon-img"src="images/wtf/coming-soon.png">
+          </div>
+        </div>
+        <div class="d-flex flex-column w-100 align-items-center mt-3 mb-2">
+            <button class="btn btn-her-4 w-100 openDLAPP">
+                Hormonize My Look
+            </button>
+        </div>
+    </div>
+</div>
+
+<div class="container container-xl-2">
+    <div class="d-flex flex-column align-items-center support-circle-section mt-3 mb-2">
+        <div class="flex-fill text-center d-flex justify-content-center">
+          <h2>When you were trying to hold it together for your kids:</h2>
+        </div>
+        <div class="flex-fill text-center d-flex align-items-center mt-4">
+          <div class="support-circle-shape mr-1">
+            <img src="images/wtf/support-circle-shape.png">
+            <h2>Low Energy Mode</h2>
+          </div>
+          <div class="support-circle-shape">
+            <img src="images/wtf/support-circle-shape.png">
+            <h2>Support Circle</h2>
+          </div>
+          <div class="flex-fill ml-5">
+            <p>Sometimes the strongest thing you can do is say: “I can’t today.” HERmones adjusts to your capacity, nudges with kindness, and lets your circle show up for you — even when you can’t explain why you’re crashing.</p>
+          </div>
+        </div>
+        <div class="flex-fill flex-column d-flex align-items-center mt-4 invite-container">
+          <div class="d-flex align-items-center">
+            <h2>Support Circle</h2>
+            <h3 class="flex-fill ml-5">Invite your people. <br>Let HERmones explain you.</h2>
+          </div>
+          <div class="row w-100 align-items-center benefits mt-5">
+            <div class="col-4 pl-0">
+              <div class="d-flex align-items-center add-people">
+                <img src="images/wtf/add-people-icon.png">
+                <p class="ml-4 flex-fill">Adds up to 6 people (partner, parent, BFF, etc.)</p>
+              </div>
+            </div>
+            <div class="col-4">
+              <div class="d-flex align-items-center send-checkin">
+                <img src="images/wtf/send-checkin-icon.png">
+                <p class="ml-4 flex-fill">They see your Hermones-label, get tips, and send check-ins</p>
+              </div>
+            </div>
+            <div class="col-4 pr-0">
+              <div class="d-flex align-items-center more-love">
+                <img src="images/wtf/more-love-icon.png">
+                <p class="ml-4 flex-fill">No lectures. <br>No oversharing. <br>Just more love.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+    </div>
+</div>
+
+<div class="container container-xl-2">
+    <div class="d-flex flex-column align-items-center apology-generator-section mt-3 mb-2">
+        <div class="d-flex align-items-stretch">
+          <div class="intro-1 text-center d-flex justify-content-center align-items-center">
+            <h2>When you had to say sorry for things that weren’t your fault:</h2>
+          </div>
+          <div class="intro-2 flex-fill d-flex flex-column justify-content-center align-items-center">
+            <h2>Apology Generator + <br>Sorry Not Sorry Cards</h2>
+            <p>Because sometimes you DO say sorry. Our cards help bridge the gap — with humor, heart, and context.</p>
+          </div>
+        </div>
+        <div class="sns-container mt-3">
+          <img src="images/wtf/sns-1.webp">
+          <img src="images/wtf/sns-2.webp">
+          <img src="images/wtf/sns-3.webp">
+          <img src="images/wtf/sns-4.webp">
+          <img src="images/wtf/sns-5.webp">
+        </div>
+        <div class="intro-3 flex-fill d-flex flex-column justify-content-center align-items-center mt-2">
+          <h1>Apology Generator</h1>
+          <h3>Because sometimes it was you. (But also estrogen.)</h3>
+        </div>
+        <div class="benefits flex-fill d-flex justify-content-center align-items-stretch mt-2">
+          <div class="d-flex flex-column align-items-center">
+            <img src="images/wtf/autogenerate-icon.png">
+            <p>Auto-generates funny, heartfelt, or sarcastic apology cards
+          </div>
+          <div class="d-flex flex-column align-items-center ml-4">
+            <img src="images/wtf/send-icon.png">
+            <p>Send to partner, friend, kid, self
+          </div>
+          <div class="d-flex flex-column align-items-center ml-4">
+            <img src="images/wtf/menopause-icon.png">
+            <p>Menopause made it — use it wisely
+          </div>
+        </div>
+    </div>
+</div>
+
+                  <style>
+    .footer-box {
+        border: 3px solid #2f3b59;
+    }
+
+    .footer-title {
+        color: #ff6b5c;
+        font-weight: 700;
+        text-shadow: 1px 1px #000;
+    }
+
+    .footer-box p {
+        color: #0D1937;
+        line-height: normal;
+        font-weight: 400;
+    }
+
+    .footer-box a {
+        color: #0D1937;
+    }
+
+    .footer-box h5 {
+        font-family: Gibson;
+        font-weight: 700;
+        font-style: Bold;
+        font-size: 30px;
+        color: #ff7f6e;
+        line-height: normal;
+        -webkit-text-stroke-width: 1px;
+        -webkit-text-stroke-color: black;
+        text-shadow: 0px 3px 0px #0d1937;
+        margin-bottom: 15px;
+    }
+</style>
+<footer>
+    <div class="container container-xl-2 my-5">
+        <div class="footer-box p-4 px-5">
+            <div class="row">
+
+                
+                <div class="col-md-4 mb-4 mb-md-0">
+                    <div class="d-flex">
+                        <div>
+                            <img height="auto" width="70%" src="images/hermones/hermones-footer.png" class="logo"
+                                alt="Logo">
+                        </div>
+
+                    </div>
+                    <p class="mb-2">Hermones©</p>
+                    <p class="mb-2">MLO Rise LLC</p>
+                    <p>All rights reserved.</p>
+
+                    <div class="mt-3">
+                        <a target="_blank" href="https://www.facebook.com/itshermones" class="social-icon facebook mr-1">
+                            <svg width="40" height="40" viewBox="0 0 64 64" fill="none"
+                                xmlns="http://www.w3.org/2000/svg">
+                                <circle cx="32" cy="32" r="32" fill="#3B5998" />
+                                <path
+                                    d="M34.6667 34.275H39.1905L41 26.875H34.6667V23.175C34.6667 21.2695 34.6667 19.475 38.2857 19.475H41V13.259C40.4101 13.1795 38.1826 13 35.8302 13C30.9173 13 27.4286 16.0654 27.4286 21.695V26.875H22V34.275H27.4286V50H34.6667V34.275Z"
+                                    fill="white" />
+                            </svg>
+                        </a>
+                        <a target="_blank" href="https://www.instagram.com/hermones_official?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw==" class="social-icon instagram">
+                            <svg width="40" height="40" viewBox="0 0 64 64" fill="none"
+                                xmlns="http://www.w3.org/2000/svg">
+                                <circle cx="32" cy="32" r="32" fill="#C32AA3" />
+                                <path
+                                    d="M24.86 15H39.14C44.58 15 49 19.42 49 24.86V39.14C49 41.755 47.9612 44.263 46.1121 46.1121C44.263 47.9612 41.755 49 39.14 49H24.86C19.42 49 15 44.58 15 39.14V24.86C15 22.245 16.0388 19.737 17.8879 17.8879C19.737 16.0388 22.245 15 24.86 15ZM24.52 18.4C22.8969 18.4 21.3402 19.0448 20.1925 20.1925C19.0448 21.3402 18.4 22.8969 18.4 24.52V39.48C18.4 42.863 21.137 45.6 24.52 45.6H39.48C41.1031 45.6 42.6598 44.9552 43.8075 43.8075C44.9552 42.6598 45.6 41.1031 45.6 39.48V24.52C45.6 21.137 42.863 18.4 39.48 18.4H24.52ZM40.925 20.95C41.4886 20.95 42.0291 21.1739 42.4276 21.5724C42.8261 21.9709 43.05 22.5114 43.05 23.075C43.05 23.6386 42.8261 24.1791 42.4276 24.5776C42.0291 24.9761 41.4886 25.2 40.925 25.2C40.3614 25.2 39.8209 24.9761 39.4224 24.5776C39.0239 24.1791 38.8 23.6386 38.8 23.075C38.8 22.5114 39.0239 21.9709 39.4224 21.5724C39.8209 21.1739 40.3614 20.95 40.925 20.95ZM32 23.5C34.2543 23.5 36.4163 24.3955 38.0104 25.9896C39.6045 27.5837 40.5 29.7457 40.5 32C40.5 34.2543 39.6045 36.4163 38.0104 38.0104C36.4163 39.6045 34.2543 40.5 32 40.5C29.7457 40.5 27.5837 39.6045 25.9896 38.0104C24.3955 36.4163 23.5 34.2543 23.5 32C23.5 29.7457 24.3955 27.5837 25.9896 25.9896C27.5837 24.3955 29.7457 23.5 32 23.5ZM32 26.9C30.6474 26.9 29.3502 27.4373 28.3938 28.3938C27.4373 29.3502 26.9 30.6474 26.9 32C26.9 33.3526 27.4373 34.6498 28.3938 35.6062C29.3502 36.5627 30.6474 37.1 32 37.1C33.3526 37.1 34.6498 36.5627 35.6062 35.6062C36.5627 34.6498 37.1 33.3526 37.1 32C37.1 30.6474 36.5627 29.3502 35.6062 28.3938C34.6498 27.4373 33.3526 26.9 32 26.9Z"
+                                    fill="white" />
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+
+                
+                <div class="col-md-4 mb-4 mb-md-0">
+                    <h5 class="footer-title">Contact Us</h5>
+                    <a style="color:#564787;text-decoration:underline;"
+                        href="#" data-demo-off>hello@hermones.com</a>
+                </div>
+
+                
+                <div class="col-md-4">
+                    <h5 class="footer-title">Support</h5>
+                    <ul class="list-unstyled">
+                        <li class="mb-2"><a href="#" data-demo-off>Terms of Use</a></li>
+                        <li class="mb-2"><a href="#" data-demo-off>Privacy Policy</a></li>
+                        <li><a href="#" data-demo-off>FAQs</a></li>
+                    </ul>
+                </div>
+
+            </div>
+        </div>
+    </div>
+</footer>
+<div class="modal fade" id="home-app-pop" tabindex="-1" aria-labelledby="home-app-pop" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+        <div class="modal-content">
+            <div class="modal-body position-relative">
+                <a class="btnCloseDLAPP position-absolute"
+                    style="top: 10px;right: 26px;background:transparent;cursor:pointer;z-index:3;">
+                    <img class="" height="auto" width="100%"
+                        src="images/hermones/exiticon.svg" />
+                </a>
+                <div class="d-flex justify-content-center w-100 position-relative" style="height:280px;">
+                    <img class="position-absolute" height="330px" width="auto" style="top:-50px;"
+                        src="images/hermones/dlapp.webp" />
+
+                </div>
+                <div class="w-100 bg-white">
+                    <h1 class="px-4 py-3 mb-0">
+                        Download the </br>
+                        Hermones App for FREE!
+
+                    </h1>
+                </div>
+
+            </div>
+            <div class="modal-footer bg-white d-flex justify-content-center px-4 pb-4">
+                <a href="https://play.google.com/store/apps/details?id=com.hermones" target="_blank"
+                    class="btn btn-secondary py-3">
+                    <div class="d-flex gap-3 align-items-center justify-content-center">
+                        <div class="mr-3">
+                            <img class="" height="100%" width="auto"
+                                src="images/hermones/GooglePlayicon.svg" />
+                        </div>
+                        <div style="text-transform:none;">Google Play</div>
+                    </div>
+                </a>
+                <a href="https://apps.apple.com/lk/app/hermones/id6753739362" target="_blank"
+                    class="btn btn-secondary  py-3">
+                    <div class="d-flex gap-3 align-items-center justify-content-center">
+                        <div class="mr-3"> <img class="" height="100%" width="auto"
+                                src="images/hermones/AppStoreicon.svg" /></div>
+
+                        <div style="text-transform:none;">App Store</div>
+                    </div>
+                </a>
+            </div>
+        </div>
+    </div>
+</div>
+
+
+
+
+            </main>
+          
+        </div>
+                 
+
+
+<script>
+
+  
+</script>
+    <script src="demo.js"></script>
+</body>
+
+</html>

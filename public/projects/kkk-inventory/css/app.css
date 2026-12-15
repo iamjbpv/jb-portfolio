@@ -1,0 +1,76 @@
+.custom-body {
+  padding-top: 0;
+  padding-left: 35px;
+  padding-right: 35px;
+}
+
+.custom-body .img-date {
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.gallery {
+  display: -webkit-box;
+  display: flex;
+  flex-wrap: wrap;
+}
+
+.gallery .img-container {
+  margin-right: 5px;
+  margin-bottom: 5px;
+  padding: 1px;
+  border: 1px solid #bdc3c7;
+}
+
+.gallery .img-container img {
+  -o-object-fit: cover;
+     object-fit: cover;
+}
+
+.flex {
+  display: -webkit-box;
+  display: flex;
+  flex-wrap: wrap;
+}
+
+.flex-wrap {
+  flex-wrap: wrap;
+}
+
+.po-images-preview {
+  display: -webkit-box;
+  display: flex;
+  flex-wrap: wrap;
+}
+
+.po-images-preview .img-container {
+  margin-top: 5px;
+  margin-right: 5px;
+  margin-bottom: 5px;
+}
+
+.po-images-preview .img-container img {
+  -o-object-fit: cover;
+     object-fit: cover;
+}
+
+.pointer {
+  cursor: pointer;
+}
+
+.alert-low-stock {
+  background-color: #f1c40f;
+}
+
+.alert-low-stock:hover {
+  background-color: #f1c40f !important;
+}
+
+.table-audits tr td span:nth-child(odd) {
+  color: #f39c12;
+}
+
+.table-audits tr td span:nth-child(even) {
+  color: #2ecc71;
+}
+

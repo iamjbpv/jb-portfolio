@@ -1,0 +1,156 @@
+/*
+ Theme Name:   Techbiz Child
+ Theme URI:    https://themeforest.vecuro.com/wordpress/techbiz/
+ Description:  This is a child theme for Techbiz WordPress Theme
+ Author:       Vecurosoft
+ Author URI: http://vecurosoft.com/
+ Template:     techbiz
+ Version:      1.0
+ License:      GNU General Public License v2 or later
+ License URI:  http://www.gnu.org/licenses/gpl-2.0.html
+ Tags:         two-columns, three-columns, left-sidebar, right-sidebar, flexible-header, custom-background, custom-colors, custom-header, custom-menu, theme-options, editor-style, featured-images, microformats, post-formats,  sticky-post, threaded-comments, translation-ready
+ Text Domain:  techbiz-child
+*/
+
+/*  [ Add your custom css below ]
+- - - - - - - - - - - - - - - - - - - - */
+.vs-btn {
+    background-color: #5bb6e1;
+}
+.why-us-image {
+    display: flex;
+    align-items: center;
+    height: 100%;
+}
+
+.style3 {
+    background-color: #5bb6e1 !important;
+    color: white !important;
+}
+.service-style1:hover {
+    background-color: #5ab4df;
+}
+
+.projects-slider  .team-social {
+    display: none;
+}
+
+
+.projects-slider .team-degi{
+    color: #386378;
+}
+
+.process-no-arrow .process-arrow{
+    display: none;
+}
+.referral-texts {
+    align-items: center;
+}
+.contact-details-custom .fas{
+    color: #5bb6e1 !important;
+}
+.contact-details-custom .header-info_label{
+    font-size: 14px !important;
+}
+.contact-details-custom .header-info_link{
+    font-size: 18px !important;
+}
+.contact-details-custom .elementor-widget-container {
+    margin-top: 0 !important;
+}
+.programs-custom .nav-link:hover {
+    background-color: white !important;
+    box-shadow: 0px 1px 8px rgb(169 177 193 / 30%) !important;
+}
+.programs-custom .btn-title:hover {
+    color: black !important;
+}
+.programs-custom .nav-link {
+    box-shadow: 0px 1px 8px rgb(169 177 193 / 30%) !important;
+}
+.programs-custom .nav-link.active {
+    background-color: white !important;
+    box-shadow: 0px 1px 8px rgb(169 177 193 / 30%) !important
+}
+
+.programs-custom .btn-title {
+    color: black !important;
+}
+.programs-custom .btn-img {
+    background-color: white !important;
+    border-color: #F6F7FA;
+}
+.programs-custom img {
+    filter: brightness(0) invert(0) !important;
+}
+.modal-program-refer .modal-content {
+    border: none;
+}
+.modal-program-refer .modal-body{
+    padding: 0;
+}
+
+.wpcf7-spinner {
+    display: flex;
+    margin: 0 auto;
+    margin-top: -40px;
+}
+.btn-custom-form {
+    color:  white !important;
+    background-color: #5ab4df !important;
+}
+.custom-hyperlink {
+    color: #5ab4df;
+}
+@media (max-width:480px){
+    .ls-l {
+        top: 72% !important;
+    }
+    p.ls-l {
+        top: 49% !important;
+        font-size: 18px !important;
+    }
+    .ls-inner, div#layerslider_1, .ls-slide.ls-slide-1.ls-animating, img.ls-bg {
+        height: 493px !important;
+    }
+    h1.ls-l {
+        top: 45% !important;
+    }
+    }
+    .preloaderCls {
+        display: none;
+    }
+    .vs-menu-wrapper .vs-menu-area {
+        border-right: 0;
+    }
+    .vs-menu-wrapper .mobile-logo {
+background-color: white;
+    }
+    .vs-menu-toggle {
+        color: #5ab4df;
+        background-color: white;
+        border: 1px solid #5ab4df;
+    }
+    @media (min-width: 768px) {
+        .custom-footer .elementor-column{
+            width:  50% !important;
+            text-align: left !important;
+        }
+    }
+   
+    @media (max-width: 767px) {
+        .custom-footer .elementor-column{
+            width:  100% !important;
+            text-align: left !important;
+        }
+    }
+
+    .contact-us-full {
+        height: 100%;
+        background-color: #eff1f5;
+        align-items: center;
+        display: flex;
+    }
+    .wpcf7-response-output {
+        display: none;
+    }

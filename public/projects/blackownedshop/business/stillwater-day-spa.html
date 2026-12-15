@@ -1,0 +1,628 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+
+<meta name="csrf-token" content="demo">
+
+<title>BlkOwnedShops</title>
+
+
+
+<link rel="stylesheet" href="/projects/blackownedshop/demo/demo.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js" defer></script>
+<script src="/projects/blackownedshop/demo/data.js" defer></script>
+<script src="/projects/blackownedshop/demo/demo.js" defer></script>
+<script src="/projects/blackownedshop/js/app.js" defer></script>
+
+
+<link rel="dns-prefetch" href="//fonts.gstatic.com">
+<link href="https://fonts.googleapis.com/css?family=Nunito" rel="stylesheet">
+
+
+<link rel="icon" href="/projects/blackownedshop/images/favicon.png" type="image/x-icon" />
+
+
+<link href="/projects/blackownedshop/css/app.css" rel="stylesheet">
+
+<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.13.1/css/all.min.css" rel="stylesheet">
+<link rel="icon" href="/projects/blackownedshop/images/favicon_32.png" sizes="32x32">
+<link rel="icon" href="/projects/blackownedshop/images/favicon_128.png" sizes="128x128">
+<link rel="apple-touch-icon-precomposed" href="/projects/blackownedshop/images/favicon_128.png">
+</head>
+
+<body>
+    <div id="app">
+        
+        <div class="blk-navbar-container">
+            <nav class="navbar navbar-expand-lg navbar-light bg-light blk-navbar">
+    <a class="navbar-brand" href="/projects/blackownedshop/index.html">
+        <img src="/projects/blackownedshop/images/blkownedshops-logo-black.svg" height="100%" width="100%" />
+    </a>
+    <button class="navbar-toggler px-0" type="button" data-toggle="collapse" data-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+        <img src="/projects/blackownedshop/images/icons/menu.svg" />
+    </button>
+
+    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+        <ul class="navbar-nav ml-auto">
+            <li class="nav-item active">
+                <a class="nav-link" href="#"><span class="sr-only"></span></a>
+            </li>
+            <li class="nav-item dropdown">
+                <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+                    Explore
+                </a>
+                <div class="dropdown-menu" aria-labelledby="navbarDropdown">
+                    <div style="max-height:300px;overflow-y:scroll;">
+                                                <a class="dropdown-item" href="/projects/blackownedshop/search.html?cat=1">Restaurant</a>
+                                                <a class="dropdown-item" href="/projects/blackownedshop/search.html?cat=2">Shopping</a>
+                                                <a class="dropdown-item" href="/projects/blackownedshop/search.html?cat=3">Food</a>
+                                                <a class="dropdown-item" href="/projects/blackownedshop/search.html?cat=4">Active Life</a>
+                                                <a class="dropdown-item" href="/projects/blackownedshop/search.html?cat=5">Beauty and Spa&#039;s</a>
+                                                <a class="dropdown-item" href="/projects/blackownedshop/search.html?cat=6">Automotive</a>
+                                                <a class="dropdown-item" href="/projects/blackownedshop/search.html?cat=7">Home Services</a>
+                                                <a class="dropdown-item" href="/projects/blackownedshop/search.html?cat=8">Health and Medical</a>
+                                                <a class="dropdown-item" href="/projects/blackownedshop/search.html?cat=9">Professional Services</a>
+                                                
+                    </div>
+                    <div class="dropdown-divider"></div>
+                    <a class="dropdown-item" href="/projects/blackownedshop/index.html#category_container">View All Categories</a>
+                </div>
+            </li>
+            
+            
+            <li class="nav-item">
+                <a class="nav-link" href="/projects/blackownedshop/about.html">About Us</a>
+            </li>
+            <li class="nav-item">
+                <a class="nav-link" href="/projects/blackownedshop/resource.html">Resources</a>
+            </li>
+            <li class="nav-item">
+                <a class="nav-link" href="/projects/blackownedshop/contact-us.html">Contact Us</a>
+            </li>
+            <li class="nav-item" id="login_indicator" >
+            </li>
+        </ul>
+    </div>
+</nav>
+        </div>
+        <main>
+            <div class="business-creator-wrapper">
+    <div class="business-banner">
+    <div class="slide-container h-100">
+        <div class="contain-img">
+            <img src="/projects/blackownedshop/images/boxes/12930-2x.webp" alt="" class="boxes-img" />
+        </div>
+        <div class="overlay-item">
+            <div class="d-flex justify-content-between h-100 pb-4 pb-md-5">
+                
+                <div class="d-flex align-items-end w-100">
+                    <div class="d-flex flex-column justify-content-start w-100 content-banner">
+                        <div class="mb-3">
+                            <img class="business-logo" src="/projects/blackownedshop/images/logos/stillwater-day-spa.svg" height="120px" width="120px" alt="My logo" />
+                        </div>
+                        <div class="px-0 col-12">
+                            <div>
+                                <h1 class="inputName">Stillwater Day Spa</h1>
+                            </div>
+                            <div class="d-flex mb-1 mt-3 mt-md-0">
+                                <div class="mr-1">
+                                    <img class="icon-infos" src="/projects/blackownedshop/images/icons/place-white.svg" height="20px" alt="Location" />
+                                </div>
+                                <div class="w-100">
+                                    <p class="input-info">720 Placeholder Rd, Columbus, OH 43206</p>
+                                </div>
+                            </div>
+                            <div class="d-flex">
+                                <div class="mr-1">
+                                    <img class="icon-infos" src="/projects/blackownedshop/images/icons/phone-white.svg" height="20px" alt="Phone" />
+                                </div>
+                                <div class="w-100">
+                                    <p class="input-info">(614) 555-0104</p>
+                                </div>
+                            </div>
+                            <div class="d-flex justify-content-start business-rating-container text-white flex-wrap mt-2 mt-md-0">
+                                <div class="d-flex mr-3 my-auto">
+                                                                             <div>
+                                            <img src="/projects/blackownedshop/images/business/review/star-24px.svg" height="24px" width="24px" alt="Star 1" />
+                                        </div>
+                                                                                                                     <div>
+                                            <img src="/projects/blackownedshop/images/business/review/star-24px.svg" height="24px" width="24px" alt="Star 2" />
+                                        </div>
+                                                                                                                     <div>
+                                            <img src="/projects/blackownedshop/images/business/review/star-24px.svg" height="24px" width="24px" alt="Star 3" />
+                                        </div>
+                                                                                                                     <div>
+                                            <img src="/projects/blackownedshop/images/business/review/star-24px.svg" height="24px" width="24px" alt="Star 4" />
+                                        </div>
+                                                                                                                     <div>
+                                            <img src="/projects/blackownedshop/images/business/review/star_outline.svg" height="24px" width="24px" alt="Star 5" />
+                                        </div>
+                                                                            
+                                        
+                                </div>
+                                <div class="text-reviews mr-auto mr-md-4 my-auto">
+                                    4 Reviews
+                                </div>
+                                <div class="text-favorites mr-md-0 mr-md-auto my-auto">
+                                    0 Favorites
+                                </div>
+                                <div class="share-button mt-4 mt-md-0">
+                                    <div class="d-flex flex-column flex-md-row">
+                                        
+                                        <div class="my-auto order-2 order-md-1 my-md-auto pt-4 pt-md-0 mx-auto mr-md-4">
+                                            <img class="icon-infos" src="/projects/blackownedshop/images/icons/share-24px.svg" height="20px" alt="Phone" />
+                                            Share
+                                        </div>
+                                        <div class="order-1 order-md-2">
+                                            <button class="btn btn-dark">Write a review</button>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+            </div>
+        </div>
+    </div>
+</div>    <div class="business-content-wrapper">
+        <div class="business-content">
+            <div class="row">
+                <div class="col-12 col-lg-8">
+                    <div class="html-content-one">
+        <p>
+        Massage, facials and quiet.<br />
+<br />
+Every visit starts with tea and ends when you are ready to leave. Couples rooms are open on weekends.
+        </p>
+    </div>
+                    <hr class="d-none d-md-block" />
+                    <div class="amenitis-container pt-0 pt-md-4 pb-4"> <div> <h3 class="text-head"> Shop Amenities </h3> </div> <hr class="d-block d-md-none" /> <div class="row mt-4">  <div class="col-6 col-md-4 col-md-3 mb-3"> <div class="amenities-item"> <i class="far fa-calendar-check mr-1"></i> <span>By Appointment</span> </div> </div>  <div class="col-6 col-md-4 col-md-3 mb-3"> <div class="amenities-item"> <i class="fas fa-car mr-1"></i> <span>Free Parking</span> </div> </div>  <div class="col-6 col-md-4 col-md-3 mb-3"> <div class="amenities-item"> <i class="fas fa-wifi mr-1"></i> <span>Free Wifi</span> </div> </div>  </div> </div>                     <div class="gallery-container pt-0 pt-md-4 pb-4">
+    <div>
+        <h3 class="text-head">
+            Gallery
+        </h3>
+    </div>
+    <hr />
+    
+    <div id="business_gallery" data-gallery='[{&quot;id&quot;:400,&quot;image_url&quot;:&quot;/projects/blackownedshop/images/boxes/12930-2x.webp&quot;},{&quot;id&quot;:401,&quot;image_url&quot;:&quot;/projects/blackownedshop/images/gallery/5.webp&quot;},{&quot;id&quot;:402,&quot;image_url&quot;:&quot;/projects/blackownedshop/images/resource/resource-inner-banner.webp&quot;}]'>
+        
+        
+    </div>
+</div>                                        <div class="team-container pb-4 pt-4 pt-md-5">
+    <div>
+        <h3 class="text-head">
+            Business Founder Story
+        </h3>
+        <h5 class="text-subtitle">
+            Tell the world your business founder story
+        </h5>
+    </div>
+    <hr />
+    <div class="row team-list pt-2">
+                <div class="col-6 col-md-3 team-item-container">
+            <div class="team-item-content">
+                <div class="team-img-container">
+                    <img src="/projects/blackownedshop/images/team/2.webp" height="100%" width="100%" />
+                </div>
+                <div class="mt-2">
+                    <h4 class="member-name my-0">Simone Avery</h4>
+                    <h5 class="member-position my-0 mt-1">Founder</h5>
+                </div>
+            </div>
+        </div>
+                <div class="col-6 col-md-3 team-item-container">
+            <div class="team-item-content">
+                <div class="team-img-container">
+                    <img src="/projects/blackownedshop/images/team/3.webp" height="100%" width="100%" />
+                </div>
+                <div class="mt-2">
+                    <h4 class="member-name my-0">Tasha Brooks</h4>
+                    <h5 class="member-position my-0 mt-1">Lead Therapist</h5>
+                </div>
+            </div>
+        </div>
+                
+    </div>
+</div>
+                    <div class="business-story-container">
+    <div>
+        <h5 class="text-subtitle">
+            Founder/s business story
+        </h5>
+    </div>
+    <hr />
+    <div class="business-story-content">
+        <p>Stillwater began as a mobile massage service. Our clients kept asking for a place they could stay a little longer.</p>
+    </div>
+</div>
+                    <div class="rate-reviews-container">
+    <div>
+        <h3 class="text-head">
+            Rate and Write Reviews
+        </h3>
+    </div>
+    <hr />
+    <div class="sort-review d-flex pb-4 pt-2">
+        <div class="label-sort my-auto mr-3">
+            Sort By
+        </div>
+        <div>
+            <select class="sort-selector form-control">
+                <option>Newest First</option>
+                <option>Oldest</option>
+            </select>
+        </div>
+    </div>
+    <div class="reviews-container pt-2">
+                <ul>
+                        <li>
+                <div class="d-flex justify-content-start">
+                    <div class="mr-3 d-none d-md-block">
+                        <div class="avatar-container">
+                            <img src="/projects/blackownedshop/images/business/person/1.png" height="100%" width="100%" alt="">
+                        </div>
+                    </div>
+                    <div class="d-flex flex-column">
+                        <div class="d-flex flex-column">
+                            <div class="person-name">
+                                Devon S.
+                            </div>
+                            <div class="d-flex mt-1 mb-2">
+                                                                     <img src="/projects/blackownedshop/images/icons/star-24px.svg" />
+                                                                                                             <img src="/projects/blackownedshop/images/icons/star-24px.svg" />
+                                                                                                             <img src="/projects/blackownedshop/images/icons/star-24px.svg" />
+                                                                                                             <img src="/projects/blackownedshop/images/icons/star-24px.svg" />
+                                                                                                             <img src="/projects/blackownedshop/images/icons/star_outline-24px.svg" />
+                                                                                                            
+                            </div>
+                            <div>
+                                <p class="person-comment my-0">
+                                    Great work at a fair price. Parking fills up on Saturdays, so come early.
+                                </p>
+                            </div>
+                            <div class="d-flex mt-2">
+                                <div class="mr-5">
+                                    <span class="comment-age">2 days ago</span>
+                                </div>
+                                
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </li>
+                        <li>
+                <div class="d-flex justify-content-start">
+                    <div class="mr-3 d-none d-md-block">
+                        <div class="avatar-container">
+                            <img src="/projects/blackownedshop/images/business/person/3.png" height="100%" width="100%" alt="">
+                        </div>
+                    </div>
+                    <div class="d-flex flex-column">
+                        <div class="d-flex flex-column">
+                            <div class="person-name">
+                                Wes K.
+                            </div>
+                            <div class="d-flex mt-1 mb-2">
+                                                                     <img src="/projects/blackownedshop/images/icons/star-24px.svg" />
+                                                                                                             <img src="/projects/blackownedshop/images/icons/star-24px.svg" />
+                                                                                                             <img src="/projects/blackownedshop/images/icons/star-24px.svg" />
+                                                                                                             <img src="/projects/blackownedshop/images/icons/star-24px.svg" />
+                                                                                                             <img src="/projects/blackownedshop/images/icons/star-24px.svg" />
+                                                                                                            
+                            </div>
+                            <div>
+                                <p class="person-comment my-0">
+                                    Second visit and just as good as the first. Told my whole family about it.
+                                </p>
+                            </div>
+                            <div class="d-flex mt-2">
+                                <div class="mr-5">
+                                    <span class="comment-age">6 days ago</span>
+                                </div>
+                                
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </li>
+                        <li>
+                <div class="d-flex justify-content-start">
+                    <div class="mr-3 d-none d-md-block">
+                        <div class="avatar-container">
+                            <img src="/projects/blackownedshop/images/business/person/2.png" height="100%" width="100%" alt="">
+                        </div>
+                    </div>
+                    <div class="d-flex flex-column">
+                        <div class="d-flex flex-column">
+                            <div class="person-name">
+                                Kendra M.
+                            </div>
+                            <div class="d-flex mt-1 mb-2">
+                                                                     <img src="/projects/blackownedshop/images/icons/star-24px.svg" />
+                                                                                                             <img src="/projects/blackownedshop/images/icons/star-24px.svg" />
+                                                                                                             <img src="/projects/blackownedshop/images/icons/star-24px.svg" />
+                                                                                                             <img src="/projects/blackownedshop/images/icons/star-24px.svg" />
+                                                                                                             <img src="/projects/blackownedshop/images/icons/star_outline-24px.svg" />
+                                                                                                            
+                            </div>
+                            <div>
+                                <p class="person-comment my-0">
+                                    Good experience overall. The wait was a bit long but worth it.
+                                </p>
+                            </div>
+                            <div class="d-flex mt-2">
+                                <div class="mr-5">
+                                    <span class="comment-age">2 weeks ago</span>
+                                </div>
+                                
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </li>
+                        <li>
+                <div class="d-flex justify-content-start">
+                    <div class="mr-3 d-none d-md-block">
+                        <div class="avatar-container">
+                            <img src="/projects/blackownedshop/images/business/person/1.png" height="100%" width="100%" alt="">
+                        </div>
+                    </div>
+                    <div class="d-flex flex-column">
+                        <div class="d-flex flex-column">
+                            <div class="person-name">
+                                Isaiah T.
+                            </div>
+                            <div class="d-flex mt-1 mb-2">
+                                                                     <img src="/projects/blackownedshop/images/icons/star-24px.svg" />
+                                                                                                             <img src="/projects/blackownedshop/images/icons/star-24px.svg" />
+                                                                                                             <img src="/projects/blackownedshop/images/icons/star-24px.svg" />
+                                                                                                             <img src="/projects/blackownedshop/images/icons/star_outline-24px.svg" />
+                                                                                                             <img src="/projects/blackownedshop/images/icons/star_outline-24px.svg" />
+                                                                                                            
+                            </div>
+                            <div>
+                                <p class="person-comment my-0">
+                                    Solid service and easy to find. Would like longer hours on Sunday.
+                                </p>
+                            </div>
+                            <div class="d-flex mt-2">
+                                <div class="mr-5">
+                                    <span class="comment-age">1 month ago</span>
+                                </div>
+                                
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </li>
+                        
+        </ul>
+    </div>
+        <hr class="d-none d-md-block" />
+    <div class="results-rate-container">
+        <div class="d-flex flex-column flex-md-row justify-content-start my-2">
+            <div class="result-text sm-100w mr-auto my-auto order-2 order-md-1 text-center text-md-left pt-4 pt-md-0">
+                Showing 4 out of 4 Reviews
+            </div>
+            <div class="sm-100w order-1 order-md-2 pt-2 pt-md-0">
+                <button class="btn btn-dark-gen btn-100-sm px-5">Show More Reviews</button>
+            </div>
+        </div>
+    </div>
+            <div id="review_container" data-business_id="4"></div>
+        
+</div>                </div>
+
+                
+                <div class="col-12 col-lg-4">
+                    <div class="business-widget-container">
+    <div class="widget-map mb-4 p-4">
+        <div class="d-flex widget-header">
+            <div class="widget-text mr-auto">
+                <i class="fas fa-home"></i> How to reach us
+            </div>
+            <div class="widget-subtitle my-auto">
+                Get Directions
+            </div>
+        </div>
+        <hr />
+        <div class="widget-body" style="height:350px;">
+            <div class="h-100 w-100" id="businessMap" data-lat="39.9402" data-lng="-82.9871"></div>
+            
+        </div>
+        <div class="widget-footer mt-3">
+            <div class="d-flex flex-column">
+                <div class="d-flex mb-2">
+                    <div class="mr-1"><img class="icon-infos" src="/projects/blackownedshop/images/icons/place-black.svg" height="18px" alt="Address" /></div>
+                    <div>720 Placeholder Rd, Columbus, OH 43206</div>
+                </div>
+                <div class="d-flex mb-2">
+                    <div class="mr-1"><img class="icon-infos" src="/projects/blackownedshop/images/icons/phone-black.svg" height="18px" alt="Phone" /></div>
+                    <div>(614) 555-0104</div>
+                </div>
+                <div class="d-flex">
+                    <div class="mr-1"><img class="icon-infos" src="/projects/blackownedshop/images/icons/language.svg" height="18px" alt="Website" /></div>
+                    <div>www.stillwater-day-spa.example</div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="widget-business-hours mb-4 p-4">
+        <div class="d-flex widget-header">
+            <div class="widget-text mr-auto">
+                <i class="fas fa-clock"></i> Business Hours
+            </div>
+            <div class="widget-subtitle my-auto">
+                Now Open
+            </div>
+        </div>
+        <hr />
+        <div class="widget-body">
+            <div class="d-flex flex-column">
+                                <div class="d-flex mb-2">
+                    <div class="mr-auto">
+                        Monday
+                    </div>
+                    <div>
+                        9:00 am - 7:00 pm
+                    </div>
+                </div>
+                                <div class="d-flex mb-2">
+                    <div class="mr-auto">
+                        Tuesday
+                    </div>
+                    <div>
+                        9:00 am - 7:00 pm
+                    </div>
+                </div>
+                                <div class="d-flex mb-2">
+                    <div class="mr-auto">
+                        Wednesday
+                    </div>
+                    <div>
+                        9:00 am - 7:00 pm
+                    </div>
+                </div>
+                                <div class="d-flex mb-2">
+                    <div class="mr-auto">
+                        Thursday
+                    </div>
+                    <div>
+                        9:00 am - 7:00 pm
+                    </div>
+                </div>
+                                <div class="d-flex mb-2">
+                    <div class="mr-auto">
+                        Friday
+                    </div>
+                    <div>
+                        9:00 am - 7:00 pm
+                    </div>
+                </div>
+                                <div class="d-flex mb-2">
+                    <div class="mr-auto">
+                        Saturday
+                    </div>
+                    <div>
+                        10:00 am - 6:00 pm
+                    </div>
+                </div>
+                                <div class="d-flex mb-2">
+                    <div class="mr-auto">
+                        Sunday
+                    </div>
+                    <div>
+                        Closed
+                    </div>
+                </div>
+                                
+            </div>
+        </div>
+    </div>
+    <div class="widget-social-profile p-4 d-none">
+        <div class="d-flex widget-header">
+            <div class="widget-text mr-auto">
+                <i class="fas fa-share-alt"></i> Social Profiles
+            </div>
+        </div>
+        <hr />
+        <div class="widget-body">
+            <img class="icon-infos mr-2" src="/projects/blackownedshop/images/icons/fb.png" height="25px" alt="Phone" />
+            <img class="icon-infos" src="/projects/blackownedshop/images/icons/linkedin.png" height="25px" alt="Phone" />
+        </div>
+    </div>
+</div>                </div>
+            </div>
+        </div>
+    </div>
+
+
+</div>
+<div class="sub-footer">
+    <div class="display-center">
+        <div class="text-center px-3 px-md-0">
+            <h2 class="sec-5-title">BlkOwnedShops is the place where you can find Black owned services & businesses</h2>
+        </div>
+        <div class="text-center mt-3">
+            <p class="sec-5-subtitle">We want to help Black owned businesses to make their business easily identified and searchable so that people can discover their personal business/service offerings - all in one place.</p>
+        </div>
+        <div class="text-center mt-4">
+          <a href="/projects/blackownedshop/portal.html#/register">
+            <button type="submit" class="btn btn-dark-gen">Create Your Account</button>
+          </a>
+        </div>
+    </div>
+</div>
+        </main>
+        <footer>
+    <div class="footer-content-wrapper">
+        <div class="row">
+            <div class="col-12 col-lg-6 col-xl-3">
+                <div class="footer-logo mb-4">
+                    <img src="/projects/blackownedshop/images/blkownedshops-logo-white.svg" height="100%" width="100%" />
+                </div>
+                <p class="footer-desc">
+                    Our purpose is to help people find great local businesses like dentists, hair stylists and mechanics. Go Explore!
+                </p>
+                <div class="mt-5">
+                    <p class="my-0 pb-3">Follow us on social media</p>
+                    <a href="#">
+                      <img class="mr-1" src="/projects/blackownedshop/images/icons/facebook.svg" height="28px" width="28px" />
+                    </a>
+                    <a href="#">
+                      <img class="mr-1" src="/projects/blackownedshop/images/icons/instagram.svg" height="28px" width="28px" />
+                    </a>
+                    
+                </div>
+                <hr class="d-lg-none" style="border-top:1px solid #2D2D2D;" />
+            </div>
+            <div class="col-12 col-lg-3 offset-xl-3 col-xl-3">
+                <div>
+                    <h5 class="footer-nav-head">Resources</h5>
+                    <ul class="footer-nav-list my-0">
+                        <li><a class="" href="/projects/blackownedshop/search.html">Explore</a></li>
+                        <li><a class="" href="/projects/blackownedshop/learn.html">Learn</a></li>
+                        <li><a class="" href="/projects/blackownedshop/about.html">About Us</a></li>
+                        <li><a class="" href="/projects/blackownedshop/resource.html">Resources</a></li>
+                        <li><a class="" href="/projects/blackownedshop/contact-us.html">Contact Us</a></li>
+                    </ul>
+                </div>
+                <hr class="d-lg-none" style="border-top:1px solid #2D2D2D;" />
+            </div>
+            <div class="col-12 col-lg-3 col-xl-3">
+                <div>
+                    <h5 class="footer-nav-head">Useful Links</h5>
+                    <ul class="footer-nav-list my-0">
+                        <li ><a class="" href="/projects/blackownedshop/portal.html">Login</a></li>
+                        <li><a class="" href="/projects/blackownedshop/portal.html#/register">Sign Up</a></li>
+                        <li>
+                          <a class="" href="/projects/blackownedshop/portal.html#/register">Add Your Business</a>
+                          
+                          
+                          </li>
+                        <li ><a class="" href="javascript:void(0)" data-toggle="popover" data-placement="top" data-content="Coming Soon">Privacy Policy</a></li>
+                        <li ><a class="" href="javascript:void(0)" data-toggle="popover" data-placement="top" data-content="Coming Soon">Site Map</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+</footer>
+<div class="footer-copyright py-3">
+    <div class="copyright-content">
+        Copyright BlkOwnedShops © 2020. All Rights Reserved
+    </div>
+</div>
+
+    </div>
+</body>
+
+</html>

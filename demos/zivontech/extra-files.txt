@@ -1,0 +1,2 @@
+wp-content/plugins/elementor/assets/js/text-editor.2c35aafbe5bf0e127950.bundle.min.js
+wp-content/plugins/LayerSlider/assets/static/layerslider/skins/v6/skin.css

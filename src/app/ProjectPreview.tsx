@@ -262,8 +262,8 @@ function PanelContent({
       </motion.div>
 
       <div className="grid min-h-0 flex-1 overflow-y-auto lg:grid-cols-[minmax(0,1fr)_360px] lg:overflow-hidden">
-        {/* Stage */}
-        <div className="flex min-h-[320px] flex-col bg-sunken p-3 sm:p-6 lg:min-h-0">
+        {/* Stage: no fixed min height below lg, or the row shrinks to it and the live preview covers the details. */}
+        <div className="flex min-w-0 flex-col bg-sunken p-3 sm:p-6 lg:min-h-0">
           {view === "live" && canEmbed && project.url ? (
             <LiveFrame url={project.url} name={project.name} />
           ) : (
@@ -290,7 +290,7 @@ function PanelContent({
         </div>
 
         {/* Details */}
-        <motion.aside {...fadeIn} className="flex flex-col border-t border-line lg:overflow-y-auto lg:border-l lg:border-t-0">
+        <motion.aside {...fadeIn} className="flex min-w-0 flex-col border-t border-line lg:overflow-y-auto lg:border-l lg:border-t-0">
           <div className="flex flex-1 flex-col gap-6 p-5 sm:p-6">
             <p className="leading-relaxed text-body">{project.summary}</p>
 
@@ -461,7 +461,7 @@ function Screens({
 
       {images.length > 1 ? (
         <div className="flex max-w-full items-center gap-3">
-          <div className="flex gap-2 overflow-x-auto pb-1">
+          <div className="flex min-w-0 gap-2 overflow-x-auto pb-1">
             {images.map((src, i) => (
               <button
                 key={src}

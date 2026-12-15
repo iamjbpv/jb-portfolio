@@ -13,6 +13,10 @@ const nextConfig: NextConfig = {
         { source: "/projects/selectstart/:path*", destination: "/projects/selectstart/index.html" },
         { source: "/projects/kkk-ticketing", destination: "/projects/kkk-ticketing/index.html" },
         { source: "/projects/kkk-ticketing/:path*", destination: "/projects/kkk-ticketing/index.html" },
+        { source: "/projects/kkk-inventory", destination: "/projects/kkk-inventory/index.html" },
+        { source: "/projects/kkk-inventory/:path*", destination: "/projects/kkk-inventory/index.html" },
+        { source: "/projects/gerona-marketplace", destination: "/projects/gerona-marketplace/index.html" },
+        { source: "/projects/gerona-marketplace/:path*", destination: "/projects/gerona-marketplace/index.html" },
       ],
     };
   },
