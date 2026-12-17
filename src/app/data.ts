@@ -68,7 +68,7 @@ export const projects: Project[] = [
     blurb:
       "The SaaS I'm building: HR and payroll for growing businesses, with employee records, leave, time records, payroll and payslips, and Philippine statutory deductions built in.",
     summary:
-      "ShidoHR is the SaaS product I'm building: an HR and payroll platform for growing businesses. It covers employee records, schedules and leave, daily time records, payroll and payslips, with SSS, PhilHealth, Pag-IBIG, and withholding tax built in, plus a guided setup tour. It's a ground-up rebuild of an older CodeIgniter and MySQL HR and payroll system as a Laravel API with a React and TypeScript front end on PostgreSQL, and I'm building it end to end, from the database and API to the UI and deployment.",
+      "ShidoHR is the SaaS product I'm building: an HR and payroll platform for growing businesses. It covers employee records, schedules and leave, daily time records, payroll and payslips, with SSS, PhilHealth, Pag-IBIG, and withholding tax built in, plus a guided setup tour. It runs on a Laravel API with a React and TypeScript front end on PostgreSQL, and I'm building it end to end, from the database and API to the UI and deployment.",
     tags: ["SaaS", "HRIS", "Payroll", "Laravel", "React", "TypeScript", "PostgreSQL", "Azure Container Apps"],
   },
   {
@@ -690,6 +690,7 @@ export const stack: { title: string; items: string[] }[] = [
       "OpenCode",
       "Claude Code",
       "Cursor",
+      "Antigravity",
     ],
   },
 ];
