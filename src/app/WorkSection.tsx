@@ -176,18 +176,17 @@ function FeatureCard({ project, onOpen }: { project: Project; onOpen: OnOpen }) 
         data-project={project.name}
         onClick={() => onOpen(project)}
         whileHover={lift}
-        className={`${cardBase} flex flex-col rounded-3xl md:flex-row`}
+        className={`${cardBase} flex flex-col rounded-3xl xl:flex-row`}
       >
-        <div className="min-w-0 bg-sunken px-5 pt-5 sm:px-8 sm:pt-8 md:flex md:flex-[1.75]">
-          {/* From md up the cover fills the card, however tall the text beside it is. */}
-          <div className="relative h-[220px] w-full overflow-hidden rounded-t-xl shadow-[0_12px_40px_rgba(13,19,33,0.14)] sm:h-[380px] md:h-auto md:min-h-[380px]">
+        <div className="min-w-0 bg-sunken px-5 pt-5 sm:px-8 sm:pt-8 xl:flex xl:flex-[1.75]">
+          {/* From xl up the cover fills the card, however tall the text beside it is. */}
+          <div className="relative h-[220px] w-full overflow-hidden rounded-t-xl shadow-[0_12px_40px_rgba(13,19,33,0.14)] sm:h-[380px] lg:h-[480px] xl:h-auto xl:min-h-[380px]">
             <Cover project={project} className="absolute inset-0 h-full w-full" />
           </div>
         </div>
         <div className="flex min-w-0 flex-1 flex-col gap-4 p-6 sm:p-9">
           <Eyebrow>{project.eyebrow}</Eyebrow>
           <h3 className="font-display text-[32px] font-bold leading-tight tracking-[-0.02em]">{project.short ?? project.name}</h3>
-          {project.headline ? <p className="text-lg font-semibold leading-snug">{project.headline}</p> : null}
           <p className="leading-relaxed text-muted">{project.blurb}</p>
           {project.highlights?.length ? (
             <ul className="flex flex-col gap-2.5">

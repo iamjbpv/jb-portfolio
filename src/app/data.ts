@@ -36,8 +36,6 @@ export type Project = {
   summary: string;
   /** One line for cards and list rows. */
   blurb: string;
-  /** Punchy opening line, shown above the blurb on the feature card. */
-  headline?: string;
   /** The standout features: `short` lines on the feature card, full boxes at the top of the preview panel. */
   highlights?: { icon: ComponentType<{ className?: string }>; title: string; short: string; text: string }[];
   /** What the product does, listed under the summary in the preview panel. */
@@ -73,22 +71,21 @@ export const projects: Project[] = [
     url: "https://kwitsmates.com/",
     cta: "Start a trip, no account needed",
     images: m("kwitsmates", 5),
-    headline: "400 unread messages. Who paid for the tacos?",
     blurb:
-      "Every trip ends this way, so I built the app that fixes it: everything your group trip needs, in one place.",
+      "An all-in-one group trip app for the itinerary, tickets and shared expenses. I designed, built and launched it on my own in under a week, using AI coding tools.",
     summary:
-      "One app instead of a group chat, a spreadsheet and an awkward talk about money. I designed, built and launched it solo, from first line of code to live website in under a week.",
+      "KwitsMates keeps a group trip's itinerary, tickets and shared expenses in one place. I designed, built and launched it on my own in under a week, using AI coding tools. It works offline, syncs shared trips, and runs on web and Android from one codebase.",
     highlights: [
       {
         icon: HiOutlineDocumentText,
-        title: "Nobody reads the itinerary. AI does.",
-        short: "Upload an itinerary, get a day-by-day trip",
+        title: "AI itinerary upload",
+        short: "AI turns an uploaded itinerary into a day-by-day plan",
         text: "Upload a PDF, Word, Excel or HTML file, or just photos. AI finds the days, times and places and builds the whole trip. You check it before anything is saved.",
       },
       {
         icon: HiOutlineEnvelope,
-        title: "Booked a flight? Just forward the email.",
-        short: "Forward a booking email, get your tickets",
+        title: "Booking emails to tickets",
+        short: "Forwarded booking emails become plans and tickets",
         text: "Everyone gets their own KwitsMates address. Forward a booking and AI pulls out the time, place, price and tickets. One PDF with tickets for the whole group is split into one for each person.",
       },
     ],
