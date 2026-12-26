@@ -75,7 +75,7 @@ export const projects: Project[] = [
     images: m("kwitsmates", 5),
     headline: "400 unread messages. Who paid for the tacos?",
     blurb:
-      "Every group trip ends this way, so I built the app that fixes it. Plan, tickets and bills in one place.",
+      "Every trip ends this way, so I built the app that fixes it: everything your group trip needs, in one place.",
     summary:
       "One app instead of a group chat, a spreadsheet and an awkward talk about money. I designed, built and launched it solo, from first line of code to live website in under a week.",
     highlights: [
