@@ -12,7 +12,8 @@ const nav = [
   { href: "#contact", label: "Contact" },
 ];
 
-const shidoHR = projects.find((p) => p.tier === "feature");
+/** The newest product: the first feature project in data.ts. */
+const newest = projects.find((p) => p.tier === "feature");
 
 /** What the hero card says I take on, and the numbers that back it up. */
 const offers = [
@@ -138,16 +139,16 @@ export default function Home() {
                 </div>
               ))}
             </dl>
-            {shidoHR?.url ? (
+            {newest?.url ? (
               <a
-                href={shidoHR.url}
+                href={newest.url}
                 target="_blank"
                 rel="noreferrer"
                 className="group -mt-1 flex items-center justify-between gap-3 rounded-xl bg-accent-soft px-4 py-2.5 text-sm font-semibold text-accent-on-soft"
               >
                 <span>
-                  <span className="font-mono text-[11px] font-medium uppercase tracking-[0.08em] text-muted">Now building </span>
-                  ShidoHR, an HR and payroll SaaS
+                  <span className="font-mono text-[11px] font-medium uppercase tracking-[0.08em] text-muted">Just launched </span>
+                  {newest.short ?? newest.name}, my group trip app
                 </span>
                 <HiArrowRight className="shrink-0 transition-transform group-hover:translate-x-1" />
               </a>

@@ -294,6 +294,32 @@ function PanelContent({
           <div className="flex flex-1 flex-col gap-6 p-5 sm:p-6">
             <p className="leading-relaxed text-body">{project.summary}</p>
 
+            {project.highlights?.length ? (
+              <ul className="flex flex-col gap-3">
+                {project.highlights.map((h) => (
+                  <li key={h.title} className="rounded-xl bg-accent-soft p-4 text-sm leading-relaxed text-body">
+                    <h.icon className="mb-2 text-2xl text-accent" />
+                    <strong className="mb-1 block font-display text-base font-bold leading-snug text-ink">{h.title}</strong>
+                    {h.text}
+                  </li>
+                ))}
+              </ul>
+            ) : null}
+
+            {project.features?.length ? (
+              <div>
+                <p className="mb-2.5 font-mono text-[11px] uppercase tracking-[0.08em] text-muted">{project.highlights?.length ? "Also in the app" : "What it does"}</p>
+                <ul className="flex flex-col gap-3">
+                  {project.features.map((f) => (
+                    <li key={f.title} className="text-sm leading-relaxed text-body">
+                      <strong className="block font-semibold text-ink">{f.title}</strong>
+                      {f.text}
+                    </li>
+                  ))}
+                </ul>
+              </div>
+            ) : null}
+
             {project.tags?.length ? (
               <div>
                 <p className="mb-2.5 font-mono text-[11px] uppercase tracking-[0.08em] text-muted">Highlights</p>

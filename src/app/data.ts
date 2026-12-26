@@ -8,6 +8,7 @@ import {
   HiOutlineCloud,
   HiOutlineCube,
   HiOutlineDocumentText,
+  HiOutlineEnvelope,
   HiOutlineGlobeAlt,
   HiOutlineHeart,
   HiOutlineMapPin,
@@ -35,6 +36,12 @@ export type Project = {
   summary: string;
   /** One line for cards and list rows. */
   blurb: string;
+  /** Punchy opening line, shown above the blurb on the feature card. */
+  headline?: string;
+  /** The standout features: `short` lines on the feature card, full boxes at the top of the preview panel. */
+  highlights?: { icon: ComponentType<{ className?: string }>; title: string; short: string; text: string }[];
+  /** What the product does, listed under the summary in the preview panel. */
+  features?: { title: string; text: string }[];
   /** Mono label above the title, e.g. "QADWORKS · TEAM PROJECT". */
   eyebrow: string;
   tier: "feature" | "highlight" | "card" | "list";
@@ -56,6 +63,51 @@ const m = (slug: string, count: number) =>
 
 export const projects: Project[] = [
   {
+    name: "KwitsMates: Group Trips & Bill Splitting",
+    short: "KwitsMates",
+    icon: HiOutlineMapPin,
+    eyebrow: "My app · Just launched",
+    tier: "feature",
+    categories: ["portals", "integrations"],
+    company: "My own product",
+    url: "https://kwitsmates.com/",
+    cta: "Start a trip, no account needed",
+    images: m("kwitsmates", 5),
+    headline: "400 unread messages. Who paid for the tacos?",
+    blurb:
+      "Every group trip ends this way, so I built the app that fixes it. Plan, tickets and bills in one place.",
+    summary:
+      "One app instead of a group chat, a spreadsheet and an awkward talk about money. I designed, built and launched it solo, from first line of code to live website in under a week.",
+    highlights: [
+      {
+        icon: HiOutlineDocumentText,
+        title: "Nobody reads the itinerary. AI does.",
+        short: "Upload an itinerary, get a day-by-day trip",
+        text: "Upload a PDF, Word, Excel or HTML file, or just photos. AI finds the days, times and places and builds the whole trip. You check it before anything is saved.",
+      },
+      {
+        icon: HiOutlineEnvelope,
+        title: "Booked a flight? Just forward the email.",
+        short: "Forward a booking email, get your tickets",
+        text: "Everyone gets their own KwitsMates address. Forward a booking and AI pulls out the time, place, price and tickets. One PDF with tickets for the whole group is split into one for each person.",
+      },
+    ],
+    features: [
+      { title: "Shared itinerary", text: "Plans for each day with times, places, notes and costs. Hold one to move it, or tap for directions." },
+      { title: "Tickets and passes", text: "Boarding passes, tickets and hotel bookings in one place, one for each friend. They open without signal." },
+      { title: "Bill splitting", text: "33 currencies with the rate of that day. Split equally or your own way, even when several people paid." },
+      { title: "Who owes who", text: "Shows who pays whom with as few payments as possible, and friends tick it off when it's paid." },
+      { title: "Spending breakdown", text: "Totals per person, category, country and day, plus a moving map of who pays whom." },
+      { title: "Friends and live updates", text: "Invite by link, code or QR. Changes and notifications reach everyone on the trip." },
+      { title: "Works offline", text: "Changes save on the phone first, then sync once there's signal." },
+      { title: "Stampbook", text: "Stand at a famous place and collect its stamp, with 2,900+ places in 198 countries." },
+      { title: "Share your trip", text: "Turn a trip into a poster, stamp, photo or route map. It never shows money or names." },
+      { title: "Traveler ID", text: "Your trips, countries and stamps on one card, with ten ranks from Couch Potato up." },
+      { title: "Web and Android", text: "One codebase for both, plus home screen widgets on Android. iOS soon." },
+    ],
+    tags: ["React Native", "Expo", "TypeScript", "Supabase", "Cloudflare", "AI", "Offline-first"],
+  },
+  {
     name: "ShidoHR: HR & Payroll System",
     short: "ShidoHR",
     icon: HiOutlineCloud,
@@ -63,7 +115,7 @@ export const projects: Project[] = [
     tier: "feature",
     categories: ["portals"],
     company: "My SaaS product",
-    url: "https://edge.whiteplant-da54ca11.southeastasia.azurecontainerapps.io/",
+    url: "https://shidohr.com/",
     images: m("shidohr", 1),
     blurb:
       "The SaaS I'm building: HR and payroll for growing businesses, with employee records, leave, time records, payroll and payslips, and Philippine statutory deductions built in.",
@@ -664,7 +716,7 @@ export const experience: Job[] = [
 export const stack: { title: string; items: string[] }[] = [
   {
     title: "Frontend",
-    items: ["JavaScript", "TypeScript", "React", "Next.js", "Vue.js", "Redux", "Zustand", "HTML5", "CSS3", "Tailwind CSS", "Bootstrap", "Ant Design"],
+    items: ["JavaScript", "TypeScript", "React", "React Native", "Next.js", "Vue.js", "Redux", "Zustand", "HTML5", "CSS3", "Tailwind CSS", "Bootstrap", "Ant Design"],
   },
   {
     title: "Backend and APIs",
